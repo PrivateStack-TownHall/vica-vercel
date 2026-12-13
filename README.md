@@ -124,8 +124,13 @@ Copy `.env.example` to `.env.local` and configure your GitHub syllabus source:
 NEXT_PUBLIC_GITHUB_OWNER=PrivateStack-TownHall
 NEXT_PUBLIC_GITHUB_REPO=Syllabus
 NEXT_PUBLIC_GITHUB_BRANCH=master
-NEXT_PUBLIC_GITHUB_TOKEN=your_github_token
+GITHUB_TOKEN=
 ```
+
+The public Syllabus repository can be read without a token. If you use a token
+for a private source repository or higher API limits, set the server-only
+`GITHUB_TOKEN`; the legacy `NEXT_PUBLIC_GITHUB_TOKEN` remains supported as a
+fallback.
 
 ### 3. Available Scripts
 

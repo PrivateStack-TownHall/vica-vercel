@@ -1,7 +1,11 @@
 import { isAxiosError } from "axios";
 import { cache } from "react";
 
-import axios from "@/lib/axios";
+import axios, { axiosUnauthenticated } from "@/lib/axios";
+import {
+  getGithubToken,
+  shouldRetryWithGithubToken,
+} from "@/lib/github-auth";
 import { BASE_URL, GITHUB_BRANCH, GITHUB_OWNER, GITHUB_REPO } from "./constant";
 
 function getGithubErrorMessage(error: unknown, fallback: string): string {
@@ -40,14 +44,32 @@ class GithubService {
     const url = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${encodeURI(
       path,
     )}`;
+    const token = getGithubToken();
 
     try {
-      const response = await axios.get(url, {
+      const response = await axiosUnauthenticated.get(url, {
         responseType: "text",
       });
 
       return response.data;
     } catch (error: unknown) {
+      const status = isAxiosError(error) ? error.response?.status : undefined;
+      if (shouldRetryWithGithubToken(status, token)) {
+        try {
+          const response = await axiosUnauthenticated.get(url, {
+            responseType: "text",
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          });
+          return response.data;
+        } catch (authError: unknown) {
+          throw new Error(
+            getGithubErrorMessage(authError, `Failed to load markdown: ${path}`),
+          );
+        }
+      }
+
       throw new Error(
         getGithubErrorMessage(error, `Failed to load markdown: ${path}`),
       );

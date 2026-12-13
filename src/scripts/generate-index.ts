@@ -8,6 +8,7 @@ dotenv.config({
   path: ".env.local",
 });
 
+import { getGithubToken } from "@/lib/github-auth";
 import {
   buildIndexData,
   type RawModuleTree,
@@ -43,7 +44,7 @@ async function fetchRepoTree(
   branch: string,
 ): Promise<GitTreeEntry[]> {
   const url = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/git/trees/${encodeURIComponent(branch)}`;
-  const token = process.env.GITHUB_TOKEN || process.env.NEXT_PUBLIC_GITHUB_TOKEN;
+  const token = getGithubToken();
 
   const requestTree = async (useAuth: boolean) => {
     const headers: Record<string, string> = {
