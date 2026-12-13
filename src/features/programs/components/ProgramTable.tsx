@@ -18,6 +18,8 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+import { getProgramPath } from "@/constants/routes";
+
 import { Program } from "../types/program.type";
 
 interface ProgramTableProps {
@@ -87,7 +89,7 @@ function ProgramTable({ programs }: ProgramTableProps) {
           {programs.map((program, index) => (
             <TableRow
               key={program.id}
-              onClick={() => router.push(`/programs/${program.slug}`)}
+              onClick={() => router.push(getProgramPath(program.slug))}
               className="
                 cursor-pointer
                 transition-all

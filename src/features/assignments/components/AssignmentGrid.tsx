@@ -4,6 +4,8 @@ import { memo } from "react";
 
 import { useRouter } from "next/navigation";
 
+import { getAssignmentPath } from "@/constants/routes";
+
 import { Assignment } from "../types/assignment.type";
 
 import AssignmentCard from "./AssignmentCard";
@@ -33,7 +35,15 @@ function AssignmentGrid({ assignments }: AssignmentGridProps) {
           program={assignment.programSlug}
           module={assignment.moduleSlug}
           createdAt={assignment.createdAt ?? ""}
-          onClick={() => router.push(`/assignments/${assignment.slug}`)}
+          onClick={() =>
+            router.push(
+              getAssignmentPath(
+                assignment.programSlug,
+                assignment.moduleSlug,
+                assignment.slug,
+              ),
+            )
+          }
         />
       ))}
     </div>

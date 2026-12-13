@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 
 import PageHeader from "@/components/shared/PageHeader";
 
+import { getModulePath, getProgramPath, ROUTES } from "@/constants/routes";
+
 import { Assignment } from "@/features/assignments/types/assignment.type";
 
 // Lazy load: react-markdown + remark-gfm cukup berat, hanya perlu di-load
@@ -47,11 +49,19 @@ export default function AssignmentContent({
         breadcrumbs={[
           {
             label: "Home",
-            href: "/",
+            href: ROUTES.HOME,
           },
           {
-            label: "Assignments",
-            href: "/assignments",
+            label: "Programs",
+            href: ROUTES.PROGRAMS,
+          },
+          {
+            label: assignment.programTitle ?? assignment.programSlug,
+            href: getProgramPath(assignment.programSlug),
+          },
+          {
+            label: assignment.moduleTitle ?? assignment.moduleSlug,
+            href: getModulePath(assignment.programSlug, assignment.moduleSlug),
           },
           {
             label: assignment.title,

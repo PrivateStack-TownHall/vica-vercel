@@ -1,40 +1,23 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 
-import AssignmentContent from "./AssignmentContent";
+import { resolveLegacyAssignmentRedirect } from "@/lib/content-lookup";
 
-import {
-  getAssignments,
-  getAssignmentMarkdown,
-} from "@/features/assignments/api/assignment.api";
-
-interface AssignmentPageProps {
+interface LegacyAssignmentPageProps {
   params: Promise<{
     slug: string;
   }>;
 }
 
-export default async function AssignmentPage({ params }: AssignmentPageProps) {
+export default async function LegacyAssignmentPage({
+  params,
+}: LegacyAssignmentPageProps) {
   const { slug } = await params;
 
-  const assignments = await getAssignments();
+  const target = resolveLegacyAssignmentRedirect(slug);
 
-  const assignment = assignments.find((item) => item.slug === slug);
-
-  if (!assignment) {
+  if (!target) {
     notFound();
   }
 
-  let markdown = "";
-
-  try {
-    markdown = await getAssignmentMarkdown(assignment.githubPath);
-  } catch (error) {
-    console.error(
-      `Failed to fetch markdown for assignment "${assignment.githubPath}":`,
-      error,
-    );
-    markdown = "Konten tugas ini sedang tidak dapat dimuat. Silakan coba lagi nanti.";
-  }
-
-  return <AssignmentContent assignment={assignment} markdown={markdown} />;
+  permanentRedirect(target);
 }

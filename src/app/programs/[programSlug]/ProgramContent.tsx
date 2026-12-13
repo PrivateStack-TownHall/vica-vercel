@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 
 import PageHeader from "@/components/shared/PageHeader";
 
+import { ROUTES } from "@/constants/routes";
+
 import ProgramModules from "@/features/programs/components/ProgramModules";
 
 import { Program } from "@/features/programs/types/program.type";
@@ -32,11 +34,11 @@ export default function ProgramContent({ program }: ProgramContentProps) {
         breadcrumbs={[
           {
             label: "Home",
-            href: "/",
+            href: ROUTES.HOME,
           },
           {
             label: "Programs",
-            href: "/programs",
+            href: ROUTES.PROGRAMS,
           },
           {
             label: program.title,

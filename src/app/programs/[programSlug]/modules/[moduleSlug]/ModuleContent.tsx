@@ -1,18 +1,18 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Download } from "lucide-react";
 
 import PageHeader from "@/components/shared/PageHeader";
-
+import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
-import LessonGrid from "@/features/lessons/components/LessonGrid";
-import AssignmentGrid from "@/features/assignments/components/AssignmentGrid";
-import ResourceGrid from "@/features/resources/components/ResourceGrid";
+import { getProgramPath, ROUTES } from "@/constants/routes";
 
+import AssignmentGrid from "@/features/assignments/components/AssignmentGrid";
+import LessonGrid from "@/features/lessons/components/LessonGrid";
 import { Module } from "@/features/modules/types/module.type";
-import { Button } from "@/components/ui/button";
-import { Download } from "lucide-react";
+import ResourceGrid from "@/features/resources/components/ResourceGrid";
 
 interface ModuleContentProps {
   module: Module;
@@ -38,11 +38,15 @@ export default function ModuleContent({ module }: ModuleContentProps) {
         breadcrumbs={[
           {
             label: "Home",
-            href: "/",
+            href: ROUTES.HOME,
           },
           {
-            label: "Modules",
-            href: "/modules",
+            label: "Programs",
+            href: ROUTES.PROGRAMS,
+          },
+          {
+            label: module.programTitle ?? module.programSlug,
+            href: getProgramPath(module.programSlug),
           },
           {
             label: module.title,

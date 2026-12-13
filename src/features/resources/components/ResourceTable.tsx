@@ -15,6 +15,8 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+import { getResourcePath } from "@/constants/routes";
+
 import { Resource } from "../types/resource.type";
 import { getResourceIcon } from "../utils/getResourceIcon";
 
@@ -64,7 +66,15 @@ function ResourceTable({ resources }: ResourceTableProps) {
                   delay: index * 0.04,
                   duration: 0.25,
                 }}
-                onClick={() => router.push(`/resources/${resource.slug}`)}
+                onClick={() =>
+                  router.push(
+                    getResourcePath(
+                      resource.programSlug,
+                      resource.moduleSlug,
+                      resource.slug,
+                    ),
+                  )
+                }
                 className="cursor-pointer transition-colors duration-200 hover:bg-[#EDF2FF]"
               >
                 <TableCell>
