@@ -1,15 +1,11 @@
-import { data } from "@/lib/data";
-
+import { listLessons } from "@/lib/content-lookup";
 import GithubService from "@/services/github.service";
+import type { Lesson } from "../types/lesson.type";
 
-export async function getLessons() {
-   return data.lessons;
+export async function getLessons(): Promise<Lesson[]> {
+  return listLessons();
 }
 
-export async function getLessonMarkdown(
-   githubPath: string,
-) {
-   return GithubService.getMarkdown(
-      `${githubPath}/README.md`,
-   );
+export async function getLessonMarkdown(githubPath: string) {
+  return GithubService.getMarkdown(`${githubPath}/README.md`);
 }

@@ -1,55 +1,42 @@
 import {
-   Resource,
-   ResourceType,
-} from "../types/resource.type";
+  createStableId,
+  slugifyResourcePath,
+} from "@/utils/slugify";
+import type { GithubItem } from "@/scripts/types";
+import type { Resource, ResourceType } from "../types/resource.type";
 
-function slugify(text: string) {
-   return text
-      .toLowerCase()
-      .replace(/\.[^/.]+$/, "")
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-");
+export interface ResourceParentContext {
+  programSlug: string;
+  moduleSlug: string;
+  moduleGithubPath?: string;
+  programTitle?: string;
+  moduleTitle?: string;
 }
 
 export function mapResource(
-   item: any,
-   programSlug = "",
-   moduleSlug = "",
+  item: Pick<GithubItem, "name" | "path" | "size" | "download_url">,
+  context: ResourceParentContext,
+  resolvedSlug?: string,
 ): Resource {
-   const extension =
-      item.name
-         .split(".")
-         .pop()
-         ?.toLowerCase() || "pdf";
+  const extension = item.name.split(".").pop()?.toLowerCase() || "pdf";
+  const slug =
+    resolvedSlug ??
+    slugifyResourcePath(item.path, context.moduleGithubPath);
 
-   return {
-      id: slugify(item.name),
-
-      slug: slugify(item.name),
-
-      title: item.name,
-
-      description: "",
-
-      type: extension as ResourceType,
-
-      size: item.size
-         ? `${(
-            item.size / 1024
-         ).toFixed(2)} KB`
-         : "0 KB",
-
-      programSlug,
-
-      moduleSlug,
-
-      githubPath: item.path,
-
-      downloadUrl:
-         item.download_url,
-
-      createdAt: "",
-
-      updatedAt: "",
-   };
+  return {
+    id: createStableId("resource", item.path),
+    slug,
+    title: item.name,
+    description: "",
+    type: extension as ResourceType,
+    size: item.size ? `${(item.size / 1024).toFixed(2)} KB` : "0 KB",
+    programSlug: context.programSlug,
+    moduleSlug: context.moduleSlug,
+    programTitle: context.programTitle,
+    moduleTitle: context.moduleTitle,
+    githubPath: item.path,
+    downloadUrl: item.download_url ?? undefined,
+    createdAt: "",
+    updatedAt: "",
+  };
 }

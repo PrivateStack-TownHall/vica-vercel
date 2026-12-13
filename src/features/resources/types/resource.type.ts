@@ -1,32 +1,35 @@
 export type ResourceType =
-   | "pdf"
-   | "ppt"
-   | "zip"
-   | "png"
-   | "jpg"
-   | "docx"
-   | "xlsx"
-   | "figma"
-   | "starter-project";
+  | "pdf"
+  | "ppt"
+  | "zip"
+  | "png"
+  | "jpg"
+  | "docx"
+  | "xlsx"
+  | "figma"
+  | "starter-project";
 
 export interface Resource {
-   id: string;
-   slug: string;
+  id: string;
+  slug: string;
 
-   title: string;
-   description: string;
+  title: string;
+  description: string;
 
-   type: ResourceType;
+  type: ResourceType;
 
-   size: string;
+  size: string;
 
-   programSlug: string;
-   moduleSlug: string;
+  programSlug: string;
+  moduleSlug: string;
 
-   githubPath: string;
+  programTitle?: string;
+  moduleTitle?: string;
 
-   downloadUrl?: string;
+  githubPath: string;
 
-   createdAt: string;
-   updatedAt: string;
+  downloadUrl?: string;
+
+  createdAt: string;
+  updatedAt: string;
 }
