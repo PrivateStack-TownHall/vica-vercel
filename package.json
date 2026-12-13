@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test src/utils/slugify.test.ts src/lib/content-lookup.test.ts src/lib/openapi.test.ts",
     "generate:index": "tsx src/scripts/generate-index.ts"
   },
   "dependencies": {
