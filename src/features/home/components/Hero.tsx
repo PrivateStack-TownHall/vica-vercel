@@ -1,6 +1,9 @@
+import Link from "next/link";
+
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { ROUTES } from "@/constants/routes";
 
 export default function Hero() {
   return (
@@ -20,8 +23,11 @@ export default function Hero() {
         </p>
 
         <div className="mt-8">
-          <Button className="bg-white text-[#0d1b2a] py-1 px-2 rounded-md hover:bg-[#0d1b2a] hover:text-white">
-            Browse Programs
+          <Button
+            asChild
+            className="bg-white text-[#0d1b2a] py-1 px-2 rounded-md hover:bg-[#0d1b2a] hover:text-white"
+          >
+            <Link href={ROUTES.PROGRAMS}>Browse Programs</Link>
           </Button>
         </div>
       </CardContent>

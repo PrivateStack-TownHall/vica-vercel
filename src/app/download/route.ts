@@ -5,8 +5,6 @@ export async function GET(request: NextRequest) {
 
   const url = searchParams.get("url");
 
-  console.log("DOWNLOAD URL:", url);
-
   if (!url) {
     return Response.json(
       {
