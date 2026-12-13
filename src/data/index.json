@@ -1234,20 +1234,20 @@
       "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Default Parameter"
     },
     {
-      "id": "assignment-047796e3e4f6",
-      "slug": "function-declaration-vs-expression",
-      "title": "Function Declaration vs Expression",
-      "programSlug": "javascript",
-      "moduleSlug": "js-07-function",
-      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Declaration vs Expression"
-    },
-    {
       "id": "assignment-6d722ffc52ca",
       "slug": "function-declaration",
       "title": "Function Declaration",
       "programSlug": "javascript",
       "moduleSlug": "js-07-function",
       "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Declaration"
+    },
+    {
+      "id": "assignment-047796e3e4f6",
+      "slug": "function-declaration-vs-expression",
+      "title": "Function Declaration vs Expression",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Declaration vs Expression"
     },
     {
       "id": "assignment-e531e0130d64",

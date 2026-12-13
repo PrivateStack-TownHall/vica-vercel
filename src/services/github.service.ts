@@ -1,6 +1,18 @@
-import axios from "@/lib/axios";
+import { isAxiosError } from "axios";
 import { cache } from "react";
+
+import axios from "@/lib/axios";
 import { BASE_URL, GITHUB_BRANCH, GITHUB_OWNER, GITHUB_REPO } from "./constant";
+
+function getGithubErrorMessage(error: unknown, fallback: string): string {
+  if (isAxiosError<{ message?: string }>(error)) {
+    return error.response?.data?.message || error.message || fallback;
+  }
+  if (error instanceof Error) {
+    return error.message || fallback;
+  }
+  return fallback;
+}
 
 class GithubService {
   private static request = cache(async (path = "") => {
@@ -17,9 +29,9 @@ class GithubService {
       });
 
       return response.data;
-    } catch (error: any) {
+    } catch (error: unknown) {
       throw new Error(
-        error?.response?.data?.message || `GitHub request failed: ${path}`,
+        getGithubErrorMessage(error, `GitHub request failed: ${path}`),
       );
     }
   });
@@ -35,9 +47,9 @@ class GithubService {
       });
 
       return response.data;
-    } catch (error: any) {
+    } catch (error: unknown) {
       throw new Error(
-        error?.response?.data?.message || `Failed to load markdown: ${path}`,
+        getGithubErrorMessage(error, `Failed to load markdown: ${path}`),
       );
     }
   });

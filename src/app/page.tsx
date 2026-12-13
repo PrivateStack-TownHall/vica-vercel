@@ -13,7 +13,7 @@ import {
 } from "@/constants/routes";
 import { data } from "@/lib/data";
 
-import { Hero, Overview, Section } from "@/features/home";
+import { Hero, Section } from "@/features/home";
 
 const sectionVariants = {
   hidden: {
@@ -274,17 +274,6 @@ export default function HomePage() {
         </Section>
       </motion.div>
 
-      <motion.div
-        variants={sectionVariants}
-        transition={{
-          delay: 0.4,
-          duration: 0.4,
-        }}
-      >
-        {/* <Section title="Platform Overview">
-          <Overview />
-        </Section> */}
-      </motion.div>
     </motion.div>
   );
 }
