@@ -1,10 +1,13 @@
 # VICA
 
-![Logo](./public/images/logo.png)
+![VICA Logo](./public/images/logo-landscape.png)
 
-**Vincent's Coding Academy**
+**Vincent's Coding Academy — Learning Portal**  
+*Build. Code. Grow.*
 
-VICA is a modern Learning Management System (LMS) designed for developers, coding bootcamps, mentors, and self-paced learners. The platform focuses on delivering structured learning materials through Programs, Modules, Lessons, Assignments, and Resources with a clean, developer-friendly interface.
+VICA is a GitHub-driven **Learning Portal** and developer curriculum explorer designed for coding bootcamps, mentors, and self-paced learners.
+
+> **Note:** VICA is **not** a traditional LMS (Learning Management System). It does not manage student enrollment, grading workflows, or course administration—instead, it serves as a fast, developer-friendly learning portal that turns a structured GitHub syllabus repository into a clean, browsable web experience.
 
 ## Live Demo
 
@@ -12,94 +15,44 @@ https://vica-navy.vercel.app/
 
 ---
 
-## Vision
-
-Build a modern and scalable learning platform where educational content can be managed directly from GitHub repositories while providing a premium learning experience similar to Linear, Raycast, GitBook, and modern developer documentation platforms.
-
----
-
 ## Core Features
 
 ### Programs
 
-Learning paths that organize educational content into structured curriculums.
+Structured learning paths curated from the [`PrivateStack-TownHall/Syllabus`](https://github.com/PrivateStack-TownHall/Syllabus) repository, including:
 
-Examples:
-
-* Full Stack JavaScript
-* Front End Development
-* Back End Development
-
----
+* Roadmap
+* JavaScript
+* Back End
+* Front End
+* TypeScript
+* OOP MVC
+* Web Design
 
 ### Modules
 
-Each Program contains multiple Modules that group related learning materials.
+Each Program is organized into focused Modules grouping related materials, viewable in both Grid and Table layouts with search filtering.
 
-Examples:
+### Lessons & Assignments
 
-* JavaScript Fundamentals
-* React Fundamentals
-* Express.js
-* Database Design
-
----
-
-### Lessons
-
-Lessons are markdown-based learning materials.
-
-Features:
-
-* Grid View
-* Table View
-* Search
-* Markdown Rendering
-* GitHub Content Integration (planned)
-
----
-
-### Assignments
-
-Coding challenges and practical exercises for students.
-
-Features:
-
-* Grid View
-* Table View
-* Markdown-Based Assignments
-* GitHub Content Integration (planned)
-
----
+Markdown-based learning materials and practical coding challenges rendered directly from `README.md` files in GitHub via `react-markdown` and `remark-gfm`.
 
 ### Resources
 
-Downloadable learning assets.
+Downloadable learning assets with file-type icons and a built-in download proxy endpoint (`/download`).
 
-Supported Resource Types:
+### REST API & Swagger UI
 
-* PDF
-* PPT / PPTX
-* DOCX
-* XLSX
-* ZIP
-* PNG
-* JPG
-* Figma Files
-* Starter Projects
+Read-only JSON endpoints backed by the static syllabus index and documented with OpenAPI 3.0.3:
 
-Features:
-
-* Asset Library Interface
-* Resource Icons by File Type
-* Download Support
-* Resource Details Dialog (planned)
+* Interactive Swagger UI: `/swagger` (alias: `/api-docs`)
+* OpenAPI 3.0.3 JSON spec: `/api/openapi.json`
 
 ---
 
-## Content Structure
+## Content & URL Structure
 
-VICA is designed around a hierarchical learning model.
+VICA follows a hierarchical content model mirrored in its canonical URLs:
 
 ```txt
 Program
@@ -109,146 +62,86 @@ Program
       └── Resources
 ```
 
-Example:
+### Canonical Routes
 
-```txt
-Front End
-│
-├── React Fundamentals
-│   ├── Lessons
-│   ├── Assignments
-│   └── Resources
-│
-├── State Management
-│   ├── Lessons
-│   ├── Assignments
-│   └── Resources
-│
-└── Next.js
-    ├── Lessons
-    ├── Assignments
-    └── Resources
-```
+* `/programs/{programSlug}`
+* `/programs/{programSlug}/modules/{moduleSlug}`
+* `/programs/{programSlug}/modules/{moduleSlug}/lessons/{lessonSlug}`
+* `/programs/{programSlug}/modules/{moduleSlug}/assignments/{assignmentSlug}`
+* `/programs/{programSlug}/modules/{moduleSlug}/resources/{resourceSlug}`
+
+List views remain available at `/programs`, `/modules`, `/lessons`, `/assignments`, and `/resources`. Legacy flat detail URLs automatically redirect (`308 Permanent Redirect`) to their canonical nested paths.
 
 ---
 
 ## GitHub-Driven Architecture
 
-VICA is designed to consume educational content directly from GitHub repositories.
-
-Example repository structure:
+VICA consumes curriculum metadata and content directly from `PrivateStack-TownHall/Syllabus`:
 
 ```txt
-Front End
-│
-├── 1 - React Fundamentals
+1 - JavaScript
+├── JS-00 - Git dan GitHub
 │   ├── lessons
-│   │   ├── Variables
-│   │   │   └── README.md
-│   │   └── Components
+│   │   └── Git dan GitHub
 │   │       └── README.md
-│   │
 │   ├── assignments
-│   │   └── Build Todo App
+│   │   └── Branching
 │   │       └── README.md
-│   │
 │   └── resources
-│       └── Starter Project
-│
-└── 2 - State Management
+│       └── README.md
+└── JS-01 - Introduction to JavaScript
 ```
 
-This architecture allows educators to manage learning materials directly from GitHub while VICA automatically displays them through a user-friendly interface.
+1. **Static Index Snapshot (`src/data/index.json`)**: Generated via `npm run generate:index`, producing clean scoped slugs, deterministic collision handling, and `githubPath`-based stable IDs without modifying the source repository paths.
+2. **Live Markdown Content**: Lesson and Assignment detail pages fetch `README.md` directly from GitHub using each item's `githubPath`.
 
 ---
 
 ## Tech Stack
 
-### Frontend
-
-* Next.js 16
-* TypeScript
-* Tailwind CSS v4
-* Shadcn UI
-* Framer Motion
-* Lucide React
-* React Icons
-
-### State Management
-
-* Zustand
-
-### Data Fetching
-
-* TanStack Query
-* Axios
-
-### Forms
-
-* React Hook Form
-* Zod
-
-### Future Integrations
-
-* GitHub API
-* Markdown Rendering
-* Authentication & Authorization
-* Progress Tracking
-* Certificates
-* AI Learning Assistant
+* **Framework**: Next.js 16 (App Router) & React 19
+* **Language**: TypeScript 5
+* **Styling & UI**: Tailwind CSS v4, Shadcn UI (Radix UI), Framer Motion, Lucide React, React Icons
+* **Data Fetching**: TanStack Query, Axios
+* **Markdown**: `react-markdown`, `remark-gfm`, `@tailwindcss/typography`
+* **API Documentation**: OpenAPI 3.0.3 + Swagger UI (`/swagger`)
 
 ---
 
-## Design Principles
+## Getting Started
 
-VICA follows several core design principles:
+### 1. Install dependencies
 
-* Developer First
-* Modern UI
-* High Readability
-* Minimal Visual Noise
-* Dark Mode Friendly
-* Responsive Design
-* Windows Explorer Inspired Navigation
-* GitBook Inspired Learning Experience
+```bash
+npm install
+```
 
----
+### 2. Configure environment variables
 
-## Current Development Status
+Copy `.env.example` to `.env.local` and configure your GitHub syllabus source:
 
-### Completed
+```env
+NEXT_PUBLIC_GITHUB_OWNER=PrivateStack-TownHall
+NEXT_PUBLIC_GITHUB_REPO=Syllabus
+NEXT_PUBLIC_GITHUB_BRANCH=master
+NEXT_PUBLIC_GITHUB_TOKEN=your_github_token
+```
 
-* Layout System
-* Navigation
-* Programs
-* Modules
-* Lessons
-* Assignments
-* Resources
-* Grid View
-* Table View
-* Search
-* Design System
+### 3. Available Scripts
 
-### In Progress
-
-* Markdown Viewer
-* Lesson Detail Pages
-* Assignment Detail Pages
-
-### Planned
-
-* GitHub Integration
-* Resource Download System
-* Authentication
-* Learning Progress Tracking
-* Certificates
-* AI Features
+```bash
+npm run dev             # Start development server on http://localhost:3015
+npm run build           # Create production build
+npm run start           # Start production server
+npm run lint            # Run ESLint
+npm test                # Run slug, lookup, collision, and OpenAPI tests
+npm run generate:index  # Regenerate src/data/index.json from GitHub Syllabus
+```
 
 ---
 
 ## Author
 
-Vincent Guizot
+**Vincent Guizot**
 
 Built with ❤️ for developers and lifelong learners.
