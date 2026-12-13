@@ -1,24 +1,26 @@
-import { Program } from "../types/program.type";
-
-function slugify(text: string) {
-   return text
-      .toLowerCase()
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-");
-}
+import { createStableId, shortHash, slugify } from "@/utils/slugify";
+import type { GithubItem } from "@/scripts/types";
+import type { Program } from "../types/program.type";
 
 export function mapProgram(
-   item: any,
+  item: Pick<GithubItem, "name" | "path">,
+  resolvedSlug?: string,
 ): Program {
-   return {
-      id: slugify(item.name),
-      slug: slugify(item.name),
-      title: item.name,
-      githubPath: item.path,
-      description: "",
-      level: "",
-      modules: [],
-      createdAt: "",
-      updatedAt: "",
-   };
+  const slug =
+    resolvedSlug ??
+    slugify(item.name, {
+      fallback: `program-${shortHash(item.path, 8)}`,
+    });
+
+  return {
+    id: createStableId("program", item.path),
+    slug,
+    title: item.name,
+    githubPath: item.path,
+    description: "",
+    level: "",
+    modules: [],
+    createdAt: "",
+    updatedAt: "",
+  };
 }

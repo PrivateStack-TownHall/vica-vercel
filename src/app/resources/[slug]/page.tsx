@@ -1,27 +1,23 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 
-import ResourceContent from "./ResourceContent";
+import { resolveLegacyResourceRedirect } from "@/lib/content-lookup";
 
-import { getResources } from "@/features/resources/api/resource.api";
-
-interface ResourceDetailPageProps {
+interface LegacyResourcePageProps {
   params: Promise<{
     slug: string;
   }>;
 }
 
-export default async function ResourceDetailPage({
+export default async function LegacyResourcePage({
   params,
-}: ResourceDetailPageProps) {
+}: LegacyResourcePageProps) {
   const { slug } = await params;
 
-  const resources = await getResources();
+  const target = resolveLegacyResourceRedirect(slug);
 
-  const resource = resources.find((item) => item.slug === slug);
-
-  if (!resource) {
+  if (!target) {
     notFound();
   }
 
-  return <ResourceContent resource={resource} />;
+  permanentRedirect(target);
 }

@@ -16,6 +16,8 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+import { getAssignmentPath } from "@/constants/routes";
+
 import { Assignment } from "../types/assignment.type";
 
 interface AssignmentTableProps {
@@ -61,7 +63,15 @@ function AssignmentTable({ assignments }: AssignmentTableProps) {
                 delay: index * 0.04,
                 duration: 0.25,
               }}
-              onClick={() => router.push(`/assignments/${assignment.slug}`)}
+              onClick={() =>
+                router.push(
+                  getAssignmentPath(
+                    assignment.programSlug,
+                    assignment.moduleSlug,
+                    assignment.slug,
+                  ),
+                )
+              }
               className="cursor-pointer transition-colors duration-200 hover:bg-[#EDF2FF]"
             >
               <TableCell>

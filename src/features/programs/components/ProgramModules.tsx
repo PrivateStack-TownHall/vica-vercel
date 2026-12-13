@@ -4,10 +4,13 @@ import { useRouter } from "next/navigation";
 
 import { FolderOpen } from "lucide-react";
 
+import { getModulePath } from "@/constants/routes";
+
 interface ProgramModule {
   id: string;
   title: string;
   slug: string;
+  programSlug: string;
 }
 
 interface ProgramModulesProps {
@@ -30,7 +33,9 @@ export default function ProgramModules({ modules }: ProgramModulesProps) {
       {modules.map((module) => (
         <div
           key={module.id}
-          onClick={() => router.push(`/modules/${module.slug}`)}
+          onClick={() =>
+            router.push(getModulePath(module.programSlug, module.slug))
+          }
           className="
             cursor-pointer
             rounded-xl

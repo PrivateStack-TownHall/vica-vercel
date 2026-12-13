@@ -18,6 +18,8 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+import { getModulePath } from "@/constants/routes";
+
 import { Module } from "../types/module.type";
 
 interface ModuleTableProps {
@@ -116,7 +118,9 @@ function ModuleTable({ modules }: ModuleTableProps) {
           {modules.map((module, index) => (
             <TableRow
               key={module.id}
-              onClick={() => router.push(`/modules/${module.slug}`)}
+              onClick={() =>
+                router.push(getModulePath(module.programSlug, module.slug))
+              }
               className="
                 cursor-pointer
                 transition-all

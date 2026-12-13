@@ -4,6 +4,8 @@ import { memo } from "react";
 
 import { useRouter } from "next/navigation";
 
+import { getModulePath } from "@/constants/routes";
+
 import { Module } from "../types/module.type";
 
 import ModuleFolderCard from "./ModuleFolderCard";
@@ -33,7 +35,9 @@ function ModuleGrid({ modules }: ModuleGridProps) {
           lessons={module.lessons?.length ?? 0}
           assignments={module.assignments?.length ?? 0}
           resources={module.resources?.length ?? 0}
-          onClick={() => router.push(`/modules/${module.slug}`)}
+          onClick={() =>
+            router.push(getModulePath(module.programSlug, module.slug))
+          }
         />
       ))}
     </div>

@@ -4,6 +4,8 @@ import { memo } from "react";
 
 import { useRouter } from "next/navigation";
 
+import { getLessonPath } from "@/constants/routes";
+
 import { Lesson } from "../types/lesson.type";
 
 import LessonCard from "./LessonCard";
@@ -33,7 +35,11 @@ function LessonGrid({ lessons }: LessonGridProps) {
           program={lesson.programSlug}
           module={lesson.moduleSlug}
           createdAt={lesson.createdAt ?? ""}
-          onClick={() => router.push(`/lessons/${lesson.slug}`)}
+          onClick={() =>
+            router.push(
+              getLessonPath(lesson.programSlug, lesson.moduleSlug, lesson.slug),
+            )
+          }
         />
       ))}
     </div>

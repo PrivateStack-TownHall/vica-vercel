@@ -2,6 +2,7 @@ export interface GithubItem {
   name: string;
   path: string;
   type: "dir" | "file";
+  size?: number;
   download_url?: string | null;
 }
 

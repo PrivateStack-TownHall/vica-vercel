@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 
 import PageHeader from "@/components/shared/PageHeader";
 
+import { getModulePath, getProgramPath, ROUTES } from "@/constants/routes";
+
 import { Lesson } from "@/features/lessons/types/lesson.type";
 
 // Lazy load: react-markdown + remark-gfm cukup berat, hanya perlu di-load
@@ -47,11 +49,19 @@ export default function LessonContent({
         breadcrumbs={[
           {
             label: "Home",
-            href: "/",
+            href: ROUTES.HOME,
           },
           {
-            label: "Lessons",
-            href: "/lessons",
+            label: "Programs",
+            href: ROUTES.PROGRAMS,
+          },
+          {
+            label: lesson.programTitle ?? lesson.programSlug,
+            href: getProgramPath(lesson.programSlug),
+          },
+          {
+            label: lesson.moduleTitle ?? lesson.moduleSlug,
+            href: getModulePath(lesson.programSlug, lesson.moduleSlug),
           },
           {
             label: lesson.title,

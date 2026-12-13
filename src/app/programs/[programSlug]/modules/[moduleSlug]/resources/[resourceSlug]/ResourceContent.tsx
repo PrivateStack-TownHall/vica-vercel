@@ -2,11 +2,13 @@
 
 import { motion } from "framer-motion";
 
-import { Download, Calendar, HardDrive } from "lucide-react";
+import { Calendar, Download, HardDrive } from "lucide-react";
 
 import PageHeader from "@/components/shared/PageHeader";
 
 import { Button } from "@/components/ui/button";
+
+import { getModulePath, getProgramPath, ROUTES } from "@/constants/routes";
 
 import { Resource } from "@/features/resources/types/resource.type";
 import { getResourceIcon } from "@/features/resources/utils/getResourceIcon";
@@ -37,11 +39,19 @@ export default function ResourceContent({ resource }: ResourceContentProps) {
         breadcrumbs={[
           {
             label: "Home",
-            href: "/",
+            href: ROUTES.HOME,
           },
           {
-            label: "Resources",
-            href: "/resources",
+            label: "Programs",
+            href: ROUTES.PROGRAMS,
+          },
+          {
+            label: resource.programTitle ?? resource.programSlug,
+            href: getProgramPath(resource.programSlug),
+          },
+          {
+            label: resource.moduleTitle ?? resource.moduleSlug,
+            href: getModulePath(resource.programSlug, resource.moduleSlug),
           },
           {
             label: resource.title,

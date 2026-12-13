@@ -17,6 +17,8 @@ import {
 
 import { Badge } from "@/components/ui/badge";
 
+import { getLessonPath } from "@/constants/routes";
+
 import { Lesson } from "../types/lesson.type";
 
 interface LessonTableProps {
@@ -62,7 +64,15 @@ function LessonTable({ lessons }: LessonTableProps) {
                 delay: index * 0.04,
                 duration: 0.25,
               }}
-              onClick={() => router.push(`/lessons/${lesson.slug}`)}
+              onClick={() =>
+                router.push(
+                  getLessonPath(
+                    lesson.programSlug,
+                    lesson.moduleSlug,
+                    lesson.slug,
+                  ),
+                )
+              }
               className="cursor-pointer transition-colors duration-200 hover:bg-[#EDF2FF]"
             >
               <TableCell>

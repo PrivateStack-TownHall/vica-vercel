@@ -7,17 +7,12 @@ dotenv.config({
   path: ".env.local",
 });
 
-import slugify from "../utils/slugify";
-
-import type {
-  Assignment,
-  GithubItem,
-  IndexData,
-  Lesson,
-  Module,
-  Program,
-  Resource,
-} from "./types";
+import {
+  buildIndexData,
+  type RawModuleTree,
+  type RawProgramTree,
+} from "./index-builder";
+import type { GithubItem } from "./types";
 
 async function generate() {
   console.log("");
@@ -28,128 +23,91 @@ async function generate() {
 
   const { default: GithubService } = await import("../services/github.service");
 
-  const programs: Program[] = [];
-  const modules: Module[] = [];
-  const lessons: Lesson[] = [];
-  const assignments: Assignment[] = [];
-  const resources: Resource[] = [];
-
   console.log("📦 Fetching API...");
 
   const githubPrograms = (await GithubService.getPrograms()) as GithubItem[];
-
   const programFolders = githubPrograms.filter((item) => item.type === "dir");
+  const programTrees: RawProgramTree[] = [];
 
-  for (const program of programFolders) {
-    const programSlug = slugify(program.name);
-
-    programs.push({
-      id: programSlug,
-      slug: programSlug,
-      title: program.name,
-      githubPath: program.path,
-    });
-
-    let githubModules: GithubItem[];
+  for (const programFolder of programFolders) {
+    let githubModules: GithubItem[] = [];
 
     try {
       githubModules = (await GithubService.getModules(
-        program.name,
+        programFolder.name,
       )) as GithubItem[];
     } catch {
-      continue;
+      githubModules = [];
     }
 
     const moduleFolders = githubModules.filter((item) => item.type === "dir");
+    const moduleTrees: RawModuleTree[] = [];
 
-    for (const module of moduleFolders) {
-      const moduleSlug = `${programSlug}-${slugify(module.name)}`;
-
-      modules.push({
-        id: moduleSlug,
-        slug: moduleSlug,
-        title: module.name,
-        programSlug,
-        githubPath: module.path,
-      });
+    for (const moduleFolder of moduleFolders) {
+      let lessons: RawModuleTree["lessons"] = [];
+      let assignments: RawModuleTree["assignments"] = [];
+      let resources: RawModuleTree["resources"] = [];
 
       try {
         const lessonFolders = (await GithubService.getLessons(
-          program.name,
-          module.name,
+          programFolder.name,
+          moduleFolder.name,
         )) as GithubItem[];
 
-        lessons.push(
-          ...lessonFolders
-            .filter((item) => item.type === "dir")
-            .map(
-              (item): Lesson => ({
-                id: `${moduleSlug}-${slugify(item.name)}`,
-                slug: `${moduleSlug}-${slugify(item.name)}`,
-                title: item.name,
-                programSlug,
-                moduleSlug,
-                githubPath: item.path,
-              }),
-            ),
-        );
+        lessons = lessonFolders
+          .filter((item) => item.type === "dir")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+          }));
       } catch {}
 
       try {
         const assignmentFolders = (await GithubService.getAssignments(
-          program.name,
-          module.name,
+          programFolder.name,
+          moduleFolder.name,
         )) as GithubItem[];
 
-        assignments.push(
-          ...assignmentFolders
-            .filter((item) => item.type === "dir")
-            .map(
-              (item): Assignment => ({
-                id: `${moduleSlug}-${slugify(item.name)}`,
-                slug: `${moduleSlug}-${slugify(item.name)}`,
-                title: item.name,
-                programSlug,
-                moduleSlug,
-                githubPath: item.path,
-              }),
-            ),
-        );
+        assignments = assignmentFolders
+          .filter((item) => item.type === "dir")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+          }));
       } catch {}
 
       try {
         const resourceFiles = (await GithubService.getResources(
-          program.name,
-          module.name,
+          programFolder.name,
+          moduleFolder.name,
         )) as GithubItem[];
 
-        resources.push(
-          ...resourceFiles
-            .filter((item) => item.type === "file")
-            .map(
-              (item): Resource => ({
-                id: slugify(item.path),
-                slug: slugify(item.path),
-                title: item.name,
-                programSlug,
-                moduleSlug,
-                githubPath: item.path,
-                downloadUrl: item.download_url ?? null,
-              }),
-            ),
-        );
+        resources = resourceFiles
+          .filter((item) => item.type === "file")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+            downloadUrl: item.download_url ?? null,
+          }));
       } catch {}
+
+      moduleTrees.push({
+        title: moduleFolder.name,
+        githubPath: moduleFolder.path,
+        lessons,
+        assignments,
+        resources,
+      });
     }
+
+    programTrees.push({
+      title: programFolder.name,
+      githubPath: programFolder.path,
+      modules: moduleTrees,
+    });
   }
 
-  const output: IndexData = {
-    programs,
-    modules,
-    lessons,
-    assignments,
-    resources,
-  };
-
+  const output = buildIndexData(programTrees);
   const outputDir = path.join(process.cwd(), "src", "data");
 
   await fs.mkdir(outputDir, {
@@ -158,17 +116,17 @@ async function generate() {
 
   await fs.writeFile(
     path.join(outputDir, "index.json"),
-    JSON.stringify(output, null, 2),
+    `${JSON.stringify(output, null, 2)}\n`,
   );
 
   console.log("✅ index.json generated");
 
   console.table({
-    Programs: programs.length,
-    Modules: modules.length,
-    Lessons: lessons.length,
-    Assignments: assignments.length,
-    Resources: resources.length,
+    Programs: output.programs.length,
+    Modules: output.modules.length,
+    Lessons: output.lessons.length,
+    Assignments: output.assignments.length,
+    Resources: output.resources.length,
   });
 }
 
