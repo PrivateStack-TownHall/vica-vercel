@@ -6,6 +6,11 @@ import { motion } from "framer-motion";
 
 import { Folder, FileText, ClipboardCheck } from "lucide-react";
 
+import {
+  getAssignmentPath,
+  getLessonPath,
+  getProgramPath,
+} from "@/constants/routes";
 import { data } from "@/lib/data";
 
 import { Hero, Overview, Section } from "@/features/home";
@@ -78,7 +83,7 @@ export default function HomePage() {
                 whileTap={{
                   scale: 0.97,
                 }}
-                onClick={() => router.push(`/programs/${program.slug}`)}
+                onClick={() => router.push(getProgramPath(program.slug))}
                 className="
                     flex
                     cursor-pointer
@@ -147,7 +152,15 @@ export default function HomePage() {
                 whileHover={{
                   x: 4,
                 }}
-                onClick={() => router.push(`/lessons/${lesson.slug}`)}
+                onClick={() =>
+                  router.push(
+                    getLessonPath(
+                      lesson.programSlug,
+                      lesson.moduleSlug,
+                      lesson.slug,
+                    ),
+                  )
+                }
                 className="
                     flex
                     cursor-pointer
@@ -216,7 +229,15 @@ export default function HomePage() {
                 whileHover={{
                   x: 4,
                 }}
-                onClick={() => router.push(`/assignments/${assignment.slug}`)}
+                onClick={() =>
+                  router.push(
+                    getAssignmentPath(
+                      assignment.programSlug,
+                      assignment.moduleSlug,
+                      assignment.slug,
+                    ),
+                  )
+                }
                 className="
                     flex
                     cursor-pointer

@@ -1,6 +1,10 @@
 "use client";
 
+import { memo } from "react";
+
 import { useRouter } from "next/navigation";
+
+import { getProgramPath } from "@/constants/routes";
 
 import ProgramFolderCard from "./ProgramFolderCard";
 import { Program } from "../types/program.type";
@@ -9,7 +13,7 @@ interface ProgramGridProps {
   programs: Program[];
 }
 
-export default function ProgramGrid({ programs }: ProgramGridProps) {
+function ProgramGrid({ programs }: ProgramGridProps) {
   const router = useRouter();
 
   return (
@@ -26,9 +30,11 @@ export default function ProgramGrid({ programs }: ProgramGridProps) {
         <ProgramFolderCard
           key={program.id}
           title={program.title}
-          onClick={() => router.push(`/programs/${program.slug}`)}
+          onClick={() => router.push(getProgramPath(program.slug))}
         />
       ))}
     </div>
   );
 }
+
+export default memo(ProgramGrid);

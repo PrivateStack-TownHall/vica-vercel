@@ -1,7 +1,9 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import { memo } from "react";
 
+import { useRouter } from "next/navigation";
+import { motion } from "framer-motion";
 import { BookOpen } from "lucide-react";
 
 import {
@@ -13,64 +15,100 @@ import {
   TableRow,
 } from "@/components/ui/table";
 
+import { Badge } from "@/components/ui/badge";
+
+import { getLessonPath } from "@/constants/routes";
+
 import { Lesson } from "../types/lesson.type";
 
 interface LessonTableProps {
   lessons: Lesson[];
 }
 
-export default function LessonTable({ lessons }: LessonTableProps) {
+const MotionTableRow = motion(TableRow);
+
+function LessonTable({ lessons }: LessonTableProps) {
   const router = useRouter();
 
   return (
-    <div
-      className="
-        overflow-hidden
-        rounded-2xl
-        border
-        border-[#D9E2F2]
-        bg-white
-        shadow-sm
-      "
+    <motion.div
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.3 }}
+      className="overflow-hidden rounded-2xl border border-[#D9E2F2] bg-white shadow-sm"
     >
       <Table>
         <TableHeader>
-          <TableRow className="bg-[#F8FAFF]">
-            <TableHead>Lesson</TableHead>
-            <TableHead>Program</TableHead>
-            <TableHead>Module</TableHead>
+          <TableRow className="bg-[#F8FAFF] hover:bg-[#F8FAFF]">
+            <TableHead className="h-14 font-semibold text-[#0D1B2A]">
+              Lesson
+            </TableHead>
+
+            <TableHead className="font-semibold text-[#0D1B2A]">
+              Program
+            </TableHead>
+
+            <TableHead className="font-semibold text-[#0D1B2A]">
+              Module
+            </TableHead>
           </TableRow>
         </TableHeader>
 
         <TableBody>
-          {lessons.map((lesson) => (
-            <TableRow
+          {lessons.map((lesson, index) => (
+            <MotionTableRow
               key={lesson.id}
-              onClick={() => router.push(`/lessons/${lesson.slug}`)}
-              className="
-                cursor-pointer
-                hover:bg-[#EDF2FF]
-              "
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                delay: index * 0.04,
+                duration: 0.25,
+              }}
+              onClick={() =>
+                router.push(
+                  getLessonPath(
+                    lesson.programSlug,
+                    lesson.moduleSlug,
+                    lesson.slug,
+                  ),
+                )
+              }
+              className="cursor-pointer transition-colors duration-200 hover:bg-[#EDF2FF]"
             >
               <TableCell>
                 <div className="flex items-center gap-3">
-                  <BookOpen size={18} className="text-[#5477A6]" />
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#EDF2FF]">
+                    <BookOpen size={20} className="text-[#5477A6]" />
+                  </div>
 
                   <div>
-                    <p className="font-medium">{lesson.title}</p>
+                    <p className="font-semibold text-[#0D1B2A]">
+                      {lesson.title}
+                    </p>
 
                     <p className="text-xs text-slate-500">Markdown Lesson</p>
                   </div>
                 </div>
               </TableCell>
 
-              <TableCell>{lesson.programSlug ?? "-"}</TableCell>
+              <TableCell>
+                <Badge
+                  variant="outline"
+                  className="border-[#5477A6] bg-[#EDF2FF] text-[#5477A6]"
+                >
+                  {lesson.programTitle ?? lesson.programSlug ?? "-"}
+                </Badge>
+              </TableCell>
 
-              <TableCell>{lesson.moduleSlug ?? "-"}</TableCell>
-            </TableRow>
+              <TableCell className="text-slate-700">
+                {lesson.moduleTitle ?? lesson.moduleSlug ?? "-"}
+              </TableCell>
+            </MotionTableRow>
           ))}
         </TableBody>
       </Table>
-    </div>
+    </motion.div>
   );
 }
+
+export default memo(LessonTable);

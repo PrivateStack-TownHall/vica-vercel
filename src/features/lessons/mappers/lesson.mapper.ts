@@ -1,36 +1,36 @@
-import { Lesson } from "../types/lesson.type";
+import { createStableId, shortHash, slugify } from "@/utils/slugify";
+import type { GithubItem } from "@/scripts/types";
+import type { Lesson } from "../types/lesson.type";
 
-function slugify(text: string) {
-   return text
-      .toLowerCase()
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-");
+export interface LessonParentContext {
+  programSlug: string;
+  moduleSlug: string;
+  programTitle?: string;
+  moduleTitle?: string;
 }
 
 export function mapLesson(
-   item: any,
-   programTitle = "",
-   moduleTitle = "",
+  item: Pick<GithubItem, "name" | "path">,
+  context: LessonParentContext,
+  resolvedSlug?: string,
 ): Lesson {
-   const slug = `${slugify(programTitle)}-${slugify(moduleTitle)}-${slugify(item.name)}`;
+  const slug =
+    resolvedSlug ??
+    slugify(item.name, {
+      fallback: `lesson-${shortHash(item.path, 8)}`,
+    });
 
-   return {
-      id: slug,
-      slug,
-
-      title: item.name,
-
-      githubPath: item.path,
-
-      programSlug: slugify(programTitle),
-      moduleSlug: slugify(moduleTitle),
-
-      programTitle,
-      moduleTitle,
-
-      description: "",
-
-      createdAt: "",
-      updatedAt: "",
-   };
+  return {
+    id: createStableId("lesson", item.path),
+    slug,
+    title: item.name,
+    githubPath: item.path,
+    programSlug: context.programSlug,
+    moduleSlug: context.moduleSlug,
+    programTitle: context.programTitle ?? "",
+    moduleTitle: context.moduleTitle ?? "",
+    description: "",
+    createdAt: "",
+    updatedAt: "",
+  };
 }

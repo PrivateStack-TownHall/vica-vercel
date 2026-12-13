@@ -1,19 +1,6 @@
-import { data } from "@/lib/data";
+import { listModules } from "@/lib/content-lookup";
+import type { Module } from "../types/module.type";
 
-export async function getModules() {
-   return data.modules.map((module) => ({
-      ...module,
-      lessons: data.lessons.filter(
-         (lesson) =>
-            lesson.moduleSlug === module.slug,
-      ),
-      assignments: data.assignments.filter(
-         (assignment) =>
-            assignment.moduleSlug === module.slug,
-      ),
-      resources: data.resources.filter(
-         (resource) =>
-            resource.moduleSlug === module.slug,
-      ),
-   }));
+export async function getModules(): Promise<Module[]> {
+  return listModules();
 }

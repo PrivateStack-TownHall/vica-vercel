@@ -4,214 +4,134 @@ import path from "path";
 import dotenv from "dotenv";
 
 dotenv.config({
-   path: ".env.local",
+  path: ".env.local",
 });
 
-function slugify(text: string) {
-   return text
-      .toLowerCase()
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-");
-}
+import {
+  buildIndexData,
+  type RawModuleTree,
+  type RawProgramTree,
+} from "./index-builder";
+import type { GithubItem } from "./types";
 
 async function generate() {
-   const { default: GithubService } = await import(
-      "../services/github.service"
-   );
+  console.log("");
+  console.log("========================================");
+  console.log("🚀 VICA Index Generator");
+  console.log("========================================");
+  console.log("");
 
-   const programs: any[] = [];
-   const modules: any[] = [];
-   const lessons: any[] = [];
-   const assignments: any[] = [];
-   const resources: any[] = [];
+  const { default: GithubService } = await import("../services/github.service");
 
-   const githubPrograms =
-      await GithubService.getPrograms();
+  console.log("📦 Fetching API...");
 
-   const programFolders =
-      githubPrograms.filter(
-         (item: any) =>
-            item.type === "dir",
-      );
+  const githubPrograms = (await GithubService.getPrograms()) as GithubItem[];
+  const programFolders = githubPrograms.filter((item) => item.type === "dir");
+  const programTrees: RawProgramTree[] = [];
 
-   for (const program of programFolders) {
-      const programSlug = slugify(
-         program.name,
-      );
+  for (const programFolder of programFolders) {
+    let githubModules: GithubItem[] = [];
 
-      programs.push({
-         id: programSlug,
-         slug: programSlug,
-         title: program.name,
-         githubPath: program.path,
-      });
+    try {
+      githubModules = (await GithubService.getModules(
+        programFolder.name,
+      )) as GithubItem[];
+    } catch {
+      githubModules = [];
+    }
 
-      let githubModules: any[] = [];
+    const moduleFolders = githubModules.filter((item) => item.type === "dir");
+    const moduleTrees: RawModuleTree[] = [];
+
+    for (const moduleFolder of moduleFolders) {
+      let lessons: RawModuleTree["lessons"] = [];
+      let assignments: RawModuleTree["assignments"] = [];
+      let resources: RawModuleTree["resources"] = [];
 
       try {
-         githubModules =
-            await GithubService.getModules(
-               program.name,
-            );
-      } catch {
-         continue;
-      }
+        const lessonFolders = (await GithubService.getLessons(
+          programFolder.name,
+          moduleFolder.name,
+        )) as GithubItem[];
 
-      const moduleFolders =
-         githubModules.filter(
-            (item: any) =>
-               item.type === "dir",
-         );
+        lessons = lessonFolders
+          .filter((item) => item.type === "dir")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+          }));
+      } catch {}
 
-      for (const module of moduleFolders) {
-         const moduleSlug = `${programSlug}-${slugify(module.name)}`;
+      try {
+        const assignmentFolders = (await GithubService.getAssignments(
+          programFolder.name,
+          moduleFolder.name,
+        )) as GithubItem[];
 
-         modules.push({
-            id: moduleSlug,
-            slug: moduleSlug,
-            title: module.name,
-            programSlug,
-            githubPath: module.path,
-         });
+        assignments = assignmentFolders
+          .filter((item) => item.type === "dir")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+          }));
+      } catch {}
 
-         try {
-            const lessonFolders =
-               await GithubService.getLessons(
-                  program.name,
-                  module.name,
-               );
+      try {
+        const resourceFiles = (await GithubService.getResources(
+          programFolder.name,
+          moduleFolder.name,
+        )) as GithubItem[];
 
-            lessons.push(
-               ...lessonFolders
-                  .filter(
-                     (item: any) =>
-                        item.type === "dir",
-                  )
-                  .map((item: any) => ({
-                     id: `${moduleSlug}-${slugify(item.name)}`,
-                     slug: `${moduleSlug}-${slugify(item.name)}`,
-                     title: item.name,
-                     programSlug,
-                     moduleSlug,
-                     githubPath: item.path,
-                  })),
-            );
-         } catch { }
+        resources = resourceFiles
+          .filter((item) => item.type === "file")
+          .map((item) => ({
+            title: item.name,
+            githubPath: item.path,
+            downloadUrl: item.download_url ?? null,
+          }));
+      } catch {}
 
-         try {
-            const assignmentFolders =
-               await GithubService.getAssignments(
-                  program.name,
-                  module.name,
-               );
+      moduleTrees.push({
+        title: moduleFolder.name,
+        githubPath: moduleFolder.path,
+        lessons,
+        assignments,
+        resources,
+      });
+    }
 
-            assignments.push(
-               ...assignmentFolders
-                  .filter(
-                     (item: any) =>
-                        item.type === "dir",
-                  )
-                  .map((item: any) => ({
-                     id: `${moduleSlug}-${slugify(item.name)}`,
-                     slug: `${moduleSlug}-${slugify(item.name)}`,
-                     title: item.name,
-                     programSlug,
-                     moduleSlug,
-                     githubPath: item.path,
-                  })),
-            );
-         } catch { }
+    programTrees.push({
+      title: programFolder.name,
+      githubPath: programFolder.path,
+      modules: moduleTrees,
+    });
+  }
 
-         try {
-            const resourceFiles =
-               await GithubService.getResources(
-                  program.name,
-                  module.name,
-               );
+  const output = buildIndexData(programTrees);
+  const outputDir = path.join(process.cwd(), "src", "data");
 
-            resources.push(
-               ...resourceFiles
-                  .filter(
-                     (item: any) =>
-                        item.type === "file",
-                  )
-                  .map((item: any) => ({
-                     id: slugify(item.path),
+  await fs.mkdir(outputDir, {
+    recursive: true,
+  });
 
-                     slug: slugify(item.path),
+  await fs.writeFile(
+    path.join(outputDir, "index.json"),
+    `${JSON.stringify(output, null, 2)}\n`,
+  );
 
-                     title: item.name,
+  console.log("✅ index.json generated");
 
-                     programSlug,
-
-                     moduleSlug,
-
-                     githubPath:
-                        item.path,
-
-                     downloadUrl:
-                        item.download_url,
-                  })),
-            );
-         } catch { }
-      }
-   }
-
-   const output = {
-      programs,
-      modules,
-      lessons,
-      assignments,
-      resources,
-   };
-
-   const outputDir = path.join(
-      process.cwd(),
-      "src",
-      "data",
-   );
-
-   await fs.mkdir(
-      outputDir,
-      {
-         recursive: true,
-      },
-   );
-
-   const outputPath = path.join(
-      outputDir,
-      "index.json",
-   );
-
-   await fs.writeFile(
-      outputPath,
-      JSON.stringify(
-         output,
-         null,
-         2,
-      ),
-   );
-
-   console.log(
-      "✅ index.json generated",
-   );
-
-   console.log({
-      programs:
-         programs.length,
-
-      modules:
-         modules.length,
-
-      lessons:
-         lessons.length,
-
-      assignments:
-         assignments.length,
-
-      resources:
-         resources.length,
-   });
+  console.table({
+    Programs: output.programs.length,
+    Modules: output.modules.length,
+    Lessons: output.lessons.length,
+    Assignments: output.assignments.length,
+    Resources: output.resources.length,
+  });
 }
 
-generate().catch(console.error);
+generate().catch((error) => {
+  console.error("❌ Failed to generate index.json");
+  console.error(error);
+  process.exit(1);
+});

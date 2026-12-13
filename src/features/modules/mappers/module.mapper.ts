@@ -1,40 +1,31 @@
-import { Module } from "../types/module.type";
-
-function slugify(text: string) {
-   return text
-      .toLowerCase()
-      .replace(/[^a-z0-9\s-]/g, "")
-      .replace(/\s+/g, "-");
-}
+import { createStableId, shortHash, slugify } from "@/utils/slugify";
+import type { GithubItem } from "@/scripts/types";
+import type { Module } from "../types/module.type";
 
 export function mapModule(
-   item: any,
-   programSlug: string,
-   programTitle: string,
+  item: Pick<GithubItem, "name" | "path">,
+  programSlug: string,
+  programTitle: string,
+  resolvedSlug?: string,
 ): Module {
-   return {
-      id: `${programSlug}-${slugify(item.name)}`,
+  const slug =
+    resolvedSlug ??
+    slugify(item.name, {
+      fallback: `module-${shortHash(item.path, 8)}`,
+    });
 
-      slug: `${programSlug}-${slugify(item.name)}`,
-
-      title: item.name,
-
-      description: "",
-
-      githubPath: item.path,
-
-      programSlug,
-
-      programTitle,
-
-      lessons: [],
-
-      assignments: [],
-
-      resources: [],
-
-      createdAt: "",
-
-      updatedAt: "",
-   };
+  return {
+    id: createStableId("module", item.path),
+    slug,
+    title: item.name,
+    description: "",
+    githubPath: item.path,
+    programSlug,
+    programTitle,
+    lessons: [],
+    assignments: [],
+    resources: [],
+    createdAt: "",
+    updatedAt: "",
+  };
 }

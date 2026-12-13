@@ -1,6 +1,10 @@
 "use client";
 
+import { memo } from "react";
+
 import { useRouter } from "next/navigation";
+
+import { getResourcePath } from "@/constants/routes";
 
 import { Resource } from "../types/resource.type";
 
@@ -10,7 +14,7 @@ interface ResourceGridProps {
   resources: Resource[];
 }
 
-export default function ResourceGrid({ resources }: ResourceGridProps) {
+function ResourceGrid({ resources }: ResourceGridProps) {
   const router = useRouter();
 
   return (
@@ -33,9 +37,19 @@ export default function ResourceGrid({ resources }: ResourceGridProps) {
           module={resource.moduleSlug}
           type={resource.type}
           size={resource.size}
-          onClick={() => router.push(`/resources/${resource.slug}`)}
+          onClick={() =>
+            router.push(
+              getResourcePath(
+                resource.programSlug,
+                resource.moduleSlug,
+                resource.slug,
+              ),
+            )
+          }
         />
       ))}
     </div>
   );
 }
+
+export default memo(ResourceGrid);

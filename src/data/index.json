@@ -1,970 +1,3763 @@
 {
   "programs": [
     {
-      "id": "back-end",
-      "slug": "back-end",
-      "title": "Back End",
-      "githubPath": "Back End"
+      "id": "program-be14ab4a28e7",
+      "slug": "roadmap",
+      "title": "0 - Roadmap",
+      "githubPath": "0 - Roadmap"
     },
     {
-      "id": "front-end",
-      "slug": "front-end",
-      "title": "Front End",
-      "githubPath": "Front End"
-    },
-    {
-      "id": "javascript",
+      "id": "program-75afef402d41",
       "slug": "javascript",
-      "title": "JavaScript",
-      "githubPath": "JavaScript"
+      "title": "1 - JavaScript",
+      "githubPath": "1 - JavaScript"
     },
     {
-      "id": "typescript",
+      "id": "program-1137d112122e",
+      "slug": "back-end",
+      "title": "2 - Back End",
+      "githubPath": "2 - Back End"
+    },
+    {
+      "id": "program-527b916d41c9",
+      "slug": "front-end",
+      "title": "3 - Front End",
+      "githubPath": "3 - Front End"
+    },
+    {
+      "id": "program-8c937d49eedd",
       "slug": "typescript",
-      "title": "TypeScript",
-      "githubPath": "TypeScript"
+      "title": "4 - TypeScript",
+      "githubPath": "4 - TypeScript"
     },
     {
-      "id": "web-design",
+      "id": "program-83ba39976040",
+      "slug": "oop-mvc",
+      "title": "5 - OOP MVC",
+      "githubPath": "5 - OOP MVC"
+    },
+    {
+      "id": "program-81dfd3a4604e",
       "slug": "web-design",
-      "title": "Web Design",
-      "githubPath": "Web Design"
+      "title": "6 - Web Design",
+      "githubPath": "6 - Web Design"
     }
   ],
   "modules": [
     {
-      "id": "back-end-1---nodejs-and-expressjs",
-      "slug": "back-end-1---nodejs-and-expressjs",
-      "title": "1 - Nodejs and Expressjs",
-      "programSlug": "back-end",
-      "githubPath": "Back End/1 - Nodejs and Expressjs"
+      "id": "module-f2b6c17a0270",
+      "slug": "career-path",
+      "title": "Career Path",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Career Path"
     },
     {
-      "id": "back-end-10---render-deployment",
-      "slug": "back-end-10---render-deployment",
-      "title": "10 - Render Deployment",
-      "programSlug": "back-end",
-      "githubPath": "Back End/10 - Render Deployment"
+      "id": "module-5653c5ba706c",
+      "slug": "installations",
+      "title": "Installations",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Installations"
     },
     {
-      "id": "back-end-11---study-case-part-1",
-      "slug": "back-end-11---study-case-part-1",
-      "title": "11 - Study Case Part 1",
-      "programSlug": "back-end",
-      "githubPath": "Back End/11 - Study Case Part 1"
+      "id": "module-d36f40b7e8a0",
+      "slug": "technology-stack",
+      "title": "Technology Stack",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Technology Stack"
     },
     {
-      "id": "back-end-12---study-case-part-2",
-      "slug": "back-end-12---study-case-part-2",
-      "title": "12 - Study Case Part 2",
-      "programSlug": "back-end",
-      "githubPath": "Back End/12 - Study Case Part 2"
-    },
-    {
-      "id": "back-end-2---database-introduction",
-      "slug": "back-end-2---database-introduction",
-      "title": "2 - Database Introduction",
-      "programSlug": "back-end",
-      "githubPath": "Back End/2 - Database Introduction"
-    },
-    {
-      "id": "back-end-3---postgressql-and-sequelize",
-      "slug": "back-end-3---postgressql-and-sequelize",
-      "title": "3 - PostgresSQL and Sequelize",
-      "programSlug": "back-end",
-      "githubPath": "Back End/3 - PostgresSQL and Sequelize"
-    },
-    {
-      "id": "back-end-4---entity-relational-diagram",
-      "slug": "back-end-4---entity-relational-diagram",
-      "title": "4 - Entity Relational Diagram",
-      "programSlug": "back-end",
-      "githubPath": "Back End/4 - Entity Relational Diagram"
-    },
-    {
-      "id": "back-end-5---crud-study-case-part-1",
-      "slug": "back-end-5---crud-study-case-part-1",
-      "title": "5 - CRUD Study Case Part 1",
-      "programSlug": "back-end",
-      "githubPath": "Back End/5 - CRUD Study Case Part 1"
-    },
-    {
-      "id": "back-end-6---crud-study-case-part-2",
-      "slug": "back-end-6---crud-study-case-part-2",
-      "title": "6 - CRUD Study Case Part 2",
-      "programSlug": "back-end",
-      "githubPath": "Back End/6 - CRUD Study Case Part 2"
-    },
-    {
-      "id": "back-end-7---advanced-query",
-      "slug": "back-end-7---advanced-query",
-      "title": "7 - Advanced Query",
-      "programSlug": "back-end",
-      "githubPath": "Back End/7 - Advanced Query"
-    },
-    {
-      "id": "back-end-8---auth-and-rbac",
-      "slug": "back-end-8---auth-and-rbac",
-      "title": "8 - Auth and RBAC",
-      "programSlug": "back-end",
-      "githubPath": "Back End/8 - Auth and RBAC"
-    },
-    {
-      "id": "back-end-9---cors-multer-etc",
-      "slug": "back-end-9---cors-multer-etc",
-      "title": "9 - CORS Multer Etc",
-      "programSlug": "back-end",
-      "githubPath": "Back End/9 - CORS Multer Etc"
-    },
-    {
-      "id": "front-end-1---react-components",
-      "slug": "front-end-1---react-components",
-      "title": "1 - React Components",
-      "programSlug": "front-end",
-      "githubPath": "Front End/1 - React Components"
-    },
-    {
-      "id": "front-end-10---vercel-deployment",
-      "slug": "front-end-10---vercel-deployment",
-      "title": "10 - Vercel Deployment",
-      "programSlug": "front-end",
-      "githubPath": "Front End/10 - Vercel Deployment"
-    },
-    {
-      "id": "front-end-11---study-case-part-1",
-      "slug": "front-end-11---study-case-part-1",
-      "title": "11 - Study Case Part 1",
-      "programSlug": "front-end",
-      "githubPath": "Front End/11 - Study Case Part 1"
-    },
-    {
-      "id": "front-end-12---study-case-part-2",
-      "slug": "front-end-12---study-case-part-2",
-      "title": "12 - Study Case Part 2",
-      "programSlug": "front-end",
-      "githubPath": "Front End/12 - Study Case Part 2"
-    },
-    {
-      "id": "front-end-2---event-handlers",
-      "slug": "front-end-2---event-handlers",
-      "title": "2 - Event Handlers",
-      "programSlug": "front-end",
-      "githubPath": "Front End/2 - Event Handlers"
-    },
-    {
-      "id": "front-end-3---tailwindcss",
-      "slug": "front-end-3---tailwindcss",
-      "title": "3 - TailwindCSS",
-      "programSlug": "front-end",
-      "githubPath": "Front End/3 - TailwindCSS"
-    },
-    {
-      "id": "front-end-4---react-hooks-and-fetch-api",
-      "slug": "front-end-4---react-hooks-and-fetch-api",
-      "title": "4 - React Hooks and Fetch API",
-      "programSlug": "front-end",
-      "githubPath": "Front End/4 - React Hooks and Fetch API"
-    },
-    {
-      "id": "front-end-5---react-router-dom",
-      "slug": "front-end-5---react-router-dom",
-      "title": "5 - React Router DOM",
-      "programSlug": "front-end",
-      "githubPath": "Front End/5 - React Router DOM"
-    },
-    {
-      "id": "front-end-6---crud-study-case",
-      "slug": "front-end-6---crud-study-case",
-      "title": "6 - CRUD Study Case",
-      "programSlug": "front-end",
-      "githubPath": "Front End/6 - CRUD Study Case"
-    },
-    {
-      "id": "front-end-7---advanced-hooks",
-      "slug": "front-end-7---advanced-hooks",
-      "title": "7 - Advanced Hooks",
-      "programSlug": "front-end",
-      "githubPath": "Front End/7 - Advanced Hooks"
-    },
-    {
-      "id": "front-end-8---auth-and-rbac",
-      "slug": "front-end-8---auth-and-rbac",
-      "title": "8 - Auth and RBAC",
-      "programSlug": "front-end",
-      "githubPath": "Front End/8 - Auth and RBAC"
-    },
-    {
-      "id": "front-end-9---shadcnui-tanstackquery-zod-reacthookform",
-      "slug": "front-end-9---shadcnui-tanstackquery-zod-reacthookform",
-      "title": "9 - ShadcnUi TanStackQuery Zod ReactHookForm",
-      "programSlug": "front-end",
-      "githubPath": "Front End/9 - ShadcnUi TanStackQuery Zod ReactHookForm"
-    },
-    {
-      "id": "javascript-1---introduction-to-javascript",
-      "slug": "javascript-1---introduction-to-javascript",
-      "title": "1 - Introduction To JavaScript",
+      "id": "module-cd3295b69b59",
+      "slug": "js-00-git-dan-github",
+      "title": "JS-00 - Git dan GitHub",
       "programSlug": "javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript"
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub"
     },
     {
-      "id": "javascript-2---variables-data-type",
-      "slug": "javascript-2---variables-data-type",
-      "title": "2 - Variables Data Type",
+      "id": "module-fbfde7159aa6",
+      "slug": "js-01-introduction-to-javascript",
+      "title": "JS-01 - Introduction to JavaScript",
       "programSlug": "javascript",
-      "githubPath": "JavaScript/2 - Variables Data Type"
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript"
     },
     {
-      "id": "typescript-1---introduction-to-typescript",
-      "slug": "typescript-1---introduction-to-typescript",
-      "title": "1 - Introduction To TypeScript",
+      "id": "module-d5743de1a0d8",
+      "slug": "js-02-algoritma-pseudocode",
+      "title": "JS-02 - Algoritma Pseudocode",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode"
+    },
+    {
+      "id": "module-db3b5e247ad5",
+      "slug": "js-03-variables-data-type",
+      "title": "JS-03 - Variables Data Type",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type"
+    },
+    {
+      "id": "module-3905d4036423",
+      "slug": "js-04-operator-dan-expression",
+      "title": "JS-04 - Operator dan Expression",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression"
+    },
+    {
+      "id": "module-92e8b63a70fc",
+      "slug": "js-05-conditional-statement",
+      "title": "JS-05 - Conditional Statement",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement"
+    },
+    {
+      "id": "module-6757e60c2e50",
+      "slug": "js-06-looping",
+      "title": "JS-06 - Looping",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-06 - Looping"
+    },
+    {
+      "id": "module-c9fe7a67d036",
+      "slug": "js-07-function",
+      "title": "JS-07 - Function",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-07 - Function"
+    },
+    {
+      "id": "module-a155a26255d3",
+      "slug": "js-08-modular-function",
+      "title": "JS-08 - Modular Function",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function"
+    },
+    {
+      "id": "module-ae49d882d955",
+      "slug": "js-09-array",
+      "title": "JS-09 - Array",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-09 - Array"
+    },
+    {
+      "id": "module-5cde6174a402",
+      "slug": "js-10-object",
+      "title": "JS-10 - Object",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-10 - Object"
+    },
+    {
+      "id": "module-f17cf487f312",
+      "slug": "js-11-array-of-object",
+      "title": "JS-11 - Array of Object",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object"
+    },
+    {
+      "id": "module-f311edbb4f6c",
+      "slug": "js-12-es6-modern-javascript",
+      "title": "JS-12 - ES6 Modern JavaScript",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript"
+    },
+    {
+      "id": "module-2ac47fabf04b",
+      "slug": "js-13-array-methods",
+      "title": "JS-13 - Array Methods",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods"
+    },
+    {
+      "id": "module-3140529ca306",
+      "slug": "js-14-mini-project-javascript",
+      "title": "JS-14 - Mini Project JavaScript",
+      "programSlug": "javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript"
+    },
+    {
+      "id": "module-3550c370f35a",
+      "slug": "be-01-nodejs-and-expressjs",
+      "title": "BE-01 - Nodejs and Expressjs",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-01 - Nodejs and Expressjs"
+    },
+    {
+      "id": "module-e8060c393502",
+      "slug": "be-02-database-introduction",
+      "title": "BE-02 - Database Introduction",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-02 - Database Introduction"
+    },
+    {
+      "id": "module-be525acac7e5",
+      "slug": "be-03-postgressql-and-sequelize",
+      "title": "BE-03 - PostgresSQL and Sequelize",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-03 - PostgresSQL and Sequelize"
+    },
+    {
+      "id": "module-f9a696219193",
+      "slug": "be-04-entity-relational-diagram",
+      "title": "BE-04 - Entity Relational Diagram",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-04 - Entity Relational Diagram"
+    },
+    {
+      "id": "module-92b167aaa2d0",
+      "slug": "be-05-crud-study-case-part-1",
+      "title": "BE-05 - CRUD Study Case Part 1",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-05 - CRUD Study Case Part 1"
+    },
+    {
+      "id": "module-3d7d0f98fa2d",
+      "slug": "be-06-crud-study-case-part-2",
+      "title": "BE-06 - CRUD Study Case Part 2",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-06 - CRUD Study Case Part 2"
+    },
+    {
+      "id": "module-c141df91ee42",
+      "slug": "be-07-advanced-query",
+      "title": "BE-07 - Advanced Query",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-07 - Advanced Query"
+    },
+    {
+      "id": "module-289e4ed920c3",
+      "slug": "be-08-auth-and-rbac",
+      "title": "BE-08 - Auth and RBAC",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-08 - Auth and RBAC"
+    },
+    {
+      "id": "module-02ef2073c981",
+      "slug": "be-09-cors-multer-etc",
+      "title": "BE-09 - CORS Multer Etc",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-09 - CORS Multer Etc"
+    },
+    {
+      "id": "module-6feee7f22dcf",
+      "slug": "be-10-render-deployment",
+      "title": "BE-10 - Render Deployment",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-10 - Render Deployment"
+    },
+    {
+      "id": "module-4a85d7d5f819",
+      "slug": "be-11-study-case-part-1",
+      "title": "BE-11 - Study Case Part 1",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-11 - Study Case Part 1"
+    },
+    {
+      "id": "module-9c1d4349f7f2",
+      "slug": "be-12-study-case-part-2",
+      "title": "BE-12 - Study Case Part 2",
+      "programSlug": "back-end",
+      "githubPath": "2 - Back End/BE-12 - Study Case Part 2"
+    },
+    {
+      "id": "module-31cd3b71cc0d",
+      "slug": "fe-01-react-components",
+      "title": "FE-01 - React Components",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-01 - React Components"
+    },
+    {
+      "id": "module-85ee4382ef2b",
+      "slug": "fe-02-event-handlers",
+      "title": "FE-02 - Event Handlers",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-02 - Event Handlers"
+    },
+    {
+      "id": "module-5ee73d71cbc6",
+      "slug": "fe-03-tailwindcss",
+      "title": "FE-03 - TailwindCSS",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-03 - TailwindCSS"
+    },
+    {
+      "id": "module-ea38f185ba3a",
+      "slug": "fe-04-react-hooks-and-fetch-api",
+      "title": "FE-04 - React Hooks and Fetch API",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-04 - React Hooks and Fetch API"
+    },
+    {
+      "id": "module-9cc4b1eceba1",
+      "slug": "fe-05-react-router-dom",
+      "title": "FE-05 - React Router DOM",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-05 - React Router DOM"
+    },
+    {
+      "id": "module-52f59152f3c9",
+      "slug": "fe-06-crud-study-case",
+      "title": "FE-06 - CRUD Study Case",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-06 - CRUD Study Case"
+    },
+    {
+      "id": "module-3f1f98f84d75",
+      "slug": "fe-07-advanced-hooks",
+      "title": "FE-07 - Advanced Hooks",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-07 - Advanced Hooks"
+    },
+    {
+      "id": "module-d1c051660160",
+      "slug": "fe-08-auth-and-rbac",
+      "title": "FE-08 - Auth and RBAC",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-08 - Auth and RBAC"
+    },
+    {
+      "id": "module-33e53b51e36d",
+      "slug": "fe-09-shadcnui-tanstackquery-zod-reacthookform",
+      "title": "FE-09 - ShadcnUi TanStackQuery Zod ReactHookForm",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-09 - ShadcnUi TanStackQuery Zod ReactHookForm"
+    },
+    {
+      "id": "module-22c9030c9e9b",
+      "slug": "fe-10-vercel-deployment",
+      "title": "FE-10 - Vercel Deployment",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-10 - Vercel Deployment"
+    },
+    {
+      "id": "module-93890812d14a",
+      "slug": "fe-11-study-case-part-1",
+      "title": "FE-11 - Study Case Part 1",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-11 - Study Case Part 1"
+    },
+    {
+      "id": "module-f7dbcace3a77",
+      "slug": "fe-12-study-case-part-2",
+      "title": "FE-12 - Study Case Part 2",
+      "programSlug": "front-end",
+      "githubPath": "3 - Front End/FE-12 - Study Case Part 2"
+    },
+    {
+      "id": "module-ceeb25b4ec80",
+      "slug": "ts-01-pengenalan-typescript",
+      "title": "TS-01 - Pengenalan TypeScript",
       "programSlug": "typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript"
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript"
     },
     {
-      "id": "typescript-2---variable-data-type",
-      "slug": "typescript-2---variable-data-type",
-      "title": "2 - Variable Data Type",
+      "id": "module-f995ed4a8224",
+      "slug": "ts-02-basic-types",
+      "title": "TS-02 - Basic Types",
       "programSlug": "typescript",
-      "githubPath": "TypeScript/2 - Variable Data Type"
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types"
     },
     {
-      "id": "web-design-1---web-design-1",
-      "slug": "web-design-1---web-design-1",
-      "title": "1 - Web Design 1",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/1 - Web Design 1"
+      "id": "module-54083074d137",
+      "slug": "ts-03-variable-dan-type-annotation",
+      "title": "TS-03 - Variable dan Type Annotation",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation"
     },
     {
-      "id": "web-design-2---web-design-2",
-      "slug": "web-design-2---web-design-2",
-      "title": "2 - Web Design 2",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/2 - Web Design 2"
+      "id": "module-87ece1d64cd6",
+      "slug": "ts-04-function-pada-typescript",
+      "title": "TS-04 - Function pada TypeScript",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript"
     },
     {
-      "id": "web-design-3---web-design-3",
-      "slug": "web-design-3---web-design-3",
-      "title": "3 - Web Design 3",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/3 - Web Design 3"
+      "id": "module-7e5e4638154f",
+      "slug": "ts-05-array-dan-tuple",
+      "title": "TS-05 - Array dan Tuple",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple"
     },
     {
-      "id": "web-design-4---web-design-4",
-      "slug": "web-design-4---web-design-4",
-      "title": "4 - Web Design 4",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/4 - Web Design 4"
+      "id": "module-ec2e7a5819dd",
+      "slug": "ts-06-object-type",
+      "title": "TS-06 - Object Type",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type"
     },
     {
-      "id": "web-design-5---web-design-5",
-      "slug": "web-design-5---web-design-5",
-      "title": "5 - Web Design 5",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/5 - Web Design 5"
+      "id": "module-566662aa6e4c",
+      "slug": "ts-07-type-alias",
+      "title": "TS-07 - Type Alias",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias"
     },
     {
-      "id": "web-design-6---web-design-6",
-      "slug": "web-design-6---web-design-6",
-      "title": "6 - Web Design 6",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/6 - Web Design 6"
+      "id": "module-cc69e6f04dfc",
+      "slug": "ts-08-interface",
+      "title": "TS-08 - Interface",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-08 - Interface"
     },
     {
-      "id": "web-design-7---study-case-part-1",
-      "slug": "web-design-7---study-case-part-1",
-      "title": "7 - Study Case Part 1",
-      "programSlug": "web-design",
-      "githubPath": "Web Design/7 - Study Case Part 1"
+      "id": "module-047522833991",
+      "slug": "ts-09-enum-dan-utility-types",
+      "title": "TS-09 - Enum dan Utility Types",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types"
     },
     {
-      "id": "web-design-8---study-case-part-2",
-      "slug": "web-design-8---study-case-part-2",
-      "title": "8 - Study Case Part 2",
+      "id": "module-d8bb23d0f377",
+      "slug": "ts-10-class-dan-oop-dasar",
+      "title": "TS-10 - Class dan OOP Dasar",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar"
+    },
+    {
+      "id": "module-af493c4f44dd",
+      "slug": "ts-11-generic-dasar",
+      "title": "TS-11 - Generic Dasar",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar"
+    },
+    {
+      "id": "module-856e6d0dfb4c",
+      "slug": "ts-12-mini-project-typescript",
+      "title": "TS-12 - Mini Project TypeScript",
+      "programSlug": "typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript"
+    },
+    {
+      "id": "module-aa0dc8dc213a",
+      "slug": "om-01-pengenalan-oop",
+      "title": "OM-01 - Pengenalan OOP",
+      "programSlug": "oop-mvc",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP"
+    },
+    {
+      "id": "module-1ab76f5b37e0",
+      "slug": "om-02-teori-oop",
+      "title": "OM-02 - Teori OOP",
+      "programSlug": "oop-mvc",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP"
+    },
+    {
+      "id": "module-be7497d85925",
+      "slug": "om-03-pengenalan-mvc",
+      "title": "OM-03 - Pengenalan MVC",
+      "programSlug": "oop-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC"
+    },
+    {
+      "id": "module-d8e717219598",
+      "slug": "om-04-study-case-mvc",
+      "title": "OM-04 - Study Case MVC",
+      "programSlug": "oop-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC"
+    },
+    {
+      "id": "module-a02a22add8f7",
+      "slug": "om-05-mvc-advanced",
+      "title": "OM-05 - MVC Advanced",
+      "programSlug": "oop-mvc",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced"
+    },
+    {
+      "id": "module-33c56259b063",
+      "slug": "wd-01-pengenalan-web-design-html-dan-css",
+      "title": "WD-01 - Pengenalan Web Design HTML dan CSS",
       "programSlug": "web-design",
-      "githubPath": "Web Design/8 - Study Case Part 2"
+      "githubPath": "6 - Web Design/WD-01 - Pengenalan Web Design HTML dan CSS"
+    },
+    {
+      "id": "module-1a7dacef0804",
+      "slug": "wd-02-struktur-html-dan-semantic-elements",
+      "title": "WD-02 - Struktur HTML dan Semantic Elements",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-02 - Struktur HTML dan Semantic Elements"
+    },
+    {
+      "id": "module-e8338345f688",
+      "slug": "wd-03-css-selector-dan-styling-dasar",
+      "title": "WD-03 - CSS Selector dan Styling Dasar",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-03 - CSS Selector dan Styling Dasar"
+    },
+    {
+      "id": "module-eda5a6ed911b",
+      "slug": "wd-04-typography-color-dan-background",
+      "title": "WD-04 - Typography, Color, dan Background",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-04 - Typography, Color, dan Background"
+    },
+    {
+      "id": "module-cb56e23137ad",
+      "slug": "wd-05-box-model-margin-padding-dan-border",
+      "title": "WD-05 - Box Model, Margin, Padding, dan Border",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-05 - Box Model, Margin, Padding, dan Border"
+    },
+    {
+      "id": "module-670374b1853e",
+      "slug": "wd-06-layout-1-kolom-2-kolom-dan-multi-kolom",
+      "title": "WD-06 - Layout 1 Kolom, 2 Kolom, dan Multi Kolom",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-06 - Layout 1 Kolom, 2 Kolom, dan Multi Kolom"
+    },
+    {
+      "id": "module-96e522d321f3",
+      "slug": "wd-07-css-flexbox-dan-grid-layout",
+      "title": "WD-07 - CSS Flexbox dan Grid Layout",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-07 - CSS Flexbox dan Grid Layout"
+    },
+    {
+      "id": "module-270d7f9d9737",
+      "slug": "wd-08-responsive-web-design-dan-media-query",
+      "title": "WD-08 - Responsive Web Design dan Media Query",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-08 - Responsive Web Design dan Media Query"
+    },
+    {
+      "id": "module-52083f68acc5",
+      "slug": "wd-09-form-table-dan-navigation-design",
+      "title": "WD-09 - Form, Table, dan Navigation Design",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-09 - Form, Table, dan Navigation Design"
+    },
+    {
+      "id": "module-bb414c336a4d",
+      "slug": "wd-10-bootstrap-dan-tailwind-css",
+      "title": "WD-10 - Bootstrap dan Tailwind CSS",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-10 - Bootstrap dan Tailwind CSS"
+    },
+    {
+      "id": "module-ed8742a8ef28",
+      "slug": "wd-11-study-case-landing-page-website",
+      "title": "WD-11 - Study Case Landing Page Website",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-11 - Study Case Landing Page Website"
+    },
+    {
+      "id": "module-fa87de09592f",
+      "slug": "wd-12-study-case-company-profile-website-dan-presentasi-project",
+      "title": "WD-12 - Study Case Company Profile Website dan Presentasi Project",
+      "programSlug": "web-design",
+      "githubPath": "6 - Web Design/WD-12 - Study Case Company Profile Website dan Presentasi Project"
     }
   ],
   "lessons": [
     {
-      "id": "back-end-1---nodejs-and-expressjs-library---ejs",
-      "slug": "back-end-1---nodejs-and-expressjs-library---ejs",
-      "title": "library - ejs",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-1---nodejs-and-expressjs",
-      "githubPath": "Back End/1 - Nodejs and Expressjs/lessons/library - ejs"
+      "id": "lesson-2065e98369b8",
+      "slug": "git-dan-github",
+      "title": "Git dan GitHub",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/lessons/Git dan GitHub"
     },
     {
-      "id": "back-end-2---database-introduction-m-ployee",
-      "slug": "back-end-2---database-introduction-m-ployee",
-      "title": "M-ployee",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-2---database-introduction",
-      "githubPath": "Back End/2 - Database Introduction/lessons/M-ployee"
-    },
-    {
-      "id": "front-end-1---react-components-byte-burger",
-      "slug": "front-end-1---react-components-byte-burger",
-      "title": "byte-burger",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-1---react-components",
-      "githubPath": "Front End/1 - React Components/lessons/byte-burger"
-    },
-    {
-      "id": "front-end-2---event-handlers-quantum-mart",
-      "slug": "front-end-2---event-handlers-quantum-mart",
-      "title": "quantum-mart",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-2---event-handlers",
-      "githubPath": "Front End/2 - Event Handlers/lessons/quantum-mart"
-    },
-    {
-      "id": "front-end-3---tailwindcss-inventory-master",
-      "slug": "front-end-3---tailwindcss-inventory-master",
-      "title": "inventory-master",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-3---tailwindcss",
-      "githubPath": "Front End/3 - TailwindCSS/lessons/inventory-master"
-    },
-    {
-      "id": "front-end-4---react-hooks-and-fetch-api-pineapple-stack",
-      "slug": "front-end-4---react-hooks-and-fetch-api-pineapple-stack",
-      "title": "pineapple-stack",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-4---react-hooks-and-fetch-api",
-      "githubPath": "Front End/4 - React Hooks and Fetch API/lessons/pineapple-stack"
-    },
-    {
-      "id": "typescript-1---introduction-to-typescript-mvc",
-      "slug": "typescript-1---introduction-to-typescript-mvc",
-      "title": "mvc",
-      "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/lessons/mvc"
-    },
-    {
-      "id": "typescript-1---introduction-to-typescript-oop",
-      "slug": "typescript-1---introduction-to-typescript-oop",
-      "title": "oop",
-      "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/lessons/oop"
-    },
-    {
-      "id": "typescript-2---variable-data-type-mvc",
-      "slug": "typescript-2---variable-data-type-mvc",
-      "title": "mvc",
-      "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/lessons/mvc"
-    },
-    {
-      "id": "typescript-2---variable-data-type-oop",
-      "slug": "typescript-2---variable-data-type-oop",
-      "title": "oop",
-      "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/lessons/oop"
+      "id": "lesson-fb703ac21740",
+      "slug": "javascript-lessons",
+      "title": "Javascript Lessons",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/lessons/Javascript Lessons"
     }
   ],
   "assignments": [
     {
-      "id": "back-end-1---nodejs-and-expressjs-theory",
-      "slug": "back-end-1---nodejs-and-expressjs-theory",
-      "title": "theory",
+      "id": "assignment-6a9f817db0ee",
+      "slug": "branching",
+      "title": "Branching",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Branching"
+    },
+    {
+      "id": "assignment-b6c42094ecfd",
+      "slug": "cek-status-dan-riwayat",
+      "title": "Cek Status dan Riwayat",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Cek Status dan Riwayat"
+    },
+    {
+      "id": "assignment-6d942e9c0d6f",
+      "slug": "clone-repository",
+      "title": "Clone Repository",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Clone Repository"
+    },
+    {
+      "id": "assignment-70a40659946a",
+      "slug": "git-dan-github",
+      "title": "Git dan GitHub",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Git dan GitHub"
+    },
+    {
+      "id": "assignment-f31ddc43bd17",
+      "slug": "inisialisasi-repository",
+      "title": "Inisialisasi Repository",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Inisialisasi Repository"
+    },
+    {
+      "id": "assignment-9bd02cd048e6",
+      "slug": "membuat-gitignore",
+      "title": "Membuat .gitignore",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Membuat .gitignore"
+    },
+    {
+      "id": "assignment-2c56c2e31ff5",
+      "slug": "menyelesaikan-merge-conflict",
+      "title": "Menyelesaikan Merge Conflict",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Menyelesaikan Merge Conflict"
+    },
+    {
+      "id": "assignment-3b731f5b7bb6",
+      "slug": "merge-branch",
+      "title": "Merge Branch",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Merge Branch"
+    },
+    {
+      "id": "assignment-4fd5226aad4c",
+      "slug": "staging-dan-commit-pertama",
+      "title": "Staging dan Commit Pertama",
+      "programSlug": "javascript",
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/assignments/Staging dan Commit Pertama"
+    },
+    {
+      "id": "assignment-9304e28b9077",
+      "slug": "asynchronous-sederhana",
+      "title": "Asynchronous Sederhana",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Asynchronous Sederhana"
+    },
+    {
+      "id": "assignment-569a870b1585",
+      "slug": "client-side-vs-server-side",
+      "title": "Client-side vs Server-side",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Client-side vs Server-side"
+    },
+    {
+      "id": "assignment-7b85be6a660e",
+      "slug": "data-type-check",
+      "title": "Data Type Check",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Data Type Check"
+    },
+    {
+      "id": "assignment-20f72bea63eb",
+      "slug": "deklarasi-variabel",
+      "title": "Deklarasi Variabel",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Deklarasi Variabel"
+    },
+    {
+      "id": "assignment-e3a2943ae3b3",
+      "slug": "hello-world",
+      "title": "Hello World",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Hello World"
+    },
+    {
+      "id": "assignment-af9506fb7784",
+      "slug": "javascript-assignments",
+      "title": "Javascript Assignments",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Javascript Assignments"
+    },
+    {
+      "id": "assignment-c67e06201ef6",
+      "slug": "komentar-kode",
+      "title": "Komentar Kode",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Komentar Kode"
+    },
+    {
+      "id": "assignment-3786a2ecf78d",
+      "slug": "statement-vs-expression",
+      "title": "Statement vs Expression",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/Statement vs Expression"
+    },
+    {
+      "id": "assignment-7c202175971d",
+      "slug": "var-vs-let-vs-const",
+      "title": "var vs let vs const",
+      "programSlug": "javascript",
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/assignments/var vs let vs const"
+    },
+    {
+      "id": "assignment-9cab60e1bcb5",
+      "slug": "definisi-algoritma",
+      "title": "Definisi Algoritma",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Definisi Algoritma"
+    },
+    {
+      "id": "assignment-f6db0fd47fba",
+      "slug": "flowchart-vs-pseudocode",
+      "title": "Flowchart vs Pseudocode",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Flowchart vs Pseudocode"
+    },
+    {
+      "id": "assignment-42d1ad785687",
+      "slug": "keliling-lingkaran",
+      "title": "Keliling Lingkaran",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Keliling Lingkaran"
+    },
+    {
+      "id": "assignment-451d3e95d83f",
+      "slug": "luas-permukaan-kubus",
+      "title": "Luas Permukaan Kubus",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Luas Permukaan Kubus"
+    },
+    {
+      "id": "assignment-0d9eec1cfabb",
+      "slug": "luas-segitiga",
+      "title": "Luas Segitiga",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Luas Segitiga"
+    },
+    {
+      "id": "assignment-3dbf3379e2e8",
+      "slug": "penjumlahan-dua-angka",
+      "title": "Penjumlahan Dua Angka",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Penjumlahan Dua Angka"
+    },
+    {
+      "id": "assignment-255bfe8041d1",
+      "slug": "volume-bola",
+      "title": "Volume Bola",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Volume Bola"
+    },
+    {
+      "id": "assignment-b56aab39aef7",
+      "slug": "volume-tabung",
+      "title": "Volume Tabung",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/assignments/Volume Tabung"
+    },
+    {
+      "id": "assignment-c9ba3e8bd8a0",
+      "slug": "angka-acak",
+      "title": "Angka Acak",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Angka Acak"
+    },
+    {
+      "id": "assignment-d0b973cd818d",
+      "slug": "cek-typeof",
+      "title": "Cek typeof",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Cek typeof"
+    },
+    {
+      "id": "assignment-28468e56b46b",
+      "slug": "deklarasi-bertipe-data",
+      "title": "Deklarasi Bertipe Data",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Deklarasi Bertipe Data"
+    },
+    {
+      "id": "assignment-797ec621f708",
+      "slug": "deklarasi-variabel-nama-umur",
+      "title": "Deklarasi Variabel Nama & Umur",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Deklarasi Variabel Nama & Umur"
+    },
+    {
+      "id": "assignment-a6b085936982",
+      "slug": "hoisting-var",
+      "title": "Hoisting var",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Hoisting var"
+    },
+    {
+      "id": "assignment-d68a8904f900",
+      "slug": "implicit-type-coercion",
+      "title": "Implicit Type Coercion",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Implicit Type Coercion"
+    },
+    {
+      "id": "assignment-ce741c622fbe",
+      "slug": "mengecek-tipe-data",
+      "title": "Mengecek Tipe Data",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Mengecek Tipe Data"
+    },
+    {
+      "id": "assignment-337ec163dc8b",
+      "slug": "menghitung-jumlah-karakter",
+      "title": "Menghitung Jumlah Karakter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Menghitung Jumlah Karakter"
+    },
+    {
+      "id": "assignment-45270193b586",
+      "slug": "menghitung-massa-jenis",
+      "title": "Menghitung Massa Jenis",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Menghitung Massa Jenis"
+    },
+    {
+      "id": "assignment-563dfe0a533d",
+      "slug": "multi-deklarasi",
+      "title": "Multi Deklarasi",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Multi Deklarasi"
+    },
+    {
+      "id": "assignment-5ce444a3b1f6",
+      "slug": "operasi-campuran-tipe-data",
+      "title": "Operasi Campuran Tipe Data",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Operasi Campuran Tipe Data"
+    },
+    {
+      "id": "assignment-5383973ea123",
+      "slug": "operator-logika-dan-perbandingan",
+      "title": "Operator Logika dan Perbandingan",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Operator Logika dan Perbandingan"
+    },
+    {
+      "id": "assignment-a342d7584a03",
+      "slug": "perbandingan-vs",
+      "title": "Perbandingan == vs ===",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Perbandingan == vs ==="
+    },
+    {
+      "id": "assignment-ea3b20b4cb18",
+      "slug": "scope-var-let-const",
+      "title": "Scope var, let, const",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Scope var, let, const"
+    },
+    {
+      "id": "assignment-6b4be785300a",
+      "slug": "temporal-dead-zone",
+      "title": "Temporal Dead Zone",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Temporal Dead Zone"
+    },
+    {
+      "id": "assignment-5996706514ba",
+      "slug": "tipe-data-primitif",
+      "title": "Tipe Data Primitif",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Tipe Data Primitif"
+    },
+    {
+      "id": "assignment-b984303e539a",
+      "slug": "variable-pada-string",
+      "title": "Variable pada String",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/Variable pada String"
+    },
+    {
+      "id": "assignment-e89f13d41528",
+      "slug": "let-vs-const",
+      "title": "let vs const",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/let vs const"
+    },
+    {
+      "id": "assignment-ac82b61512d3",
+      "slug": "null-vs-undefined",
+      "title": "null vs undefined",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/assignments/null vs undefined"
+    },
+    {
+      "id": "assignment-3b4f5d111b0d",
+      "slug": "increment-prefix-vs-postfix",
+      "title": "Increment Prefix vs Postfix",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/assignments/Increment Prefix vs Postfix"
+    },
+    {
+      "id": "assignment-dc1916338660",
+      "slug": "modulus",
+      "title": "Modulus",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/assignments/Modulus"
+    },
+    {
+      "id": "assignment-cf356e4178da",
+      "slug": "operator-aritmatika",
+      "title": "Operator Aritmatika",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/assignments/Operator Aritmatika"
+    },
+    {
+      "id": "assignment-c7748c9b6b6d",
+      "slug": "operator-logika",
+      "title": "Operator Logika",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/assignments/Operator Logika"
+    },
+    {
+      "id": "assignment-039def66ba3f",
+      "slug": "operator-precedence",
+      "title": "Operator Precedence",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/assignments/Operator Precedence"
+    },
+    {
+      "id": "assignment-9a2317a47a06",
+      "slug": "cek-ganjil-genap",
+      "title": "Cek Ganjil Genap",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Cek Ganjil Genap"
+    },
+    {
+      "id": "assignment-91bcf50fefa3",
+      "slug": "if-tanpa-else",
+      "title": "If Tanpa Else",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/If Tanpa Else"
+    },
+    {
+      "id": "assignment-565e482c68c6",
+      "slug": "if-else-ke-switch-case",
+      "title": "If-Else ke Switch Case",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/If-Else ke Switch Case"
+    },
+    {
+      "id": "assignment-c8ed0fb56196",
+      "slug": "jumlah-hari-dalam-bulan",
+      "title": "Jumlah Hari dalam Bulan",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Jumlah Hari dalam Bulan"
+    },
+    {
+      "id": "assignment-379924c415b5",
+      "slug": "kategori-nilai",
+      "title": "Kategori Nilai",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Kategori Nilai"
+    },
+    {
+      "id": "assignment-302ab38d18f7",
+      "slug": "kelipatan-3-dan-5",
+      "title": "Kelipatan 3 dan 5",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Kelipatan 3 dan 5"
+    },
+    {
+      "id": "assignment-3ad1ddb4ff51",
+      "slug": "kelulusan-siswa",
+      "title": "Kelulusan Siswa",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Kelulusan Siswa"
+    },
+    {
+      "id": "assignment-649f860d6042",
+      "slug": "nested-if",
+      "title": "Nested If",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Nested If"
+    },
+    {
+      "id": "assignment-63404eae2835",
+      "slug": "operator-ternary",
+      "title": "Operator Ternary",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Operator Ternary"
+    },
+    {
+      "id": "assignment-2ff8926e81c3",
+      "slug": "positif-negatif-nol",
+      "title": "Positif Negatif Nol",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Positif Negatif Nol"
+    },
+    {
+      "id": "assignment-233a61c6d762",
+      "slug": "program-promo-harbolnas",
+      "title": "Program Promo Harbolnas",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Program Promo Harbolnas"
+    },
+    {
+      "id": "assignment-ce8b32063c28",
+      "slug": "sistem-penilaian-mobil-bekas",
+      "title": "Sistem Penilaian Mobil Bekas",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Sistem Penilaian Mobil Bekas"
+    },
+    {
+      "id": "assignment-bc5297f5e9a2",
+      "slug": "status-keasaman-larutan",
+      "title": "Status Keasaman Larutan",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Status Keasaman Larutan"
+    },
+    {
+      "id": "assignment-6e5683b124ee",
+      "slug": "switch-hari",
+      "title": "Switch Hari",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Switch Hari"
+    },
+    {
+      "id": "assignment-0aa2b85fbf2e",
+      "slug": "ternary-untuk-cek-dewasa",
+      "title": "Ternary untuk Cek Dewasa",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/assignments/Ternary untuk Cek Dewasa"
+    },
+    {
+      "id": "assignment-fdbae7da5757",
+      "slug": "angka-genap-1-20",
+      "title": "Angka Genap 1-20",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Angka Genap 1-20"
+    },
+    {
+      "id": "assignment-cad2729ae206",
+      "slug": "bilangan-prima",
+      "title": "Bilangan Prima",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Bilangan Prima"
+    },
+    {
+      "id": "assignment-a77e27b7abbe",
+      "slug": "block-scope-dalam-loop",
+      "title": "Block Scope dalam Loop",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Block Scope dalam Loop"
+    },
+    {
+      "id": "assignment-a2ad28fcb1a3",
+      "slug": "break-loop",
+      "title": "Break Loop",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Break Loop"
+    },
+    {
+      "id": "assignment-66832dd78adb",
+      "slug": "cetak-angka-ganjil-dari-1-10",
+      "title": "Cetak Angka Ganjil Dari 1-10",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Cetak Angka Ganjil Dari 1-10"
+    },
+    {
+      "id": "assignment-e920ce308f41",
+      "slug": "continue-loop",
+      "title": "Continue Loop",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Continue Loop"
+    },
+    {
+      "id": "assignment-e08dc84bc2b7",
+      "slug": "kotak",
+      "title": "Kotak",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Kotak"
+    },
+    {
+      "id": "assignment-24909346e0fe",
+      "slug": "menentukan-faktor-bilangan",
+      "title": "Menentukan Faktor Bilangan",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Menentukan Faktor Bilangan"
+    },
+    {
+      "id": "assignment-0026531bbe7c",
+      "slug": "nilai-terbesar-dari-3-angka",
+      "title": "Nilai Terbesar Dari 3 Angka",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Nilai Terbesar Dari 3 Angka"
+    },
+    {
+      "id": "assignment-7241cec8a868",
+      "slug": "piramida-angka",
+      "title": "Piramida Angka",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Piramida Angka"
+    },
+    {
+      "id": "assignment-dfc8c4853d97",
+      "slug": "pola-segitiga-bintang",
+      "title": "Pola Segitiga Bintang",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Pola Segitiga Bintang"
+    },
+    {
+      "id": "assignment-f0c631acb059",
+      "slug": "segitiga-siku-siku",
+      "title": "Segitiga Siku Siku",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Segitiga Siku Siku"
+    },
+    {
+      "id": "assignment-5a12221af26d",
+      "slug": "total-dari-1-hingga-n",
+      "title": "Total Dari 1 Hingga N",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Total Dari 1 Hingga N"
+    },
+    {
+      "id": "assignment-e5488641472b",
+      "slug": "total-kelipatan-3-dan-5",
+      "title": "Total Kelipatan 3 dan 5",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/Total Kelipatan 3 dan 5"
+    },
+    {
+      "id": "assignment-dcef5de0d9c6",
+      "slug": "while-vs-do-while",
+      "title": "While vs Do-While",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/assignments/While vs Do-While"
+    },
+    {
+      "id": "assignment-c23fd5bb2bf2",
+      "slug": "arrow-function",
+      "title": "Arrow Function",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Arrow Function"
+    },
+    {
+      "id": "assignment-a23c56e6f8a0",
+      "slug": "cek-bilangan-genap",
+      "title": "Cek Bilangan Genap",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Cek Bilangan Genap"
+    },
+    {
+      "id": "assignment-4c22cee183ae",
+      "slug": "closure-counter",
+      "title": "Closure Counter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Closure Counter"
+    },
+    {
+      "id": "assignment-ae9b280652fb",
+      "slug": "default-parameter",
+      "title": "Default Parameter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Default Parameter"
+    },
+    {
+      "id": "assignment-047796e3e4f6",
+      "slug": "function-declaration-vs-expression",
+      "title": "Function Declaration vs Expression",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Declaration vs Expression"
+    },
+    {
+      "id": "assignment-6d722ffc52ca",
+      "slug": "function-declaration",
+      "title": "Function Declaration",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Declaration"
+    },
+    {
+      "id": "assignment-e531e0130d64",
+      "slug": "function-return-value",
+      "title": "Function Return Value",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Function Return Value"
+    },
+    {
+      "id": "assignment-b323265fd3e8",
+      "slug": "jumlah-dua-angka",
+      "title": "Jumlah Dua Angka",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Jumlah Dua Angka"
+    },
+    {
+      "id": "assignment-647b1acf52cf",
+      "slug": "parameter-dan-argument",
+      "title": "Parameter dan Argument",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Parameter dan Argument"
+    },
+    {
+      "id": "assignment-78d2fcddddc7",
+      "slug": "rest-parameter",
+      "title": "Rest Parameter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Rest Parameter"
+    },
+    {
+      "id": "assignment-e4da5ea9dde4",
+      "slug": "teks-huruf-capital",
+      "title": "Teks Huruf Capital",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Teks Huruf Capital"
+    },
+    {
+      "id": "assignment-8fe9336c99de",
+      "slug": "urutan-kata-dalam-kalimat",
+      "title": "Urutan Kata Dalam Kalimat",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/assignments/Urutan Kata Dalam Kalimat"
+    },
+    {
+      "id": "assignment-fa6cbaa6d1a4",
+      "slug": "circular-dependency-awareness",
+      "title": "Circular Dependency Awareness",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/assignments/Circular Dependency Awareness"
+    },
+    {
+      "id": "assignment-25fe75f0a755",
+      "slug": "export-default-vs-named-export",
+      "title": "Export Default vs Named Export",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/assignments/Export Default vs Named Export"
+    },
+    {
+      "id": "assignment-689c294f7c6a",
+      "slug": "iife-vs-module-pattern",
+      "title": "IIFE vs Module Pattern",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/assignments/IIFE vs Module Pattern"
+    },
+    {
+      "id": "assignment-a52176befd13",
+      "slug": "import-module-antar-file",
+      "title": "Import Module Antar File",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/assignments/Import Module Antar File"
+    },
+    {
+      "id": "assignment-cd92f6c3c4d6",
+      "slug": "split-function-ke-file-terpisah",
+      "title": "Split Function ke File Terpisah",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/assignments/Split Function ke File Terpisah"
+    },
+    {
+      "id": "assignment-fa88b46bdae7",
+      "slug": "akses-elemen-array",
+      "title": "Akses Elemen Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Akses Elemen Array"
+    },
+    {
+      "id": "assignment-a11ee2c9538c",
+      "slug": "bubble-sort",
+      "title": "Bubble Sort",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Bubble Sort"
+    },
+    {
+      "id": "assignment-09973eb42c56",
+      "slug": "hapus-duplikat",
+      "title": "Hapus Duplikat",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Hapus Duplikat"
+    },
+    {
+      "id": "assignment-fc4cc4091972",
+      "slug": "jumlah-elemen-array",
+      "title": "Jumlah Elemen Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Jumlah Elemen Array"
+    },
+    {
+      "id": "assignment-164f24d610ca",
+      "slug": "membalik-array-manual",
+      "title": "Membalik Array Manual",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Membalik Array Manual"
+    },
+    {
+      "id": "assignment-f7c60f03d6bd",
+      "slug": "membuat-array",
+      "title": "Membuat Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Membuat Array"
+    },
+    {
+      "id": "assignment-d7a9dbb74bed",
+      "slug": "menampilkan-angka-genap",
+      "title": "Menampilkan Angka Genap",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Menampilkan Angka Genap"
+    },
+    {
+      "id": "assignment-eeb78250fb4f",
+      "slug": "nilai-terbesar-dalam-array",
+      "title": "Nilai Terbesar Dalam Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Nilai Terbesar Dalam Array"
+    },
+    {
+      "id": "assignment-32a2dc23828f",
+      "slug": "panjang-array",
+      "title": "Panjang Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Panjang Array"
+    },
+    {
+      "id": "assignment-390bde05c209",
+      "slug": "push-dan-pop",
+      "title": "Push dan Pop",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Push dan Pop"
+    },
+    {
+      "id": "assignment-26b23f274c3a",
+      "slug": "selisih-nilai-terbesar-dan-terkecil",
+      "title": "Selisih Nilai Terbesar Dan Terkecil",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Selisih Nilai Terbesar Dan Terkecil"
+    },
+    {
+      "id": "assignment-99540c19bc8b",
+      "slug": "shift-dan-unshift",
+      "title": "Shift dan Unshift",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/assignments/Shift dan Unshift"
+    },
+    {
+      "id": "assignment-ccb7e81cee78",
+      "slug": "deep-clone-manual",
+      "title": "Deep Clone Manual",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Deep Clone Manual"
+    },
+    {
+      "id": "assignment-21d22aa73acf",
+      "slug": "dot-vs-bracket-notation",
+      "title": "Dot vs Bracket Notation",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Dot vs Bracket Notation"
+    },
+    {
+      "id": "assignment-732b55c4bf41",
+      "slug": "membuat-object-sederhana",
+      "title": "Membuat Object Sederhana",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Membuat Object Sederhana"
+    },
+    {
+      "id": "assignment-008bbe2ddbd7",
+      "slug": "menambah-properti",
+      "title": "Menambah Properti",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Menambah Properti"
+    },
+    {
+      "id": "assignment-76460f49c67a",
+      "slug": "mengakses-properti-object",
+      "title": "Mengakses Properti Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Mengakses Properti Object"
+    },
+    {
+      "id": "assignment-daf4110634eb",
+      "slug": "menghapus-properti",
+      "title": "Menghapus Properti",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Menghapus Properti"
+    },
+    {
+      "id": "assignment-59039489f86a",
+      "slug": "object-literal",
+      "title": "Object Literal",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Object Literal"
+    },
+    {
+      "id": "assignment-87e6811e4111",
+      "slug": "object-dengan-method",
+      "title": "Object dengan Method",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Object dengan Method"
+    },
+    {
+      "id": "assignment-ad48283f93f6",
+      "slug": "perulangan-pada-object",
+      "title": "Perulangan pada Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Perulangan pada Object"
+    },
+    {
+      "id": "assignment-27f3736ea356",
+      "slug": "tipe-data-objek",
+      "title": "Tipe Data Objek",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/Tipe Data Objek"
+    },
+    {
+      "id": "assignment-2469a11510bd",
+      "slug": "keys-values-entries",
+      "title": "keys, values, entries",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/assignments/keys, values, entries"
+    },
+    {
+      "id": "assignment-a94c5b3f62f3",
+      "slug": "crud-array-of-object",
+      "title": "CRUD Array of Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/assignments/CRUD Array of Object"
+    },
+    {
+      "id": "assignment-a5c0ed096e71",
+      "slug": "filter-array-of-object",
+      "title": "Filter Array of Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/assignments/Filter Array of Object"
+    },
+    {
+      "id": "assignment-b3f978faabc4",
+      "slug": "grouping-array-of-object",
+      "title": "Grouping Array of Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/assignments/Grouping Array of Object"
+    },
+    {
+      "id": "assignment-0066019a9d34",
+      "slug": "map-ke-property-tertentu",
+      "title": "Map ke Property Tertentu",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/assignments/Map ke Property Tertentu"
+    },
+    {
+      "id": "assignment-f28f6e6f9101",
+      "slug": "sort-array-of-object",
+      "title": "Sort Array of Object",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/assignments/Sort Array of Object"
+    },
+    {
+      "id": "assignment-cb005ce9393f",
+      "slug": "arrow-function",
+      "title": "Arrow Function",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Arrow Function"
+    },
+    {
+      "id": "assignment-0a266a46c53c",
+      "slug": "default-rest-parameter",
+      "title": "Default & Rest Parameter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Default & Rest Parameter"
+    },
+    {
+      "id": "assignment-5a18c0f02532",
+      "slug": "default-parameter",
+      "title": "Default Parameter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Default Parameter"
+    },
+    {
+      "id": "assignment-7903e251bae1",
+      "slug": "destructuring-dengan-renaming",
+      "title": "Destructuring dengan Renaming",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Destructuring dengan Renaming"
+    },
+    {
+      "id": "assignment-4883dbcc07d8",
+      "slug": "enhanced-object-literal",
+      "title": "Enhanced Object Literal",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Enhanced Object Literal"
+    },
+    {
+      "id": "assignment-c2aa2b875e38",
+      "slug": "merge-object-dengan-spread",
+      "title": "Merge Object dengan Spread",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Merge Object dengan Spread"
+    },
+    {
+      "id": "assignment-7c41f49e1d40",
+      "slug": "object-destructuring",
+      "title": "Object Destructuring",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Object Destructuring"
+    },
+    {
+      "id": "assignment-5d2c41056785",
+      "slug": "object-dengan-method",
+      "title": "Object dengan Method",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Object dengan Method"
+    },
+    {
+      "id": "assignment-ccab84b42a02",
+      "slug": "spread-operator-pada-array",
+      "title": "Spread Operator pada Array",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Spread Operator pada Array"
+    },
+    {
+      "id": "assignment-41eca17bbbef",
+      "slug": "template-literal",
+      "title": "Template Literal",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/assignments/Template Literal"
+    },
+    {
+      "id": "assignment-5ad665809b67",
+      "slug": "grouping-dengan-reduce",
+      "title": "Grouping dengan reduce",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/Grouping dengan reduce"
+    },
+    {
+      "id": "assignment-6cae01cab78e",
+      "slug": "concat",
+      "title": "concat",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/concat"
+    },
+    {
+      "id": "assignment-a4cc9b248e95",
+      "slug": "filter",
+      "title": "filter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/filter"
+    },
+    {
+      "id": "assignment-492293f73c68",
+      "slug": "find-dan-findindex",
+      "title": "find dan findIndex",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/find dan findIndex"
+    },
+    {
+      "id": "assignment-fb9733a4064c",
+      "slug": "foreach",
+      "title": "forEach",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/forEach"
+    },
+    {
+      "id": "assignment-c50c878912e9",
+      "slug": "map-filter",
+      "title": "map + filter",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/map + filter"
+    },
+    {
+      "id": "assignment-2a96cec94e87",
+      "slug": "map-vs-foreach",
+      "title": "map vs forEach",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/map vs forEach"
+    },
+    {
+      "id": "assignment-6c48b4a306d0",
+      "slug": "reduce-untuk-total",
+      "title": "reduce untuk Total",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/assignments/reduce untuk Total"
+    },
+    {
+      "id": "assignment-7f9786c24a18",
+      "slug": "crud-data-buku",
+      "title": "CRUD Data Buku",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/CRUD Data Buku"
+    },
+    {
+      "id": "assignment-9beea85557f4",
+      "slug": "cek-bilangan-prima",
+      "title": "Cek Bilangan Prima",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Cek Bilangan Prima"
+    },
+    {
+      "id": "assignment-ec0c8a05f9c3",
+      "slug": "kalkulator-kasir",
+      "title": "Kalkulator Kasir",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Kalkulator Kasir"
+    },
+    {
+      "id": "assignment-5c2b40c6d1aa",
+      "slug": "konversi-nilai-ke-grade",
+      "title": "Konversi Nilai ke Grade",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Konversi Nilai ke Grade"
+    },
+    {
+      "id": "assignment-d89dc38980cf",
+      "slug": "konversi-suhu",
+      "title": "Konversi Suhu",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Konversi Suhu"
+    },
+    {
+      "id": "assignment-1fc537ddfe32",
+      "slug": "pencarian-buku",
+      "title": "Pencarian Buku",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Pencarian Buku"
+    },
+    {
+      "id": "assignment-782c45e1a6f6",
+      "slug": "to-do-list-sederhana",
+      "title": "To-Do List Sederhana",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/To-Do List Sederhana"
+    },
+    {
+      "id": "assignment-2e8566dfeb28",
+      "slug": "total-belanja-dengan-diskon",
+      "title": "Total Belanja dengan Diskon",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/assignments/Total Belanja dengan Diskon"
+    },
+    {
+      "id": "assignment-4c73a67ef0f2",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "back-end",
-      "moduleSlug": "back-end-1---nodejs-and-expressjs",
-      "githubPath": "Back End/1 - Nodejs and Expressjs/assignments/theory"
+      "moduleSlug": "be-01-nodejs-and-expressjs",
+      "githubPath": "2 - Back End/BE-01 - Nodejs and Expressjs/assignments/teori"
     },
     {
-      "id": "back-end-2---database-introduction-employees-apps",
-      "slug": "back-end-2---database-introduction-employees-apps",
-      "title": "employees-apps",
+      "id": "assignment-1f606f15ca84",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "back-end",
-      "moduleSlug": "back-end-2---database-introduction",
-      "githubPath": "Back End/2 - Database Introduction/assignments/employees-apps"
+      "moduleSlug": "be-02-database-introduction",
+      "githubPath": "2 - Back End/BE-02 - Database Introduction/assignments/teori"
     },
     {
-      "id": "front-end-1---react-components-theory",
-      "slug": "front-end-1---react-components-theory",
-      "title": "theory",
+      "id": "assignment-7e0c0472e68a",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-03-postgressql-and-sequelize",
+      "githubPath": "2 - Back End/BE-03 - PostgresSQL and Sequelize/assignments/teori"
+    },
+    {
+      "id": "assignment-52586561c637",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-04-entity-relational-diagram",
+      "githubPath": "2 - Back End/BE-04 - Entity Relational Diagram/assignments/teori"
+    },
+    {
+      "id": "assignment-5eea8e2cf887",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-05-crud-study-case-part-1",
+      "githubPath": "2 - Back End/BE-05 - CRUD Study Case Part 1/assignments/teori"
+    },
+    {
+      "id": "assignment-f215e5aaa696",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-06-crud-study-case-part-2",
+      "githubPath": "2 - Back End/BE-06 - CRUD Study Case Part 2/assignments/teori"
+    },
+    {
+      "id": "assignment-676c12c70d20",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-07-advanced-query",
+      "githubPath": "2 - Back End/BE-07 - Advanced Query/assignments/teori"
+    },
+    {
+      "id": "assignment-b2382c8d6888",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-08-auth-and-rbac",
+      "githubPath": "2 - Back End/BE-08 - Auth and RBAC/assignments/teori"
+    },
+    {
+      "id": "assignment-4ed9c99fe291",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-09-cors-multer-etc",
+      "githubPath": "2 - Back End/BE-09 - CORS Multer Etc/assignments/teori"
+    },
+    {
+      "id": "assignment-5b455adece81",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-10-render-deployment",
+      "githubPath": "2 - Back End/BE-10 - Render Deployment/assignments/teori"
+    },
+    {
+      "id": "assignment-4c753471a714",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-11-study-case-part-1",
+      "githubPath": "2 - Back End/BE-11 - Study Case Part 1/assignments/teori"
+    },
+    {
+      "id": "assignment-f1159655399e",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "back-end",
+      "moduleSlug": "be-12-study-case-part-2",
+      "githubPath": "2 - Back End/BE-12 - Study Case Part 2/assignments/teori"
+    },
+    {
+      "id": "assignment-1e8fc3a5d3d5",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "front-end",
-      "moduleSlug": "front-end-1---react-components",
-      "githubPath": "Front End/1 - React Components/assignments/theory"
+      "moduleSlug": "fe-01-react-components",
+      "githubPath": "3 - Front End/FE-01 - React Components/assignments/teori"
     },
     {
-      "id": "front-end-2---event-handlers-book-store",
-      "slug": "front-end-2---event-handlers-book-store",
-      "title": "book-store",
+      "id": "assignment-2fb729827b1c",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "front-end",
-      "moduleSlug": "front-end-2---event-handlers",
-      "githubPath": "Front End/2 - Event Handlers/assignments/book-store"
+      "moduleSlug": "fe-02-event-handlers",
+      "githubPath": "3 - Front End/FE-02 - Event Handlers/assignments/teori"
     },
     {
-      "id": "front-end-3---tailwindcss-theory",
-      "slug": "front-end-3---tailwindcss-theory",
-      "title": "theory",
+      "id": "assignment-86e78893e00d",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "front-end",
-      "moduleSlug": "front-end-3---tailwindcss",
-      "githubPath": "Front End/3 - TailwindCSS/assignments/theory"
+      "moduleSlug": "fe-03-tailwindcss",
+      "githubPath": "3 - Front End/FE-03 - TailwindCSS/assignments/teori"
     },
     {
-      "id": "front-end-6---crud-study-case-medieval-airbnb",
-      "slug": "front-end-6---crud-study-case-medieval-airbnb",
-      "title": "medieval-airbnb",
+      "id": "assignment-e7eb90dfff08",
+      "slug": "teori",
+      "title": "teori",
       "programSlug": "front-end",
-      "moduleSlug": "front-end-6---crud-study-case",
-      "githubPath": "Front End/6 - CRUD Study Case/assignments/medieval-airbnb"
+      "moduleSlug": "fe-04-react-hooks-and-fetch-api",
+      "githubPath": "3 - Front End/FE-04 - React Hooks and Fetch API/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-async",
-      "slug": "javascript-1---introduction-to-javascript-async",
-      "title": "async",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/async"
+      "id": "assignment-7cc939e81cdb",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-05-react-router-dom",
+      "githubPath": "3 - Front End/FE-05 - React Router DOM/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-back-end",
-      "slug": "javascript-1---introduction-to-javascript-back-end",
-      "title": "back-end",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/back-end"
+      "id": "assignment-f559619c41e6",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-06-crud-study-case",
+      "githubPath": "3 - Front End/FE-06 - CRUD Study Case/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-front-end",
-      "slug": "javascript-1---introduction-to-javascript-front-end",
-      "title": "front-end",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/front-end"
+      "id": "assignment-b84f817cdca9",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-07-advanced-hooks",
+      "githubPath": "3 - Front End/FE-07 - Advanced Hooks/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-full-stack",
-      "slug": "javascript-1---introduction-to-javascript-full-stack",
-      "title": "full-stack",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/full-stack"
+      "id": "assignment-aff0adc49186",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-08-auth-and-rbac",
+      "githubPath": "3 - Front End/FE-08 - Auth and RBAC/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-js-basic",
-      "slug": "javascript-1---introduction-to-javascript-js-basic",
-      "title": "js-basic",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/js-basic"
+      "id": "assignment-8f977af962a6",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-09-shadcnui-tanstackquery-zod-reacthookform",
+      "githubPath": "3 - Front End/FE-09 - ShadcnUi TanStackQuery Zod ReactHookForm/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-mvc",
-      "slug": "javascript-1---introduction-to-javascript-mvc",
-      "title": "mvc",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/mvc"
+      "id": "assignment-42e32cfed2c4",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-10-vercel-deployment",
+      "githubPath": "3 - Front End/FE-10 - Vercel Deployment/assignments/teori"
     },
     {
-      "id": "javascript-1---introduction-to-javascript-oop",
-      "slug": "javascript-1---introduction-to-javascript-oop",
-      "title": "oop",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/assignments/oop"
+      "id": "assignment-e0fb87f06502",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-11-study-case-part-1",
+      "githubPath": "3 - Front End/FE-11 - Study Case Part 1/assignments/teori"
     },
     {
-      "id": "javascript-2---variables-data-type-async",
-      "slug": "javascript-2---variables-data-type-async",
-      "title": "async",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/async"
+      "id": "assignment-49fc6e2cf693",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-12-study-case-part-2",
+      "githubPath": "3 - Front End/FE-12 - Study Case Part 2/assignments/teori"
     },
     {
-      "id": "javascript-2---variables-data-type-back-end",
-      "slug": "javascript-2---variables-data-type-back-end",
-      "title": "back-end",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/back-end"
-    },
-    {
-      "id": "javascript-2---variables-data-type-front-end",
-      "slug": "javascript-2---variables-data-type-front-end",
-      "title": "front-end",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/front-end"
-    },
-    {
-      "id": "javascript-2---variables-data-type-full-stack",
-      "slug": "javascript-2---variables-data-type-full-stack",
-      "title": "full-stack",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/full-stack"
-    },
-    {
-      "id": "javascript-2---variables-data-type-js-basic",
-      "slug": "javascript-2---variables-data-type-js-basic",
-      "title": "js-basic",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/js-basic"
-    },
-    {
-      "id": "javascript-2---variables-data-type-mvc",
-      "slug": "javascript-2---variables-data-type-mvc",
-      "title": "mvc",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/mvc"
-    },
-    {
-      "id": "javascript-2---variables-data-type-oop",
-      "slug": "javascript-2---variables-data-type-oop",
-      "title": "oop",
-      "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/assignments/oop"
-    },
-    {
-      "id": "typescript-1---introduction-to-typescript-async",
-      "slug": "typescript-1---introduction-to-typescript-async",
-      "title": "async",
+      "id": "assignment-cad25f46699a",
+      "slug": "compile-otomatis",
+      "title": "Compile Otomatis",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/async"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Compile Otomatis"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-back-end",
-      "slug": "typescript-1---introduction-to-typescript-back-end",
-      "title": "back-end",
+      "id": "assignment-f609cb60badb",
+      "slug": "hello-world-typescript",
+      "title": "Hello World TypeScript",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/back-end"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Hello World TypeScript"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-front-end",
-      "slug": "typescript-1---introduction-to-typescript-front-end",
-      "title": "front-end",
+      "id": "assignment-bfe38a7c435e",
+      "slug": "instalasi-typescript",
+      "title": "Instalasi TypeScript",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/front-end"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Instalasi TypeScript"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-full-stack",
-      "slug": "typescript-1---introduction-to-typescript-full-stack",
-      "title": "full-stack",
+      "id": "assignment-e3fa7cc8ba74",
+      "slug": "konfigurasi-tsconfig-json",
+      "title": "Konfigurasi tsconfig.json",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/full-stack"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Konfigurasi tsconfig.json"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-mvc",
-      "slug": "typescript-1---introduction-to-typescript-mvc",
-      "title": "mvc",
+      "id": "assignment-0c5a6610416b",
+      "slug": "konversi-js-ke-ts",
+      "title": "Konversi JS ke TS",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/mvc"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Konversi JS ke TS"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-oop",
-      "slug": "typescript-1---introduction-to-typescript-oop",
-      "title": "oop",
+      "id": "assignment-cf699e9556de",
+      "slug": "static-typing-sederhana",
+      "title": "Static Typing Sederhana",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/oop"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Static Typing Sederhana"
     },
     {
-      "id": "typescript-1---introduction-to-typescript-ts-basic",
-      "slug": "typescript-1---introduction-to-typescript-ts-basic",
-      "title": "ts-basic",
+      "id": "assignment-b52a5f8cab4b",
+      "slug": "type-inference",
+      "title": "Type Inference",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/assignments/ts-basic"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/Type Inference"
     },
     {
-      "id": "typescript-2---variable-data-type-async",
-      "slug": "typescript-2---variable-data-type-async",
-      "title": "async",
+      "id": "assignment-51c0e948538b",
+      "slug": "any-vs-unknown",
+      "title": "any vs unknown",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/async"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/assignments/any vs unknown"
     },
     {
-      "id": "typescript-2---variable-data-type-back-end",
-      "slug": "typescript-2---variable-data-type-back-end",
-      "title": "back-end",
+      "id": "assignment-024b044800f2",
+      "slug": "tipe-array",
+      "title": "Tipe Array",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/back-end"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/Tipe Array"
     },
     {
-      "id": "typescript-2---variable-data-type-front-end",
-      "slug": "typescript-2---variable-data-type-front-end",
-      "title": "front-end",
+      "id": "assignment-fc7f5591fc3e",
+      "slug": "tipe-string-number-boolean",
+      "title": "Tipe String, Number, Boolean",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/front-end"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/Tipe String, Number, Boolean"
     },
     {
-      "id": "typescript-2---variable-data-type-full-stack",
-      "slug": "typescript-2---variable-data-type-full-stack",
-      "title": "full-stack",
+      "id": "assignment-2f47fb3d6a3b",
+      "slug": "tuple",
+      "title": "Tuple",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/full-stack"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/Tuple"
     },
     {
-      "id": "typescript-2---variable-data-type-mvc",
-      "slug": "typescript-2---variable-data-type-mvc",
-      "title": "mvc",
+      "id": "assignment-70728267a019",
+      "slug": "union-type-dasar",
+      "title": "Union Type Dasar",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/mvc"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/Union Type Dasar"
     },
     {
-      "id": "typescript-2---variable-data-type-oop",
-      "slug": "typescript-2---variable-data-type-oop",
-      "title": "oop",
+      "id": "assignment-67a55f720061",
+      "slug": "union-type-kompleks",
+      "title": "Union Type Kompleks",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/oop"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/Union Type Kompleks"
     },
     {
-      "id": "typescript-2---variable-data-type-ts-basic",
-      "slug": "typescript-2---variable-data-type-ts-basic",
-      "title": "ts-basic",
+      "id": "assignment-3e1fe9de9532",
+      "slug": "any-vs-unknown",
+      "title": "any vs unknown",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/assignments/ts-basic"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/any vs unknown"
+    },
+    {
+      "id": "assignment-b27e24af5141",
+      "slug": "null-dan-undefined",
+      "title": "null dan undefined",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/null dan undefined"
+    },
+    {
+      "id": "assignment-c7e31d4f1ef7",
+      "slug": "void-pada-function",
+      "title": "void pada Function",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/assignments/void pada Function"
+    },
+    {
+      "id": "assignment-ab52a35d57c8",
+      "slug": "deklarasi-tanpa-nilai-awal",
+      "title": "Deklarasi Tanpa Nilai Awal",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Deklarasi Tanpa Nilai Awal"
+    },
+    {
+      "id": "assignment-f600c417f365",
+      "slug": "kombinasi-literal-type-dan-union",
+      "title": "Kombinasi Literal Type dan Union",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Kombinasi Literal Type dan Union"
+    },
+    {
+      "id": "assignment-617e3dc4bff9",
+      "slug": "literal-type",
+      "title": "Literal Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Literal Type"
+    },
+    {
+      "id": "assignment-d8542a459634",
+      "slug": "multiple-variable-dengan-tipe-berbeda",
+      "title": "Multiple Variable dengan Tipe Berbeda",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Multiple Variable dengan Tipe Berbeda"
+    },
+    {
+      "id": "assignment-b58554e5c9af",
+      "slug": "type-annotation-dasar",
+      "title": "Type Annotation Dasar",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Type Annotation Dasar"
+    },
+    {
+      "id": "assignment-1253791132be",
+      "slug": "type-annotation-pada-object",
+      "title": "Type Annotation pada Object",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Type Annotation pada Object"
+    },
+    {
+      "id": "assignment-52bde77639c3",
+      "slug": "type-inference",
+      "title": "Type Inference",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/Type Inference"
+    },
+    {
+      "id": "assignment-a2f3d19080b9",
+      "slug": "const-assertion",
+      "title": "const Assertion",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/assignments/const Assertion"
+    },
+    {
+      "id": "assignment-765f6fc1ffd1",
+      "slug": "arrow-function-dengan-tipe",
+      "title": "Arrow Function dengan Tipe",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Arrow Function dengan Tipe"
+    },
+    {
+      "id": "assignment-71981fafb1ca",
+      "slug": "default-parameter",
+      "title": "Default Parameter",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Default Parameter"
+    },
+    {
+      "id": "assignment-a248c0d7cf80",
+      "slug": "function-overload",
+      "title": "Function Overload",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Function Overload"
+    },
+    {
+      "id": "assignment-562d7f1964f2",
+      "slug": "function-type-sebagai-variabel",
+      "title": "Function Type sebagai Variabel",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Function Type sebagai Variabel"
+    },
+    {
+      "id": "assignment-ebf501e5b727",
+      "slug": "function-dengan-tipe-parameter",
+      "title": "Function dengan Tipe Parameter",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Function dengan Tipe Parameter"
+    },
+    {
+      "id": "assignment-4cb4bee8c3a1",
+      "slug": "optional-parameter",
+      "title": "Optional Parameter",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Optional Parameter"
+    },
+    {
+      "id": "assignment-520b30eb96c8",
+      "slug": "rest-parameter-dengan-tipe",
+      "title": "Rest Parameter dengan Tipe",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Rest Parameter dengan Tipe"
+    },
+    {
+      "id": "assignment-4735b066f71b",
+      "slug": "void-vs-never",
+      "title": "Void vs Never",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/assignments/Void vs Never"
+    },
+    {
+      "id": "assignment-05a24132abe7",
+      "slug": "array-bertipe-number",
+      "title": "Array bertipe Number",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Array bertipe Number"
+    },
+    {
+      "id": "assignment-7926ed366c35",
+      "slug": "array-bertipe-string",
+      "title": "Array bertipe String",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Array bertipe String"
+    },
+    {
+      "id": "assignment-e3318729b916",
+      "slug": "array-dengan-generic-arrayt",
+      "title": "Array dengan Generic ArrayT",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Array dengan Generic ArrayT"
+    },
+    {
+      "id": "assignment-f56d082b8e2b",
+      "slug": "array-of-tuple",
+      "title": "Array of Tuple",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Array of Tuple"
+    },
+    {
+      "id": "assignment-a5ce4c00a76b",
+      "slug": "readonly-array",
+      "title": "Readonly Array",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Readonly Array"
+    },
+    {
+      "id": "assignment-e273aae6f386",
+      "slug": "tuple-sederhana",
+      "title": "Tuple Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Tuple Sederhana"
+    },
+    {
+      "id": "assignment-bc9c367ed0d8",
+      "slug": "tuple-dengan-optional-element",
+      "title": "Tuple dengan Optional Element",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Tuple dengan Optional Element"
+    },
+    {
+      "id": "assignment-ee1d41a08013",
+      "slug": "tuple-dengan-rest-element",
+      "title": "Tuple dengan Rest Element",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/assignments/Tuple dengan Rest Element"
+    },
+    {
+      "id": "assignment-0b2db73f2851",
+      "slug": "function-sebagai-properti-object",
+      "title": "Function sebagai Properti Object",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Function sebagai Properti Object"
+    },
+    {
+      "id": "assignment-06f69c0f80bf",
+      "slug": "index-signature",
+      "title": "Index Signature",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Index Signature"
+    },
+    {
+      "id": "assignment-2a0c9e3752a2",
+      "slug": "kombinasi-optional-dan-readonly",
+      "title": "Kombinasi Optional dan Readonly",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Kombinasi Optional dan Readonly"
+    },
+    {
+      "id": "assignment-7279fbd501f5",
+      "slug": "nested-object-type",
+      "title": "Nested Object Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Nested Object Type"
+    },
+    {
+      "id": "assignment-860ae99d9ce3",
+      "slug": "object-type-inline",
+      "title": "Object Type Inline",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Object Type Inline"
+    },
+    {
+      "id": "assignment-fdc5348adc9b",
+      "slug": "object-type-kompleks",
+      "title": "Object Type Kompleks",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Object Type Kompleks"
+    },
+    {
+      "id": "assignment-1e2a9324683b",
+      "slug": "optional-property",
+      "title": "Optional Property",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Optional Property"
+    },
+    {
+      "id": "assignment-29716ae213ec",
+      "slug": "readonly-property",
+      "title": "Readonly Property",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/assignments/Readonly Property"
+    },
+    {
+      "id": "assignment-5179e092cd29",
+      "slug": "intersection-type",
+      "title": "Intersection Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Intersection Type"
+    },
+    {
+      "id": "assignment-794a6a25e37e",
+      "slug": "kombinasi-union-dan-intersection",
+      "title": "Kombinasi Union dan Intersection",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Kombinasi Union dan Intersection"
+    },
+    {
+      "id": "assignment-133d80766a33",
+      "slug": "menggunakan-type-alias-pada-array",
+      "title": "Menggunakan Type Alias pada Array",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Menggunakan Type Alias pada Array"
+    },
+    {
+      "id": "assignment-672b3d7e6c08",
+      "slug": "type-alias-sederhana",
+      "title": "Type Alias Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Type Alias Sederhana"
+    },
+    {
+      "id": "assignment-f156db37cf00",
+      "slug": "type-alias-union-literal",
+      "title": "Type Alias Union Literal",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Type Alias Union Literal"
+    },
+    {
+      "id": "assignment-fe07d4f61f26",
+      "slug": "type-alias-untuk-function",
+      "title": "Type Alias untuk Function",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Type Alias untuk Function"
+    },
+    {
+      "id": "assignment-b1d463d9274f",
+      "slug": "type-alias-untuk-object",
+      "title": "Type Alias untuk Object",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Type Alias untuk Object"
+    },
+    {
+      "id": "assignment-b22cc1ad0089",
+      "slug": "type-alias-vs-interface",
+      "title": "Type Alias vs Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/assignments/Type Alias vs Interface"
+    },
+    {
+      "id": "assignment-b869e16a4bbf",
+      "slug": "declaration-merging",
+      "title": "Declaration Merging",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Declaration Merging"
+    },
+    {
+      "id": "assignment-ed4e3c4305e4",
+      "slug": "extends-pada-interface",
+      "title": "Extends pada Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Extends pada Interface"
+    },
+    {
+      "id": "assignment-30e32977b5c7",
+      "slug": "interface-sederhana",
+      "title": "Interface Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Interface Sederhana"
+    },
+    {
+      "id": "assignment-6699458e375f",
+      "slug": "interface-dengan-method",
+      "title": "Interface dengan Method",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Interface dengan Method"
+    },
+    {
+      "id": "assignment-944b1306ced0",
+      "slug": "interface-untuk-array-of-object",
+      "title": "Interface untuk Array of Object",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Interface untuk Array of Object"
+    },
+    {
+      "id": "assignment-dcf57ca959c9",
+      "slug": "interface-untuk-function",
+      "title": "Interface untuk Function",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Interface untuk Function"
+    },
+    {
+      "id": "assignment-8e8e2d6fe2b6",
+      "slug": "optional-property-pada-interface",
+      "title": "Optional Property pada Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Optional Property pada Interface"
+    },
+    {
+      "id": "assignment-f7a73b69ee10",
+      "slug": "readonly-property-pada-interface",
+      "title": "Readonly Property pada Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/assignments/Readonly Property pada Interface"
+    },
+    {
+      "id": "assignment-fc684e308007",
+      "slug": "enum-dengan-function",
+      "title": "Enum dengan Function",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Enum dengan Function"
+    },
+    {
+      "id": "assignment-2b4ce2180d1b",
+      "slug": "kombinasi-enum-dan-utility-types",
+      "title": "Kombinasi Enum dan Utility Types",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Kombinasi Enum dan Utility Types"
+    },
+    {
+      "id": "assignment-e4b11db4183a",
+      "slug": "numeric-enum",
+      "title": "Numeric Enum",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Numeric Enum"
+    },
+    {
+      "id": "assignment-25ff8c4fa2e9",
+      "slug": "omit-utility-type",
+      "title": "Omit Utility Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Omit Utility Type"
+    },
+    {
+      "id": "assignment-9e0ffbf32794",
+      "slug": "partial-utility-type",
+      "title": "Partial Utility Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Partial Utility Type"
+    },
+    {
+      "id": "assignment-e75e76a38716",
+      "slug": "pick-utility-type",
+      "title": "Pick Utility Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Pick Utility Type"
+    },
+    {
+      "id": "assignment-bdfff2822c88",
+      "slug": "readonly-utility-type",
+      "title": "Readonly Utility Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/Readonly Utility Type"
+    },
+    {
+      "id": "assignment-2b4b070a5698",
+      "slug": "string-enum",
+      "title": "String Enum",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/assignments/String Enum"
+    },
+    {
+      "id": "assignment-eab33d452535",
+      "slug": "abstract-class",
+      "title": "Abstract Class",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Abstract Class"
+    },
+    {
+      "id": "assignment-1f2ae545e877",
+      "slug": "access-modifier-private",
+      "title": "Access Modifier private",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Access Modifier private"
+    },
+    {
+      "id": "assignment-d1508fa4da26",
+      "slug": "access-modifier-protected",
+      "title": "Access Modifier protected",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Access Modifier protected"
+    },
+    {
+      "id": "assignment-c35f956c0290",
+      "slug": "class-sederhana",
+      "title": "Class Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Class Sederhana"
+    },
+    {
+      "id": "assignment-16f1e7166478",
+      "slug": "implements-interface",
+      "title": "Implements Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Implements Interface"
+    },
+    {
+      "id": "assignment-1e5d654bec00",
+      "slug": "inheritance-dengan-super",
+      "title": "Inheritance dengan super",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Inheritance dengan super"
+    },
+    {
+      "id": "assignment-97780dae523a",
+      "slug": "method-pada-class",
+      "title": "Method pada Class",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Method pada Class"
+    },
+    {
+      "id": "assignment-f52b778aa216",
+      "slug": "static-property-dan-method",
+      "title": "Static Property dan Method",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/assignments/Static Property dan Method"
+    },
+    {
+      "id": "assignment-3f459a261bed",
+      "slug": "function-generic-sederhana",
+      "title": "Function Generic Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Function Generic Sederhana"
+    },
+    {
+      "id": "assignment-a0763d832f61",
+      "slug": "generic-class",
+      "title": "Generic Class",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic Class"
+    },
+    {
+      "id": "assignment-3ec6acb6761b",
+      "slug": "generic-constraint",
+      "title": "Generic Constraint",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic Constraint"
+    },
+    {
+      "id": "assignment-6c6880141b13",
+      "slug": "generic-interface",
+      "title": "Generic Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic Interface"
+    },
+    {
+      "id": "assignment-61c6dcfdee22",
+      "slug": "generic-type-alias",
+      "title": "Generic Type Alias",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic Type Alias"
+    },
+    {
+      "id": "assignment-98008e2d9f78",
+      "slug": "generic-dengan-default-type",
+      "title": "Generic dengan Default Type",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic dengan Default Type"
+    },
+    {
+      "id": "assignment-e74c35235dfc",
+      "slug": "generic-dengan-dua-parameter",
+      "title": "Generic dengan Dua Parameter",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic dengan Dua Parameter"
+    },
+    {
+      "id": "assignment-798c9f247d85",
+      "slug": "generic-pada-array",
+      "title": "Generic pada Array",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/assignments/Generic pada Array"
+    },
+    {
+      "id": "assignment-247cde2f1a04",
+      "slug": "crud-data-buku-dengan-interface",
+      "title": "CRUD Data Buku dengan Interface",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/CRUD Data Buku dengan Interface"
+    },
+    {
+      "id": "assignment-b3d1264d3db1",
+      "slug": "class-produk-dengan-method",
+      "title": "Class Produk dengan Method",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Class Produk dengan Method"
+    },
+    {
+      "id": "assignment-22dd00395bd9",
+      "slug": "enum-status-pesanan",
+      "title": "Enum Status Pesanan",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Enum Status Pesanan"
+    },
+    {
+      "id": "assignment-5c1cd2ea3bdb",
+      "slug": "function-generic-untuk-filter",
+      "title": "Function Generic untuk Filter",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Function Generic untuk Filter"
+    },
+    {
+      "id": "assignment-af5d66b622c5",
+      "slug": "generic-repository-sederhana",
+      "title": "Generic Repository Sederhana",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Generic Repository Sederhana"
+    },
+    {
+      "id": "assignment-80952aacbcda",
+      "slug": "interface-produk",
+      "title": "Interface Produk",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Interface Produk"
+    },
+    {
+      "id": "assignment-f9ac06f176cc",
+      "slug": "konversi-suhu-dengan-tipe",
+      "title": "Konversi Suhu dengan Tipe",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Konversi Suhu dengan Tipe"
+    },
+    {
+      "id": "assignment-c7de97cadc1a",
+      "slug": "mini-project-kasir-type-safe",
+      "title": "Mini Project Kasir Type-Safe",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/assignments/Mini Project Kasir Type-Safe"
+    },
+    {
+      "id": "assignment-8251866d66bb",
+      "slug": "class-dengan-banyak-method-saling-terkait",
+      "title": "Class dengan Banyak Method Saling Terkait",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Class dengan Banyak Method Saling Terkait"
+    },
+    {
+      "id": "assignment-91ec4a0f5d3d",
+      "slug": "default-value-pada-constructor",
+      "title": "Default Value pada Constructor",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Default Value pada Constructor"
+    },
+    {
+      "id": "assignment-bb85b5f63f59",
+      "slug": "getter-dan-setter",
+      "title": "Getter dan Setter",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Getter dan Setter"
+    },
+    {
+      "id": "assignment-9ef244a5884c",
+      "slug": "membuat-class-sederhana",
+      "title": "Membuat Class Sederhana",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Membuat Class Sederhana"
+    },
+    {
+      "id": "assignment-6d0db1e14443",
+      "slug": "method-dalam-class",
+      "title": "Method dalam Class",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Method dalam Class"
+    },
+    {
+      "id": "assignment-53f2828e8167",
+      "slug": "method-dengan-parameter",
+      "title": "Method dengan Parameter",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Method dengan Parameter"
+    },
+    {
+      "id": "assignment-7bdb500d3577",
+      "slug": "multiple-object-dari-class-yang-sama",
+      "title": "Multiple Object dari Class yang Sama",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Multiple Object dari Class yang Sama"
+    },
+    {
+      "id": "assignment-9336ad6d97d3",
+      "slug": "property-dan-constructor",
+      "title": "Property dan Constructor",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Property dan Constructor"
+    },
+    {
+      "id": "assignment-a42eca96ed9e",
+      "slug": "static-method",
+      "title": "Static Method",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/Static Method"
+    },
+    {
+      "id": "assignment-e5b2fec85139",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/teori"
+    },
+    {
+      "id": "assignment-fe229bc43c1d",
+      "slug": "this-keyword-dalam-method",
+      "title": "this Keyword dalam Method",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/assignments/this Keyword dalam Method"
+    },
+    {
+      "id": "assignment-6e0e2a495d26",
+      "slug": "abstraksi-sederhana-dengan-method-umum",
+      "title": "Abstraksi Sederhana dengan Method Umum",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Abstraksi Sederhana dengan Method Umum"
+    },
+    {
+      "id": "assignment-d7a2d85bb547",
+      "slug": "constructor-dengan-super",
+      "title": "Constructor dengan super()",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Constructor dengan super()"
+    },
+    {
+      "id": "assignment-d6ea68827db1",
+      "slug": "enkapsulasi-dengan-private-field",
+      "title": "Enkapsulasi dengan Private Field",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Enkapsulasi dengan Private Field"
+    },
+    {
+      "id": "assignment-6519d7f2e9c0",
+      "slug": "enkapsulasi-dengan-validasi",
+      "title": "Enkapsulasi dengan Validasi",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Enkapsulasi dengan Validasi"
+    },
+    {
+      "id": "assignment-e74d0637098d",
+      "slug": "gettersetter-untuk-enkapsulasi",
+      "title": "GetterSetter untuk Enkapsulasi",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/GetterSetter untuk Enkapsulasi"
+    },
+    {
+      "id": "assignment-c9a4bbefd11d",
+      "slug": "inheritance-bertingkat",
+      "title": "Inheritance Bertingkat",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Inheritance Bertingkat"
+    },
+    {
+      "id": "assignment-df1ecea9a5d9",
+      "slug": "inheritance-sederhana",
+      "title": "Inheritance Sederhana",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Inheritance Sederhana"
+    },
+    {
+      "id": "assignment-312c5355ec85",
+      "slug": "kombinasi-4-pilar-oop",
+      "title": "Kombinasi 4 Pilar OOP",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Kombinasi 4 Pilar OOP"
+    },
+    {
+      "id": "assignment-d84bd4a43796",
+      "slug": "method-overriding",
+      "title": "Method Overriding",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Method Overriding"
+    },
+    {
+      "id": "assignment-c6c46b6d19c7",
+      "slug": "polimorfisme-dengan-banyak-class",
+      "title": "Polimorfisme dengan Banyak Class",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/Polimorfisme dengan Banyak Class"
+    },
+    {
+      "id": "assignment-c1eb2891c723",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/assignments/teori"
+    },
+    {
+      "id": "assignment-0a5e358c576b",
+      "slug": "controller-penghubung-dengan-argument-cli",
+      "title": "Controller Penghubung dengan Argument CLI",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/Controller Penghubung dengan Argument CLI"
+    },
+    {
+      "id": "assignment-65455b39ccf8",
+      "slug": "mini-cli-manajemen-produk-dengan-multiple-command",
+      "title": "Mini CLI Manajemen Produk dengan Multiple Command",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/Mini CLI Manajemen Produk dengan Multiple Command"
+    },
+    {
+      "id": "assignment-f7ff329a26c3",
+      "slug": "model-produk-dari-argument-cli",
+      "title": "Model Produk dari Argument CLI",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/Model Produk dari Argument CLI"
+    },
+    {
+      "id": "assignment-6cd434eb73b2",
+      "slug": "validasi-command-dan-params-di-controller",
+      "title": "Validasi Command dan Params di Controller",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/Validasi Command dan Params di Controller"
+    },
+    {
+      "id": "assignment-d958be25290c",
+      "slug": "view-untuk-menampilkan-data-dari-argument",
+      "title": "View untuk Menampilkan Data dari Argument",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/View untuk Menampilkan Data dari Argument"
+    },
+    {
+      "id": "assignment-8dbcc694eebf",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/assignments/teori"
+    },
+    {
+      "id": "assignment-07361a0ed122",
+      "slug": "controller-menambah-transaksi-via-argument",
+      "title": "Controller Menambah Transaksi via Argument",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/Controller Menambah Transaksi via Argument"
+    },
+    {
+      "id": "assignment-fba06009b6a1",
+      "slug": "mini-cli-aplikasi-keuangan-dengan-validasi-lengkap",
+      "title": "Mini CLI Aplikasi Keuangan dengan Validasi Lengkap",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/Mini CLI Aplikasi Keuangan dengan Validasi Lengkap"
+    },
+    {
+      "id": "assignment-6923bbaca5af",
+      "slug": "model-transaksi-dari-argument-cli",
+      "title": "Model Transaksi dari Argument CLI",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/Model Transaksi dari Argument CLI"
+    },
+    {
+      "id": "assignment-accbc7f4ee04",
+      "slug": "validasi-command-dan-params-untuk-hitung-saldo",
+      "title": "Validasi Command dan Params untuk Hitung Saldo",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/Validasi Command dan Params untuk Hitung Saldo"
+    },
+    {
+      "id": "assignment-c6c638428fce",
+      "slug": "view-transaksi-dari-argument",
+      "title": "View Transaksi dari Argument",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/View Transaksi dari Argument"
+    },
+    {
+      "id": "assignment-824d34019fe2",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/assignments/teori"
+    },
+    {
+      "id": "assignment-b99feadac25e",
+      "slug": "booking-tiket-bioskop-interaktif",
+      "title": "Booking Tiket Bioskop Interaktif",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/Booking Tiket Bioskop Interaktif"
+    },
+    {
+      "id": "assignment-8003ede25248",
+      "slug": "kuis-interaktif-dengan-skor-dan-level",
+      "title": "Kuis Interaktif dengan Skor dan Level",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/Kuis Interaktif dengan Skor dan Level"
+    },
+    {
+      "id": "assignment-0d41654fbd7b",
+      "slug": "manajemen-perpustakaan-dengan-denda-keterlambatan",
+      "title": "Manajemen Perpustakaan dengan Denda Keterlambatan",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/Manajemen Perpustakaan dengan Denda Keterlambatan"
+    },
+    {
+      "id": "assignment-7fb2175b42a9",
+      "slug": "sistem-antrian-rumah-sakit-dengan-prioritas",
+      "title": "Sistem Antrian Rumah Sakit dengan Prioritas",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/Sistem Antrian Rumah Sakit dengan Prioritas"
+    },
+    {
+      "id": "assignment-ddd721dab3d7",
+      "slug": "sistem-parkir-dengan-tarif-bertingkat",
+      "title": "Sistem Parkir dengan Tarif Bertingkat",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/Sistem Parkir dengan Tarif Bertingkat"
+    },
+    {
+      "id": "assignment-f01da2d16eca",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/assignments/teori"
+    },
+    {
+      "id": "assignment-ec4b04f39b60",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-01-pengenalan-web-design-html-dan-css",
+      "githubPath": "6 - Web Design/WD-01 - Pengenalan Web Design HTML dan CSS/assignments/teori"
+    },
+    {
+      "id": "assignment-3e54cd2f457e",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-02-struktur-html-dan-semantic-elements",
+      "githubPath": "6 - Web Design/WD-02 - Struktur HTML dan Semantic Elements/assignments/teori"
+    },
+    {
+      "id": "assignment-3a91a9875ec9",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-03-css-selector-dan-styling-dasar",
+      "githubPath": "6 - Web Design/WD-03 - CSS Selector dan Styling Dasar/assignments/teori"
+    },
+    {
+      "id": "assignment-09a258899b02",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-04-typography-color-dan-background",
+      "githubPath": "6 - Web Design/WD-04 - Typography, Color, dan Background/assignments/teori"
+    },
+    {
+      "id": "assignment-3c6885f3bf75",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-05-box-model-margin-padding-dan-border",
+      "githubPath": "6 - Web Design/WD-05 - Box Model, Margin, Padding, dan Border/assignments/teori"
+    },
+    {
+      "id": "assignment-27a641a3d4d1",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-06-layout-1-kolom-2-kolom-dan-multi-kolom",
+      "githubPath": "6 - Web Design/WD-06 - Layout 1 Kolom, 2 Kolom, dan Multi Kolom/assignments/teori"
+    },
+    {
+      "id": "assignment-4fc4ab6fd59d",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-07-css-flexbox-dan-grid-layout",
+      "githubPath": "6 - Web Design/WD-07 - CSS Flexbox dan Grid Layout/assignments/teori"
+    },
+    {
+      "id": "assignment-964e34f17f93",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-08-responsive-web-design-dan-media-query",
+      "githubPath": "6 - Web Design/WD-08 - Responsive Web Design dan Media Query/assignments/teori"
+    },
+    {
+      "id": "assignment-41d80ba692de",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-09-form-table-dan-navigation-design",
+      "githubPath": "6 - Web Design/WD-09 - Form, Table, dan Navigation Design/assignments/teori"
+    },
+    {
+      "id": "assignment-e104335d1d05",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-10-bootstrap-dan-tailwind-css",
+      "githubPath": "6 - Web Design/WD-10 - Bootstrap dan Tailwind CSS/assignments/teori"
+    },
+    {
+      "id": "assignment-19667ff06225",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-11-study-case-landing-page-website",
+      "githubPath": "6 - Web Design/WD-11 - Study Case Landing Page Website/assignments/teori"
+    },
+    {
+      "id": "assignment-981302b5dd07",
+      "slug": "teori",
+      "title": "teori",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-12-study-case-company-profile-website-dan-presentasi-project",
+      "githubPath": "6 - Web Design/WD-12 - Study Case Company Profile Website dan Presentasi Project/assignments/teori"
     }
   ],
   "resources": [
     {
-      "id": "back-end1---nodejs-and-expressjsresourcesreadmemd",
-      "slug": "back-end1---nodejs-and-expressjsresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-1---nodejs-and-expressjs",
-      "githubPath": "Back End/1 - Nodejs and Expressjs/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/1%20-%20Nodejs%20and%20Expressjs/resources/README.md"
-    },
-    {
-      "id": "back-end10---render-deploymentresourcesreadmemd",
-      "slug": "back-end10---render-deploymentresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-10---render-deployment",
-      "githubPath": "Back End/10 - Render Deployment/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/10%20-%20Render%20Deployment/resources/README.md"
-    },
-    {
-      "id": "back-end11---study-case-part-1resourcesreadmemd",
-      "slug": "back-end11---study-case-part-1resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-11---study-case-part-1",
-      "githubPath": "Back End/11 - Study Case Part 1/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/11%20-%20Study%20Case%20Part%201/resources/README.md"
-    },
-    {
-      "id": "back-end12---study-case-part-2resourcesreadmemd",
-      "slug": "back-end12---study-case-part-2resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-12---study-case-part-2",
-      "githubPath": "Back End/12 - Study Case Part 2/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/12%20-%20Study%20Case%20Part%202/resources/README.md"
-    },
-    {
-      "id": "back-end2---database-introductionresourcesreadmemd",
-      "slug": "back-end2---database-introductionresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-2---database-introduction",
-      "githubPath": "Back End/2 - Database Introduction/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/2%20-%20Database%20Introduction/resources/README.md"
-    },
-    {
-      "id": "back-end3---postgressql-and-sequelizeresourcesreadmemd",
-      "slug": "back-end3---postgressql-and-sequelizeresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-3---postgressql-and-sequelize",
-      "githubPath": "Back End/3 - PostgresSQL and Sequelize/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/3%20-%20PostgresSQL%20and%20Sequelize/resources/README.md"
-    },
-    {
-      "id": "back-end4---entity-relational-diagramresourcesreadmemd",
-      "slug": "back-end4---entity-relational-diagramresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-4---entity-relational-diagram",
-      "githubPath": "Back End/4 - Entity Relational Diagram/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/4%20-%20Entity%20Relational%20Diagram/resources/README.md"
-    },
-    {
-      "id": "back-end5---crud-study-case-part-1resourcesreadmemd",
-      "slug": "back-end5---crud-study-case-part-1resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-5---crud-study-case-part-1",
-      "githubPath": "Back End/5 - CRUD Study Case Part 1/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/5%20-%20CRUD%20Study%20Case%20Part%201/resources/README.md"
-    },
-    {
-      "id": "back-end6---crud-study-case-part-2resourcesreadmemd",
-      "slug": "back-end6---crud-study-case-part-2resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-6---crud-study-case-part-2",
-      "githubPath": "Back End/6 - CRUD Study Case Part 2/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/6%20-%20CRUD%20Study%20Case%20Part%202/resources/README.md"
-    },
-    {
-      "id": "back-end7---advanced-queryresourcesreadmemd",
-      "slug": "back-end7---advanced-queryresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-7---advanced-query",
-      "githubPath": "Back End/7 - Advanced Query/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/7%20-%20Advanced%20Query/resources/README.md"
-    },
-    {
-      "id": "back-end8---auth-and-rbacresourcesreadmemd",
-      "slug": "back-end8---auth-and-rbacresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-8---auth-and-rbac",
-      "githubPath": "Back End/8 - Auth and RBAC/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/8%20-%20Auth%20and%20RBAC/resources/README.md"
-    },
-    {
-      "id": "back-end9---cors-multer-etcresourcesreadmemd",
-      "slug": "back-end9---cors-multer-etcresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "back-end",
-      "moduleSlug": "back-end-9---cors-multer-etc",
-      "githubPath": "Back End/9 - CORS Multer Etc/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Back%20End/9%20-%20CORS%20Multer%20Etc/resources/README.md"
-    },
-    {
-      "id": "front-end1---react-componentsresourcesreadmemd",
-      "slug": "front-end1---react-componentsresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-1---react-components",
-      "githubPath": "Front End/1 - React Components/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/1%20-%20React%20Components/resources/README.md"
-    },
-    {
-      "id": "front-end10---vercel-deploymentresourcesreadmemd",
-      "slug": "front-end10---vercel-deploymentresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-10---vercel-deployment",
-      "githubPath": "Front End/10 - Vercel Deployment/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/10%20-%20Vercel%20Deployment/resources/README.md"
-    },
-    {
-      "id": "front-end11---study-case-part-1resourcesreadmemd",
-      "slug": "front-end11---study-case-part-1resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-11---study-case-part-1",
-      "githubPath": "Front End/11 - Study Case Part 1/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/11%20-%20Study%20Case%20Part%201/resources/README.md"
-    },
-    {
-      "id": "front-end12---study-case-part-2resourcesreadmemd",
-      "slug": "front-end12---study-case-part-2resourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-12---study-case-part-2",
-      "githubPath": "Front End/12 - Study Case Part 2/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/12%20-%20Study%20Case%20Part%202/resources/README.md"
-    },
-    {
-      "id": "front-end2---event-handlersresourcesreadmemd",
-      "slug": "front-end2---event-handlersresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-2---event-handlers",
-      "githubPath": "Front End/2 - Event Handlers/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/2%20-%20Event%20Handlers/resources/README.md"
-    },
-    {
-      "id": "front-end3---tailwindcssresourcesreadmemd",
-      "slug": "front-end3---tailwindcssresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-3---tailwindcss",
-      "githubPath": "Front End/3 - TailwindCSS/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/3%20-%20TailwindCSS/resources/README.md"
-    },
-    {
-      "id": "front-end4---react-hooks-and-fetch-apiresourcesreadmemd",
-      "slug": "front-end4---react-hooks-and-fetch-apiresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-4---react-hooks-and-fetch-api",
-      "githubPath": "Front End/4 - React Hooks and Fetch API/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/4%20-%20React%20Hooks%20and%20Fetch%20API/resources/README.md"
-    },
-    {
-      "id": "front-end5---react-router-domresourcesreadmemd",
-      "slug": "front-end5---react-router-domresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-5---react-router-dom",
-      "githubPath": "Front End/5 - React Router DOM/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/5%20-%20React%20Router%20DOM/resources/README.md"
-    },
-    {
-      "id": "front-end6---crud-study-caseresourcesreadmemd",
-      "slug": "front-end6---crud-study-caseresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-6---crud-study-case",
-      "githubPath": "Front End/6 - CRUD Study Case/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/6%20-%20CRUD%20Study%20Case/resources/README.md"
-    },
-    {
-      "id": "front-end7---advanced-hooksresourcesreadmemd",
-      "slug": "front-end7---advanced-hooksresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-7---advanced-hooks",
-      "githubPath": "Front End/7 - Advanced Hooks/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/7%20-%20Advanced%20Hooks/resources/README.md"
-    },
-    {
-      "id": "front-end8---auth-and-rbacresourcesreadmemd",
-      "slug": "front-end8---auth-and-rbacresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-8---auth-and-rbac",
-      "githubPath": "Front End/8 - Auth and RBAC/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/8%20-%20Auth%20and%20RBAC/resources/README.md"
-    },
-    {
-      "id": "front-end9---shadcnui-tanstackquery-zod-reacthookformresourcesreadmemd",
-      "slug": "front-end9---shadcnui-tanstackquery-zod-reacthookformresourcesreadmemd",
-      "title": "README.md",
-      "programSlug": "front-end",
-      "moduleSlug": "front-end-9---shadcnui-tanstackquery-zod-reacthookform",
-      "githubPath": "Front End/9 - ShadcnUi TanStackQuery Zod ReactHookForm/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Front%20End/9%20-%20ShadcnUi%20TanStackQuery%20Zod%20ReactHookForm/resources/README.md"
-    },
-    {
-      "id": "javascript1---introduction-to-javascriptresourcesreadmemd",
-      "slug": "javascript1---introduction-to-javascriptresourcesreadmemd",
+      "id": "resource-a9462e5eae33",
+      "slug": "readme-md",
       "title": "README.md",
       "programSlug": "javascript",
-      "moduleSlug": "javascript-1---introduction-to-javascript",
-      "githubPath": "JavaScript/1 - Introduction To JavaScript/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/JavaScript/1%20-%20Introduction%20To%20JavaScript/resources/README.md"
+      "moduleSlug": "js-00-git-dan-github",
+      "githubPath": "1 - JavaScript/JS-00 - Git dan GitHub/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-00%20-%20Git%20dan%20GitHub/resources/README.md"
     },
     {
-      "id": "javascript2---variables-data-typeresourcesreadmemd",
-      "slug": "javascript2---variables-data-typeresourcesreadmemd",
+      "id": "resource-9ab1ec7d2faa",
+      "slug": "readme-md",
       "title": "README.md",
       "programSlug": "javascript",
-      "moduleSlug": "javascript-2---variables-data-type",
-      "githubPath": "JavaScript/2 - Variables Data Type/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/JavaScript/2%20-%20Variables%20Data%20Type/resources/README.md"
+      "moduleSlug": "js-01-introduction-to-javascript",
+      "githubPath": "1 - JavaScript/JS-01 - Introduction to JavaScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-01%20-%20Introduction%20to%20JavaScript/resources/README.md"
     },
     {
-      "id": "typescript1---introduction-to-typescriptresourcesreadmemd",
-      "slug": "typescript1---introduction-to-typescriptresourcesreadmemd",
+      "id": "resource-f30ad891dcc6",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-02-algoritma-pseudocode",
+      "githubPath": "1 - JavaScript/JS-02 - Algoritma Pseudocode/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-02%20-%20Algoritma%20Pseudocode/resources/README.md"
+    },
+    {
+      "id": "resource-c0fee74c3a83",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-03-variables-data-type",
+      "githubPath": "1 - JavaScript/JS-03 - Variables Data Type/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-03%20-%20Variables%20Data%20Type/resources/README.md"
+    },
+    {
+      "id": "resource-c53369a34ea9",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-04-operator-dan-expression",
+      "githubPath": "1 - JavaScript/JS-04 - Operator dan Expression/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-04%20-%20Operator%20dan%20Expression/resources/README.md"
+    },
+    {
+      "id": "resource-dc54d29a0d9a",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-05-conditional-statement",
+      "githubPath": "1 - JavaScript/JS-05 - Conditional Statement/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-05%20-%20Conditional%20Statement/resources/README.md"
+    },
+    {
+      "id": "resource-0f35b1f4be42",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-06-looping",
+      "githubPath": "1 - JavaScript/JS-06 - Looping/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-06%20-%20Looping/resources/README.md"
+    },
+    {
+      "id": "resource-1a48eb9fba33",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-07-function",
+      "githubPath": "1 - JavaScript/JS-07 - Function/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-07%20-%20Function/resources/README.md"
+    },
+    {
+      "id": "resource-ab332822683e",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-08-modular-function",
+      "githubPath": "1 - JavaScript/JS-08 - Modular Function/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-08%20-%20Modular%20Function/resources/README.md"
+    },
+    {
+      "id": "resource-61ab41f21b56",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-09-array",
+      "githubPath": "1 - JavaScript/JS-09 - Array/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-09%20-%20Array/resources/README.md"
+    },
+    {
+      "id": "resource-34834dbc7b92",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-10-object",
+      "githubPath": "1 - JavaScript/JS-10 - Object/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-10%20-%20Object/resources/README.md"
+    },
+    {
+      "id": "resource-6a92fcaf18d6",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-11-array-of-object",
+      "githubPath": "1 - JavaScript/JS-11 - Array of Object/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-11%20-%20Array%20of%20Object/resources/README.md"
+    },
+    {
+      "id": "resource-647ea75b7555",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-12-es6-modern-javascript",
+      "githubPath": "1 - JavaScript/JS-12 - ES6 Modern JavaScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-12%20-%20ES6%20Modern%20JavaScript/resources/README.md"
+    },
+    {
+      "id": "resource-b777d33bdc47",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-13-array-methods",
+      "githubPath": "1 - JavaScript/JS-13 - Array Methods/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-13%20-%20Array%20Methods/resources/README.md"
+    },
+    {
+      "id": "resource-a67ebb14b0bc",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "javascript",
+      "moduleSlug": "js-14-mini-project-javascript",
+      "githubPath": "1 - JavaScript/JS-14 - Mini Project JavaScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/1%20-%20JavaScript/JS-14%20-%20Mini%20Project%20JavaScript/resources/README.md"
+    },
+    {
+      "id": "resource-0d3d30903b96",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-01-nodejs-and-expressjs",
+      "githubPath": "2 - Back End/BE-01 - Nodejs and Expressjs/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-01%20-%20Nodejs%20and%20Expressjs/resources/README.md"
+    },
+    {
+      "id": "resource-aeff6909e646",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-02-database-introduction",
+      "githubPath": "2 - Back End/BE-02 - Database Introduction/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-02%20-%20Database%20Introduction/resources/README.md"
+    },
+    {
+      "id": "resource-42e6464a1315",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-03-postgressql-and-sequelize",
+      "githubPath": "2 - Back End/BE-03 - PostgresSQL and Sequelize/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-03%20-%20PostgresSQL%20and%20Sequelize/resources/README.md"
+    },
+    {
+      "id": "resource-1769d6715a7c",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-04-entity-relational-diagram",
+      "githubPath": "2 - Back End/BE-04 - Entity Relational Diagram/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-04%20-%20Entity%20Relational%20Diagram/resources/README.md"
+    },
+    {
+      "id": "resource-000b5a4a14c4",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-05-crud-study-case-part-1",
+      "githubPath": "2 - Back End/BE-05 - CRUD Study Case Part 1/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-05%20-%20CRUD%20Study%20Case%20Part%201/resources/README.md"
+    },
+    {
+      "id": "resource-10dc0b08e30b",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-06-crud-study-case-part-2",
+      "githubPath": "2 - Back End/BE-06 - CRUD Study Case Part 2/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-06%20-%20CRUD%20Study%20Case%20Part%202/resources/README.md"
+    },
+    {
+      "id": "resource-79969711605e",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-07-advanced-query",
+      "githubPath": "2 - Back End/BE-07 - Advanced Query/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-07%20-%20Advanced%20Query/resources/README.md"
+    },
+    {
+      "id": "resource-645b9af9231d",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-08-auth-and-rbac",
+      "githubPath": "2 - Back End/BE-08 - Auth and RBAC/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-08%20-%20Auth%20and%20RBAC/resources/README.md"
+    },
+    {
+      "id": "resource-e4981b53de7e",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-09-cors-multer-etc",
+      "githubPath": "2 - Back End/BE-09 - CORS Multer Etc/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-09%20-%20CORS%20Multer%20Etc/resources/README.md"
+    },
+    {
+      "id": "resource-e72ac5b208f7",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-10-render-deployment",
+      "githubPath": "2 - Back End/BE-10 - Render Deployment/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-10%20-%20Render%20Deployment/resources/README.md"
+    },
+    {
+      "id": "resource-e4e50d9d4664",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-11-study-case-part-1",
+      "githubPath": "2 - Back End/BE-11 - Study Case Part 1/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-11%20-%20Study%20Case%20Part%201/resources/README.md"
+    },
+    {
+      "id": "resource-2c816b295694",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "back-end",
+      "moduleSlug": "be-12-study-case-part-2",
+      "githubPath": "2 - Back End/BE-12 - Study Case Part 2/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/2%20-%20Back%20End/BE-12%20-%20Study%20Case%20Part%202/resources/README.md"
+    },
+    {
+      "id": "resource-6f7a6ee186c5",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-01-react-components",
+      "githubPath": "3 - Front End/FE-01 - React Components/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-01%20-%20React%20Components/resources/README.md"
+    },
+    {
+      "id": "resource-cbb676f2d13d",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-02-event-handlers",
+      "githubPath": "3 - Front End/FE-02 - Event Handlers/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-02%20-%20Event%20Handlers/resources/README.md"
+    },
+    {
+      "id": "resource-c25112a1aa9f",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-03-tailwindcss",
+      "githubPath": "3 - Front End/FE-03 - TailwindCSS/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-03%20-%20TailwindCSS/resources/README.md"
+    },
+    {
+      "id": "resource-3d18ba2d198c",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-04-react-hooks-and-fetch-api",
+      "githubPath": "3 - Front End/FE-04 - React Hooks and Fetch API/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-04%20-%20React%20Hooks%20and%20Fetch%20API/resources/README.md"
+    },
+    {
+      "id": "resource-783000f404f2",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-05-react-router-dom",
+      "githubPath": "3 - Front End/FE-05 - React Router DOM/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-05%20-%20React%20Router%20DOM/resources/README.md"
+    },
+    {
+      "id": "resource-7e470da28ca5",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-06-crud-study-case",
+      "githubPath": "3 - Front End/FE-06 - CRUD Study Case/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-06%20-%20CRUD%20Study%20Case/resources/README.md"
+    },
+    {
+      "id": "resource-1d2bc40857a5",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-07-advanced-hooks",
+      "githubPath": "3 - Front End/FE-07 - Advanced Hooks/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-07%20-%20Advanced%20Hooks/resources/README.md"
+    },
+    {
+      "id": "resource-00bfa8fe3bc1",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-08-auth-and-rbac",
+      "githubPath": "3 - Front End/FE-08 - Auth and RBAC/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-08%20-%20Auth%20and%20RBAC/resources/README.md"
+    },
+    {
+      "id": "resource-4ce2c021825d",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-09-shadcnui-tanstackquery-zod-reacthookform",
+      "githubPath": "3 - Front End/FE-09 - ShadcnUi TanStackQuery Zod ReactHookForm/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-09%20-%20ShadcnUi%20TanStackQuery%20Zod%20ReactHookForm/resources/README.md"
+    },
+    {
+      "id": "resource-bb34389430ff",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-10-vercel-deployment",
+      "githubPath": "3 - Front End/FE-10 - Vercel Deployment/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-10%20-%20Vercel%20Deployment/resources/README.md"
+    },
+    {
+      "id": "resource-0ab8dea22623",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-11-study-case-part-1",
+      "githubPath": "3 - Front End/FE-11 - Study Case Part 1/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-11%20-%20Study%20Case%20Part%201/resources/README.md"
+    },
+    {
+      "id": "resource-40c62de6e82f",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "front-end",
+      "moduleSlug": "fe-12-study-case-part-2",
+      "githubPath": "3 - Front End/FE-12 - Study Case Part 2/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/3%20-%20Front%20End/FE-12%20-%20Study%20Case%20Part%202/resources/README.md"
+    },
+    {
+      "id": "resource-ad418e5c199c",
+      "slug": "readme-md",
       "title": "README.md",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-1---introduction-to-typescript",
-      "githubPath": "TypeScript/1 - Introduction To TypeScript/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/TypeScript/1%20-%20Introduction%20To%20TypeScript/resources/README.md"
+      "moduleSlug": "ts-01-pengenalan-typescript",
+      "githubPath": "4 - TypeScript/TS-01 - Pengenalan TypeScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-01%20-%20Pengenalan%20TypeScript/resources/README.md"
     },
     {
-      "id": "typescript2---variable-data-typeresourcesreadmemd",
-      "slug": "typescript2---variable-data-typeresourcesreadmemd",
+      "id": "resource-7bea0d4a3d2b",
+      "slug": "readme-md",
       "title": "README.md",
       "programSlug": "typescript",
-      "moduleSlug": "typescript-2---variable-data-type",
-      "githubPath": "TypeScript/2 - Variable Data Type/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/TypeScript/2%20-%20Variable%20Data%20Type/resources/README.md"
+      "moduleSlug": "ts-02-basic-types",
+      "githubPath": "4 - TypeScript/TS-02 - Basic Types/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-02%20-%20Basic%20Types/resources/README.md"
     },
     {
-      "id": "web-design1---web-design-1resourcesreadmemd",
-      "slug": "web-design1---web-design-1resourcesreadmemd",
+      "id": "resource-8fac842cce6b",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-1---web-design-1",
-      "githubPath": "Web Design/1 - Web Design 1/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/1%20-%20Web%20Design%201/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-03-variable-dan-type-annotation",
+      "githubPath": "4 - TypeScript/TS-03 - Variable dan Type Annotation/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-03%20-%20Variable%20dan%20Type%20Annotation/resources/README.md"
     },
     {
-      "id": "web-design2---web-design-2resourcesreadmemd",
-      "slug": "web-design2---web-design-2resourcesreadmemd",
+      "id": "resource-d2adf7ae9f9a",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-2---web-design-2",
-      "githubPath": "Web Design/2 - Web Design 2/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/2%20-%20Web%20Design%202/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-04-function-pada-typescript",
+      "githubPath": "4 - TypeScript/TS-04 - Function pada TypeScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-04%20-%20Function%20pada%20TypeScript/resources/README.md"
     },
     {
-      "id": "web-design3---web-design-3resourcesreadmemd",
-      "slug": "web-design3---web-design-3resourcesreadmemd",
+      "id": "resource-1fb3e8b83186",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-3---web-design-3",
-      "githubPath": "Web Design/3 - Web Design 3/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/3%20-%20Web%20Design%203/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-05-array-dan-tuple",
+      "githubPath": "4 - TypeScript/TS-05 - Array dan Tuple/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-05%20-%20Array%20dan%20Tuple/resources/README.md"
     },
     {
-      "id": "web-design4---web-design-4resourcesreadmemd",
-      "slug": "web-design4---web-design-4resourcesreadmemd",
+      "id": "resource-ac29f5b8633c",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-4---web-design-4",
-      "githubPath": "Web Design/4 - Web Design 4/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/4%20-%20Web%20Design%204/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-06-object-type",
+      "githubPath": "4 - TypeScript/TS-06 - Object Type/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-06%20-%20Object%20Type/resources/README.md"
     },
     {
-      "id": "web-design5---web-design-5resourcesreadmemd",
-      "slug": "web-design5---web-design-5resourcesreadmemd",
+      "id": "resource-0f42158a8ae2",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-5---web-design-5",
-      "githubPath": "Web Design/5 - Web Design 5/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/5%20-%20Web%20Design%205/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-07-type-alias",
+      "githubPath": "4 - TypeScript/TS-07 - Type Alias/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-07%20-%20Type%20Alias/resources/README.md"
     },
     {
-      "id": "web-design6---web-design-6resourcesreadmemd",
-      "slug": "web-design6---web-design-6resourcesreadmemd",
+      "id": "resource-5c1b32308317",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-6---web-design-6",
-      "githubPath": "Web Design/6 - Web Design 6/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/6%20-%20Web%20Design%206/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-08-interface",
+      "githubPath": "4 - TypeScript/TS-08 - Interface/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-08%20-%20Interface/resources/README.md"
     },
     {
-      "id": "web-design7---study-case-part-1resourcesreadmemd",
-      "slug": "web-design7---study-case-part-1resourcesreadmemd",
+      "id": "resource-439b2ea37590",
+      "slug": "readme-md",
       "title": "README.md",
-      "programSlug": "web-design",
-      "moduleSlug": "web-design-7---study-case-part-1",
-      "githubPath": "Web Design/7 - Study Case Part 1/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/7%20-%20Study%20Case%20Part%201/resources/README.md"
+      "programSlug": "typescript",
+      "moduleSlug": "ts-09-enum-dan-utility-types",
+      "githubPath": "4 - TypeScript/TS-09 - Enum dan Utility Types/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-09%20-%20Enum%20dan%20Utility%20Types/resources/README.md"
     },
     {
-      "id": "web-design8---study-case-part-2resourcesreadmemd",
-      "slug": "web-design8---study-case-part-2resourcesreadmemd",
+      "id": "resource-2d31f380ad46",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-10-class-dan-oop-dasar",
+      "githubPath": "4 - TypeScript/TS-10 - Class dan OOP Dasar/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-10%20-%20Class%20dan%20OOP%20Dasar/resources/README.md"
+    },
+    {
+      "id": "resource-592d16a7aee4",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-11-generic-dasar",
+      "githubPath": "4 - TypeScript/TS-11 - Generic Dasar/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-11%20-%20Generic%20Dasar/resources/README.md"
+    },
+    {
+      "id": "resource-a14f98052849",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "typescript",
+      "moduleSlug": "ts-12-mini-project-typescript",
+      "githubPath": "4 - TypeScript/TS-12 - Mini Project TypeScript/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/4%20-%20TypeScript/TS-12%20-%20Mini%20Project%20TypeScript/resources/README.md"
+    },
+    {
+      "id": "resource-bc4c2f149f80",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-01-pengenalan-oop",
+      "githubPath": "5 - OOP MVC/OM-01 - Pengenalan OOP/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/5%20-%20OOP%20MVC/OM-01%20-%20Pengenalan%20OOP/resources/README.md"
+    },
+    {
+      "id": "resource-bf226c9b44e7",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-02-teori-oop",
+      "githubPath": "5 - OOP MVC/OM-02 - Teori OOP/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/5%20-%20OOP%20MVC/OM-02%20-%20Teori%20OOP/resources/README.md"
+    },
+    {
+      "id": "resource-081e32e86500",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-03-pengenalan-mvc",
+      "githubPath": "5 - OOP MVC/OM-03 - Pengenalan MVC/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/5%20-%20OOP%20MVC/OM-03%20-%20Pengenalan%20MVC/resources/README.md"
+    },
+    {
+      "id": "resource-cbd3fa81094f",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-04-study-case-mvc",
+      "githubPath": "5 - OOP MVC/OM-04 - Study Case MVC/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/5%20-%20OOP%20MVC/OM-04%20-%20Study%20Case%20MVC/resources/README.md"
+    },
+    {
+      "id": "resource-073cb635b1f3",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "oop-mvc",
+      "moduleSlug": "om-05-mvc-advanced",
+      "githubPath": "5 - OOP MVC/OM-05 - MVC Advanced/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/5%20-%20OOP%20MVC/OM-05%20-%20MVC%20Advanced/resources/README.md"
+    },
+    {
+      "id": "resource-780b6059d874",
+      "slug": "readme-md",
       "title": "README.md",
       "programSlug": "web-design",
-      "moduleSlug": "web-design-8---study-case-part-2",
-      "githubPath": "Web Design/8 - Study Case Part 2/resources/README.md",
-      "downloadUrl": "https://raw.githubusercontent.com/vincent-guizot/Syllabus/master/Web%20Design/8%20-%20Study%20Case%20Part%202/resources/README.md"
+      "moduleSlug": "wd-01-pengenalan-web-design-html-dan-css",
+      "githubPath": "6 - Web Design/WD-01 - Pengenalan Web Design HTML dan CSS/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-01%20-%20Pengenalan%20Web%20Design%20HTML%20dan%20CSS/resources/README.md"
+    },
+    {
+      "id": "resource-d70bba775b20",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-02-struktur-html-dan-semantic-elements",
+      "githubPath": "6 - Web Design/WD-02 - Struktur HTML dan Semantic Elements/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-02%20-%20Struktur%20HTML%20dan%20Semantic%20Elements/resources/README.md"
+    },
+    {
+      "id": "resource-8ced4d1dd3ad",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-03-css-selector-dan-styling-dasar",
+      "githubPath": "6 - Web Design/WD-03 - CSS Selector dan Styling Dasar/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-03%20-%20CSS%20Selector%20dan%20Styling%20Dasar/resources/README.md"
+    },
+    {
+      "id": "resource-110513d53cb9",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-04-typography-color-dan-background",
+      "githubPath": "6 - Web Design/WD-04 - Typography, Color, dan Background/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-04%20-%20Typography%2C%20Color%2C%20dan%20Background/resources/README.md"
+    },
+    {
+      "id": "resource-dfded8e194e6",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-05-box-model-margin-padding-dan-border",
+      "githubPath": "6 - Web Design/WD-05 - Box Model, Margin, Padding, dan Border/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-05%20-%20Box%20Model%2C%20Margin%2C%20Padding%2C%20dan%20Border/resources/README.md"
+    },
+    {
+      "id": "resource-10ab68714176",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-06-layout-1-kolom-2-kolom-dan-multi-kolom",
+      "githubPath": "6 - Web Design/WD-06 - Layout 1 Kolom, 2 Kolom, dan Multi Kolom/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-06%20-%20Layout%201%20Kolom%2C%202%20Kolom%2C%20dan%20Multi%20Kolom/resources/README.md"
+    },
+    {
+      "id": "resource-66bbec6300da",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-07-css-flexbox-dan-grid-layout",
+      "githubPath": "6 - Web Design/WD-07 - CSS Flexbox dan Grid Layout/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-07%20-%20CSS%20Flexbox%20dan%20Grid%20Layout/resources/README.md"
+    },
+    {
+      "id": "resource-74dca1559684",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-08-responsive-web-design-dan-media-query",
+      "githubPath": "6 - Web Design/WD-08 - Responsive Web Design dan Media Query/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-08%20-%20Responsive%20Web%20Design%20dan%20Media%20Query/resources/README.md"
+    },
+    {
+      "id": "resource-2e4849683158",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-09-form-table-dan-navigation-design",
+      "githubPath": "6 - Web Design/WD-09 - Form, Table, dan Navigation Design/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-09%20-%20Form%2C%20Table%2C%20dan%20Navigation%20Design/resources/README.md"
+    },
+    {
+      "id": "resource-648f9bf348a6",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-10-bootstrap-dan-tailwind-css",
+      "githubPath": "6 - Web Design/WD-10 - Bootstrap dan Tailwind CSS/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-10%20-%20Bootstrap%20dan%20Tailwind%20CSS/resources/README.md"
+    },
+    {
+      "id": "resource-c422b0b87977",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-11-study-case-landing-page-website",
+      "githubPath": "6 - Web Design/WD-11 - Study Case Landing Page Website/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-11%20-%20Study%20Case%20Landing%20Page%20Website/resources/README.md"
+    },
+    {
+      "id": "resource-9c2d9a395821",
+      "slug": "readme-md",
+      "title": "README.md",
+      "programSlug": "web-design",
+      "moduleSlug": "wd-12-study-case-company-profile-website-dan-presentasi-project",
+      "githubPath": "6 - Web Design/WD-12 - Study Case Company Profile Website dan Presentasi Project/resources/README.md",
+      "downloadUrl": "https://raw.githubusercontent.com/PrivateStack-TownHall/Syllabus/master/6%20-%20Web%20Design/WD-12%20-%20Study%20Case%20Company%20Profile%20Website%20dan%20Presentasi%20Project/resources/README.md"
     }
   ]
 }

@@ -1,33 +1,20 @@
 import { useQuery } from "@tanstack/react-query";
 
-import { getResources } from "../api/resource.api";
+import { findResource } from "@/lib/content-lookup";
 
 export function useResourceDownload(
-   resourceSlug: string,
+  programSlug: string,
+  moduleSlug: string,
+  resourceSlug: string,
 ) {
-   return useQuery({
-      queryKey: [
-         "resource-download",
-         resourceSlug,
-      ],
+  return useQuery({
+    queryKey: ["resource-download", programSlug, moduleSlug, resourceSlug],
 
-      queryFn: async () => {
-         const resources =
-            await getResources();
+    queryFn: async () => {
+      const resource = findResource(programSlug, moduleSlug, resourceSlug);
+      return resource?.downloadUrl || "";
+    },
 
-         const resource =
-            resources.find(
-               (item) =>
-                  item.slug ===
-                  resourceSlug,
-            );
-
-         return (
-            resource?.downloadUrl ||
-            ""
-         );
-      },
-
-      enabled: !!resourceSlug,
-   });
+    enabled: Boolean(programSlug && moduleSlug && resourceSlug),
+  });
 }
