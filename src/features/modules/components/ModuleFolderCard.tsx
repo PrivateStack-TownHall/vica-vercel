@@ -1,6 +1,7 @@
 "use client";
 
 import { memo } from "react";
+import Link from "next/link";
 
 import { motion } from "framer-motion";
 
@@ -14,7 +15,7 @@ interface ModuleFolderCardProps {
   assignments: number;
   resources: number;
 
-  onClick?: () => void;
+  href: string;
 }
 
 function ModuleFolderCard({
@@ -23,7 +24,7 @@ function ModuleFolderCard({
   lessons,
   assignments,
   resources,
-  onClick,
+  href,
 }: ModuleFolderCardProps) {
   return (
     <motion.div
@@ -33,76 +34,80 @@ function ModuleFolderCard({
       whileTap={{
         scale: 0.98,
       }}
-      onClick={onClick}
-      className="
-        cursor-pointer
-        rounded-2xl
-        border
-        border-[#D9E2F2]
-        bg-white
-        p-5
-        transition-all
-        hover:border-[#5477A6]
-        hover:bg-[#EDF2FF]
-      "
     >
-      {/* Program */}
-      <p
+      <Link
+        href={href}
         className="
-          mb-4
-          text-xs
-          font-semibold
-          uppercase
-          tracking-wider
-          text-[#5477A6]
+          block
+          h-full
+          rounded-2xl
+          border
+          border-[#D9E2F2]
+          bg-white
+          p-5
+          transition-all
+          hover:border-[#5477A6]
+          hover:bg-[#EDF2FF]
         "
       >
-        {program}
-      </p>
+        {/* Program */}
+        <p
+          className="
+            mb-4
+            text-xs
+            font-semibold
+            uppercase
+            tracking-wider
+            text-[#5477A6]
+          "
+        >
+          {program}
+        </p>
 
-      {/* Icon */}
-      <FolderOpen size={72} className="mb-4 text-[#5477A6]" />
+        {/* Icon */}
+        <FolderOpen size={72} className="mb-4 text-[#5477A6]" />
 
-      {/* Module Name */}
-      <h3
-        className="
-          mb-5
-          line-clamp-2
-          font-semibold
-          text-[#0D1B2A]
-        "
-      >
-        {title}
-      </h3>
+        {/* Module Name */}
+        <h3
+          className="
+            mb-5
+            line-clamp-2
+            font-semibold
+            text-[#0D1B2A]
+          "
+        >
+          {title}
+        </h3>
 
-      {/* Stats */}
-      <div
-        className="
-          flex
-          items-center
-          gap-3
-          text-sm
-          text-slate-500
-        "
-      >
-        <div className="flex items-center gap-2">
-          <BookOpen size={12} className="text-[#5477A6]" />
+        {/* Stats */}
+        <div
+          className="
+            flex
+            items-center
+            gap-3
+            text-sm
+            text-slate-500
+          "
+        >
+          <div className="flex items-center gap-2">
+            <BookOpen size={12} className="text-[#5477A6]" />
 
-          <span>{lessons}</span>
+            <span>{lessons}</span>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <ClipboardCheck size={12} className="text-[#5477A6]" />
+
+            <span>{assignments}</span>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <Package size={12} className="text-[#5477A6]" />
+
+            <span>{resources}</span>
+          </div>
         </div>
-
-        <div className="flex items-center gap-2">
-          <ClipboardCheck size={12} className="text-[#5477A6]" />
-
-          <span>{assignments}</span>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <Package size={12} className="text-[#5477A6]" />
-
-          <span>{resources}</span>
-        </div>
-      </div>
+      </Link>
     </motion.div>
   );
 }

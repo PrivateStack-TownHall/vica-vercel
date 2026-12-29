@@ -1,6 +1,6 @@
 "use client";
 
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 import { FolderOpen } from "lucide-react";
 
@@ -18,8 +18,6 @@ interface ProgramModulesProps {
 }
 
 export default function ProgramModules({ modules }: ProgramModulesProps) {
-  const router = useRouter();
-
   return (
     <div
       className="
@@ -31,13 +29,11 @@ export default function ProgramModules({ modules }: ProgramModulesProps) {
       "
     >
       {modules.map((module) => (
-        <div
+        <Link
           key={module.id}
-          onClick={() =>
-            router.push(getModulePath(module.programSlug, module.slug))
-          }
+          href={getModulePath(module.programSlug, module.slug)}
           className="
-            cursor-pointer
+            block
             rounded-xl
             p-3
             transition-all
@@ -47,7 +43,7 @@ export default function ProgramModules({ modules }: ProgramModulesProps) {
           <FolderOpen size={64} className="mb-2 text-[#5477A6]" />
 
           <p className="text-sm font-medium">{module.title}</p>
-        </div>
+        </Link>
       ))}
     </div>
   );

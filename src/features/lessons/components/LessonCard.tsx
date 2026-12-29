@@ -1,6 +1,7 @@
 "use client";
 
 import { memo } from "react";
+import Link from "next/link";
 
 import { motion } from "framer-motion";
 import { FileText } from "lucide-react";
@@ -14,14 +15,14 @@ interface LessonCardProps {
 
   createdAt: string;
 
-  onClick?: () => void;
+  href: string;
 }
 
 function LessonCard({
   title,
   program,
   module,
-  onClick,
+  href,
 }: LessonCardProps) {
   return (
     <motion.div
@@ -31,60 +32,64 @@ function LessonCard({
       whileTap={{
         scale: 0.98,
       }}
-      onClick={onClick}
-      className="
-        cursor-pointer
-        rounded-2xl
-        border
-        border-[#D9E2F2]
-        bg-white
-        p-4
-        transition-all
-        hover:border-[#5477A6]
-        hover:bg-[#EDF2FF]
-      "
     >
-      {/* Program */}
-      <p
+      <Link
+        href={href}
         className="
-          mb-2
-          text-[10px]
-          font-semibold
-          uppercase
-          tracking-wider
-          text-[#5477A6]
+          block
+          h-full
+          rounded-2xl
+          border
+          border-[#D9E2F2]
+          bg-white
+          p-4
+          transition-all
+          hover:border-[#5477A6]
+          hover:bg-[#EDF2FF]
         "
       >
-        {program}
-      </p>
+        {/* Program */}
+        <p
+          className="
+            mb-2
+            text-[10px]
+            font-semibold
+            uppercase
+            tracking-wider
+            text-[#5477A6]
+          "
+        >
+          {program}
+        </p>
 
-      {/* Icon */}
-      <FileText size={40} className="mb-3 text-[#5477A6]" />
+        {/* Icon */}
+        <FileText size={40} className="mb-3 text-[#5477A6]" />
 
-      {/* Title */}
-      <h3
-        className="
-          mb-2
-          line-clamp-2
-          min-h-[40px]
-          text-sm
-          font-semibold
-          text-[#0D1B2A]
-        "
-      >
-        {title}
-      </h3>
+        {/* Title */}
+        <h3
+          className="
+            mb-2
+            line-clamp-2
+            min-h-[40px]
+            text-sm
+            font-semibold
+            text-[#0D1B2A]
+          "
+        >
+          {title}
+        </h3>
 
-      {/* Module */}
-      <p
-        className="
-          line-clamp-1
-          text-xs
-          text-slate-500
-        "
-      >
-        {module}
-      </p>
+        {/* Module */}
+        <p
+          className="
+            line-clamp-1
+            text-xs
+            text-slate-500
+          "
+        >
+          {module}
+        </p>
+      </Link>
     </motion.div>
   );
 }

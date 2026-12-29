@@ -1,13 +1,19 @@
 export type ResourceType =
+  | "md"
   | "pdf"
   | "ppt"
+  | "pptx"
   | "zip"
   | "png"
   | "jpg"
+  | "jpeg"
   | "docx"
+  | "doc"
   | "xlsx"
+  | "xls"
   | "figma"
-  | "starter-project";
+  | "starter-project"
+  | (string & {});
 
 export interface Resource {
   id: string;

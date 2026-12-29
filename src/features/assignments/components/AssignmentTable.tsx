@@ -24,7 +24,7 @@ interface AssignmentTableProps {
   assignments: Assignment[];
 }
 
-const MotionTableRow = motion(TableRow);
+const MotionTableRow = motion.create(TableRow);
 
 function AssignmentTable({ assignments }: AssignmentTableProps) {
   const router = useRouter();
@@ -60,7 +60,7 @@ function AssignmentTable({ assignments }: AssignmentTableProps) {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{
-                delay: index * 0.04,
+                delay: Math.min(index * 0.02, 0.25),
                 duration: 0.25,
               }}
               onClick={() =>

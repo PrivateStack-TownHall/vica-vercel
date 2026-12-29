@@ -24,7 +24,7 @@ interface ResourceTableProps {
   resources: Resource[];
 }
 
-const MotionTableRow = motion(TableRow);
+const MotionTableRow = motion.create(TableRow);
 
 function ResourceTable({ resources }: ResourceTableProps) {
   const router = useRouter();
@@ -63,7 +63,7 @@ function ResourceTable({ resources }: ResourceTableProps) {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
-                  delay: index * 0.04,
+                  delay: Math.min(index * 0.02, 0.25),
                   duration: 0.25,
                 }}
                 onClick={() =>
@@ -89,7 +89,7 @@ function ResourceTable({ resources }: ResourceTableProps) {
                       </p>
 
                       <p className="text-xs text-slate-500">
-                        {resource.description ?? "Learning Resource"}
+                        {resource.description || "Learning Resource"}
                       </p>
                     </div>
                   </div>
@@ -105,11 +105,11 @@ function ResourceTable({ resources }: ResourceTableProps) {
                 </TableCell>
 
                 <TableCell className="text-slate-700">
-                  {resource.size ?? "-"}
+                  {resource.size || "-"}
                 </TableCell>
 
                 <TableCell className="text-slate-500">
-                  {resource.createdAt ?? "-"}
+                  {resource.createdAt || "-"}
                 </TableCell>
               </MotionTableRow>
             );

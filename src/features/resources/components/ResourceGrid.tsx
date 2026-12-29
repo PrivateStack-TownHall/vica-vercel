@@ -2,8 +2,6 @@
 
 import { memo } from "react";
 
-import { useRouter } from "next/navigation";
-
 import { getResourcePath } from "@/constants/routes";
 
 import { Resource } from "../types/resource.type";
@@ -15,15 +13,12 @@ interface ResourceGridProps {
 }
 
 function ResourceGrid({ resources }: ResourceGridProps) {
-  const router = useRouter();
-
   return (
     <div
       className="
         grid
         grid-cols-2
         gap-3
-        grid-cols-2
         md:grid-cols-4
         xl:grid-cols-6
       "
@@ -37,15 +32,12 @@ function ResourceGrid({ resources }: ResourceGridProps) {
           module={resource.moduleSlug}
           type={resource.type}
           size={resource.size}
-          onClick={() =>
-            router.push(
-              getResourcePath(
-                resource.programSlug,
-                resource.moduleSlug,
-                resource.slug,
-              ),
-            )
-          }
+          downloadUrl={resource.downloadUrl}
+          href={getResourcePath(
+            resource.programSlug,
+            resource.moduleSlug,
+            resource.slug,
+          )}
         />
       ))}
     </div>
