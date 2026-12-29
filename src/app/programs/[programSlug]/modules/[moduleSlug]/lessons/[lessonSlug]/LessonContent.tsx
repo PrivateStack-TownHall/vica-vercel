@@ -70,7 +70,7 @@ export default function LessonContent({
       />
 
       <div>
-        <MarkdownViewer content={markdown} />
+        <MarkdownViewer content={markdown} basePath={lesson.githubPath} />
       </div>
     </motion.div>
   );
