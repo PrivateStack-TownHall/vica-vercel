@@ -6,10 +6,10 @@ import { GraduationCap } from "lucide-react";
 
 export default function Loading() {
   return (
-    <main
+    <div
       className="
         flex
-        min-h-screen
+        min-h-[60vh]
         items-center
         justify-center
       "
@@ -162,6 +162,6 @@ export default function Loading() {
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
