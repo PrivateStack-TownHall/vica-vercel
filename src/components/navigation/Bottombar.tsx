@@ -65,6 +65,10 @@ export default function Bottombar() {
     },
   ];
 
+  const isMoreActive = moreMenus.some((menu) =>
+    pathname.startsWith(menu.href),
+  );
+
   return (
     <div
       className="
@@ -153,7 +157,9 @@ export default function Bottombar() {
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <button
-              className="
+              type="button"
+              className={`
+                relative
                 flex
                 flex-col
                 items-center
@@ -165,17 +171,35 @@ export default function Bottombar() {
                 transition-all
                 duration-200
                 active:scale-95
-                hover:bg-slate-50
-              "
+                ${isMoreActive ? "bg-[#EDF2FF]" : "hover:bg-slate-50"}
+              `}
             >
-              <Menu size={20} className="text-slate-500" />
+              {isMoreActive && (
+                <div
+                  className="
+                    absolute
+                    top-0
+                    h-1
+                    w-8
+                    rounded-full
+                    bg-[#5477A6]
+                  "
+                />
+              )}
+
+              <Menu
+                size={20}
+                className={
+                  isMoreActive ? "scale-110 text-[#5477A6]" : "text-slate-500"
+                }
+              />
 
               <span
-                className="
+                className={`
                   text-[10px]
                   font-medium
-                  text-slate-500
-                "
+                  ${isMoreActive ? "text-[#5477A6]" : "text-slate-500"}
+                `}
               >
                 More
               </span>
@@ -189,11 +213,11 @@ export default function Bottombar() {
               mb-2
               w-52
               rounded-xl
-              border-0
+              border
+              border-[#D9E2F2]
               bg-white
               p-2
-              shadow-none
-              ring-0
+              shadow-lg
             "
           >
             {moreMenus.map((menu) => {

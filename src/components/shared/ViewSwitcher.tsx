@@ -15,15 +15,16 @@ export default function ProgramViewSwitcher({
   onChange,
 }: ProgramViewSwitcherProps) {
   return (
-    <div className="md:flex items-center gap-2 hidden">
+    <div className="hidden items-center gap-2 md:flex">
       <Button
         type="button"
-        // variant={view === "grid" ? "default" : "outline"}
-        className={view === "grid" ? "bg-[#0d1b2a] text-white" : "outline"}
-        onClick={() => {
-          console.log("GRID");
-          onChange("grid");
-        }}
+        variant={view === "grid" ? "default" : "outline"}
+        className={
+          view === "grid"
+            ? "bg-[#0d1b2a] text-white hover:bg-[#1b2d4a]"
+            : "border-[#D9E2F2] bg-white text-slate-700 hover:bg-[#EDF2FF]"
+        }
+        onClick={() => onChange("grid")}
       >
         <LayoutGrid size={16} />
         Grid
@@ -31,12 +32,13 @@ export default function ProgramViewSwitcher({
 
       <Button
         type="button"
-        // variant={view === "table" ? "default" : "outline"}
-        className={view === "table" ? "bg-[#0d1b2a] text-white" : "outline"}
-        onClick={() => {
-          console.log("TABLE");
-          onChange("table");
-        }}
+        variant={view === "table" ? "default" : "outline"}
+        className={
+          view === "table"
+            ? "bg-[#0d1b2a] text-white hover:bg-[#1b2d4a]"
+            : "border-[#D9E2F2] bg-white text-slate-700 hover:bg-[#EDF2FF]"
+        }
+        onClick={() => onChange("table")}
       >
         <Table size={16} />
         Table

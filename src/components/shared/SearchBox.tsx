@@ -25,7 +25,7 @@ export default function SearchBox({
         placeholder={placeholder}
         onChange={(e) => onChange?.(e.target.value)}
         className="
-          h-11
+          h-10
           w-full
           rounded-xl
           border

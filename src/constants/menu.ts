@@ -54,7 +54,7 @@ export const MENUS = [
    },
 
    {
-      label: "Supports",
+      label: "Support",
       description: "Help Center",
       href: ROUTES.SUPPORT,
       icon: LifeBuoy,
