@@ -15,7 +15,8 @@ import {
 } from "@/constants/routes";
 import { data } from "@/lib/data";
 
-import { Hero, Section } from "@/features/home";
+import Hero from "@/features/home/components/Hero";
+import Section from "@/features/home/components/Section";
 
 const sectionVariants = {
   hidden: {
