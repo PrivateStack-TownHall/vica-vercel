@@ -84,14 +84,14 @@ describe("OpenAPI 3.0.3 Swagger specification", () => {
     );
 
     const lesson = findLesson(
-      "javascript",
-      "js-00-git-dan-github",
-      "git-dan-github",
+      "back-end",
+      "be-01-nodejs-and-expressjs",
+      "nodejs-dan-expressjs",
     );
     assert.ok(lesson);
     assert.equal(
       serializeLesson(lesson).url,
-      "/programs/javascript/modules/js-00-git-dan-github/lessons/git-dan-github",
+      "/programs/back-end/modules/be-01-nodejs-and-expressjs/lessons/nodejs-dan-expressjs",
     );
 
     const assignment = findAssignment(
@@ -106,14 +106,16 @@ describe("OpenAPI 3.0.3 Swagger specification", () => {
     );
 
     const resource = findResource(
-      "javascript",
-      "js-00-git-dan-github",
-      "readme-md",
+      "back-end",
+      "be-01-nodejs-and-expressjs",
+      "nodejs-expressjs-cheatsheet-md",
     );
     assert.ok(resource);
+    const serializedResource = serializeResource(resource);
     assert.equal(
-      serializeResource(resource).url,
-      "/programs/javascript/modules/js-00-git-dan-github/resources/readme-md",
+      serializedResource.url,
+      "/programs/back-end/modules/be-01-nodejs-and-expressjs/resources/nodejs-expressjs-cheatsheet-md",
     );
+    assert.equal(serializedResource.type, "md");
   });
 });

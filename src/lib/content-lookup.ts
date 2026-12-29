@@ -81,6 +81,15 @@ function toAssignment(
   };
 }
 
+function inferResourceType(title: string, githubPath: string): ResourceType {
+  const fileName = (title || githubPath.split("/").pop() || "").trim();
+  const lastDot = fileName.lastIndexOf(".");
+  if (lastDot > 0 && lastDot < fileName.length - 1) {
+    return fileName.slice(lastDot + 1).toLowerCase() as ResourceType;
+  }
+  return "file";
+}
+
 function toResource(
   resource: IndexResource,
   programTitle?: string,
@@ -91,8 +100,8 @@ function toResource(
     slug: resource.slug,
     title: resource.title,
     description: "",
-    type: "pdf" as ResourceType,
-    size: "0 KB",
+    type: inferResourceType(resource.title, resource.githubPath),
+    size: "-",
     programSlug: resource.programSlug,
     moduleSlug: resource.moduleSlug,
     programTitle,
@@ -104,31 +113,64 @@ function toResource(
   };
 }
 
+interface GroupedChildren {
+  lessonsByModule: Map<string, IndexLesson[]>;
+  assignmentsByModule: Map<string, IndexAssignment[]>;
+  resourcesByModule: Map<string, IndexResource[]>;
+}
+
+function groupByModuleKey<
+  T extends { programSlug: string; moduleSlug: string },
+>(items: readonly T[]): Map<string, T[]> {
+  const map = new Map<string, T[]>();
+  for (const item of items) {
+    const key = `${item.programSlug}/${item.moduleSlug}`;
+    const list = map.get(key);
+    if (list) {
+      list.push(item);
+    } else {
+      map.set(key, [item]);
+    }
+  }
+  return map;
+}
+
+function buildGroupedChildren(index: IndexData): GroupedChildren {
+  return {
+    lessonsByModule: groupByModuleKey(index.lessons),
+    assignmentsByModule: groupByModuleKey(index.assignments),
+    resourcesByModule: groupByModuleKey(index.resources),
+  };
+}
+
 function toModule(
   mod: IndexModule,
   index: IndexData,
   programTitle?: string,
+  grouped?: GroupedChildren,
 ): Module {
-  const lessons = index.lessons
-    .filter(
-      (item) =>
-        item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
-    )
-    .map((item) => toLesson(item, programTitle, mod.title));
+  const moduleKey = `${mod.programSlug}/${mod.slug}`;
 
-  const assignments = index.assignments
-    .filter(
-      (item) =>
-        item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
-    )
-    .map((item) => toAssignment(item, programTitle, mod.title));
+  const rawLessons = grouped
+    ? (grouped.lessonsByModule.get(moduleKey) ?? [])
+    : index.lessons.filter(
+        (item) =>
+          item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
+      );
 
-  const resources = index.resources
-    .filter(
-      (item) =>
-        item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
-    )
-    .map((item) => toResource(item, programTitle, mod.title));
+  const rawAssignments = grouped
+    ? (grouped.assignmentsByModule.get(moduleKey) ?? [])
+    : index.assignments.filter(
+        (item) =>
+          item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
+      );
+
+  const rawResources = grouped
+    ? (grouped.resourcesByModule.get(moduleKey) ?? [])
+    : index.resources.filter(
+        (item) =>
+          item.programSlug === mod.programSlug && item.moduleSlug === mod.slug,
+      );
 
   return {
     id: mod.id,
@@ -138,9 +180,13 @@ function toModule(
     programSlug: mod.programSlug,
     programTitle,
     description: "",
-    lessons,
-    assignments,
-    resources,
+    lessons: rawLessons.map((item) => toLesson(item, programTitle, mod.title)),
+    assignments: rawAssignments.map((item) =>
+      toAssignment(item, programTitle, mod.title),
+    ),
+    resources: rawResources.map((item) =>
+      toResource(item, programTitle, mod.title),
+    ),
     createdAt: "",
     updatedAt: "",
   };
@@ -157,10 +203,21 @@ function getModuleTitleMap(index: IndexData): Map<string, string> {
 }
 
 export function listPrograms(index: IndexData = defaultIndexData): Program[] {
+  const grouped = buildGroupedChildren(index);
+  const modulesByProgram = new Map<string, IndexModule[]>();
+  for (const mod of index.modules) {
+    const list = modulesByProgram.get(mod.programSlug);
+    if (list) {
+      list.push(mod);
+    } else {
+      modulesByProgram.set(mod.programSlug, [mod]);
+    }
+  }
+
   return index.programs.map((program) => {
-    const programModules = index.modules
-      .filter((mod) => mod.programSlug === program.slug)
-      .map((mod) => toModule(mod, index, program.title));
+    const programModules = (modulesByProgram.get(program.slug) ?? []).map(
+      (mod) => toModule(mod, index, program.title, grouped),
+    );
 
     return toProgram(program, programModules);
   });
@@ -168,8 +225,9 @@ export function listPrograms(index: IndexData = defaultIndexData): Program[] {
 
 export function listModules(index: IndexData = defaultIndexData): Module[] {
   const programTitles = getProgramTitleMap(index);
+  const grouped = buildGroupedChildren(index);
   return index.modules.map((mod) =>
-    toModule(mod, index, programTitles.get(mod.programSlug)),
+    toModule(mod, index, programTitles.get(mod.programSlug), grouped),
   );
 }
 
