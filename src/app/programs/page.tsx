@@ -44,7 +44,7 @@ export default function ProgramsPage() {
     return (
       <LoadingState
         title="Loading Programs"
-        description="Fetching learning programs from GitHub..."
+        description="Loading learning programs..."
       />
     );
   }
@@ -57,15 +57,6 @@ export default function ProgramsPage() {
           error instanceof Error ? error.message : "Something went wrong."
         }
         onRetry={() => refetch()}
-      />
-    );
-  }
-
-  if (!filteredPrograms.length) {
-    return (
-      <EmptyState
-        title="No Programs Found"
-        description="No learning programs are available."
       />
     );
   }
@@ -110,10 +101,10 @@ export default function ProgramsPage() {
           duration: 0.3,
         }}
         className="
-          mb-8
+          mb-4
           flex
           flex-col
-          gap-4
+          gap-3
           md:flex-row
           md:items-center
           md:justify-between
@@ -130,26 +121,37 @@ export default function ProgramsPage() {
         <ViewSwitcher view={view} onChange={setView} />
       </motion.div>
 
-      <motion.div
-        initial={{
-          opacity: 0,
-          y: 16,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{
-          delay: 0.15,
-          duration: 0.4,
-        }}
-      >
-        {view === "grid" ? (
-          <ProgramGrid programs={filteredPrograms} />
-        ) : (
-          <ProgramTable programs={filteredPrograms} />
-        )}
-      </motion.div>
+      {filteredPrograms.length === 0 ? (
+        <EmptyState
+          title="No Programs Found"
+          description={
+            search
+              ? "Try another keyword."
+              : "No learning programs are available."
+          }
+        />
+      ) : (
+        <motion.div
+          initial={{
+            opacity: 0,
+            y: 16,
+          }}
+          animate={{
+            opacity: 1,
+            y: 0,
+          }}
+          transition={{
+            delay: 0.15,
+            duration: 0.4,
+          }}
+        >
+          {view === "grid" ? (
+            <ProgramGrid programs={filteredPrograms} />
+          ) : (
+            <ProgramTable programs={filteredPrograms} />
+          )}
+        </motion.div>
+      )}
     </motion.div>
   );
 }
