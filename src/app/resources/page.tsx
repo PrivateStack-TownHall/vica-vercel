@@ -94,10 +94,10 @@ export default function ResourcesPage() {
           duration: 0.3,
         }}
         className="
-          mb-8
+          mb-4
           flex
           flex-col
-          gap-4
+          gap-3
           md:flex-row
           md:items-center
           md:justify-between

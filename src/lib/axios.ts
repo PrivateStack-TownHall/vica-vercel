@@ -15,10 +15,13 @@ const axiosInstance = axios.create({
 
 axiosInstance.interceptors.request.use(
   (config) => {
-    const githubToken = getGithubToken();
+    // Only attach GitHub auth tokens on the server and only to api.github.com.
+    if (typeof window === "undefined") {
+      const githubToken = getGithubToken();
 
-    if (githubToken && shouldAttachGithubToken(config.url, config.baseURL)) {
-      config.headers.Authorization = `Bearer ${githubToken}`;
+      if (githubToken && shouldAttachGithubToken(config.url, config.baseURL)) {
+        config.headers.Authorization = `Bearer ${githubToken}`;
+      }
     }
 
     return config;

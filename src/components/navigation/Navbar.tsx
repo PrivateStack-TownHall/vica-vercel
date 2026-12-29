@@ -3,9 +3,15 @@
 import Link from "next/link";
 
 import { FaGithub, FaInstagram } from "react-icons/fa";
-import { IoNotificationsOutline } from "react-icons/io5";
+
+import { GITHUB_OWNER, GITHUB_REPO } from "@/services/constant";
 
 import Logo from "../shared/Logo";
+
+const GITHUB_REPO_URL =
+  GITHUB_OWNER && GITHUB_REPO
+    ? `https://github.com/${encodeURIComponent(GITHUB_OWNER)}/${encodeURIComponent(GITHUB_REPO)}`
+    : "https://github.com/PrivateStack-TownHall/Syllabus";
 
 export default function Navbar() {
   return (
@@ -16,8 +22,10 @@ export default function Navbar() {
       {/* Right */}
       <div className="flex items-center gap-6">
         <Link
-          href="https://github.com"
+          href={GITHUB_REPO_URL}
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub Syllabus Repository"
           className="text-white/80 transition-all hover:text-white"
         >
           <FaGithub size={22} />
@@ -26,14 +34,12 @@ export default function Navbar() {
         <Link
           href="https://instagram.com"
           target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
           className="text-white/80 transition-all hover:text-white"
         >
           <FaInstagram size={22} />
         </Link>
-
-        <button className="text-white/80 transition-all hover:text-white">
-          <IoNotificationsOutline size={24} />
-        </button>
       </div>
     </header>
   );

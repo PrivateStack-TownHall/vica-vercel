@@ -11,6 +11,9 @@ dotenv.config({
 import { getGithubToken } from "@/lib/github-auth";
 import {
   buildIndexData,
+  isPlaceholderResourcePath,
+  parseOrderedChildNamesFromIndexMarkdown,
+  sortChildrenByIndexOrder,
   type RawModuleTree,
   type RawProgramTree,
 } from "./index-builder";
@@ -36,6 +39,52 @@ function compareByPath(a: { githubPath: string }, b: { githubPath: string }): nu
   if (a.githubPath < b.githubPath) return -1;
   if (a.githubPath > b.githubPath) return 1;
   return 0;
+}
+
+async function walkLocalTree(rootDir: string, currentRel = ""): Promise<GitTreeEntry[]> {
+  const fullDir = currentRel ? path.join(rootDir, currentRel) : rootDir;
+  const dirEntries = await fs.readdir(fullDir, { withFileTypes: true });
+  const results: GitTreeEntry[] = [];
+
+  for (const dirent of dirEntries) {
+    if (dirent.name.startsWith(".")) continue;
+    const relPosix = currentRel
+      ? `${currentRel}/${dirent.name}`
+      : dirent.name;
+
+    if (dirent.isDirectory()) {
+      results.push({ path: relPosix, type: "tree" });
+      const nested = await walkLocalTree(rootDir, relPosix);
+      results.push(...nested);
+    } else if (dirent.isFile()) {
+      results.push({ path: relPosix, type: "blob" });
+    }
+  }
+
+  return results;
+}
+
+async function mapWithConcurrency<T, R>(
+  items: readonly T[],
+  limit: number,
+  worker: (item: T) => Promise<R>,
+): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let cursor = 0;
+
+  const runners = Array.from(
+    { length: Math.min(limit, items.length) },
+    async () => {
+      while (cursor < items.length) {
+        const index = cursor;
+        cursor += 1;
+        results[index] = await worker(items[index]);
+      }
+    },
+  );
+
+  await Promise.all(runners);
+  return results;
 }
 
 async function fetchRepoTree(
@@ -86,10 +135,51 @@ async function fetchRepoTree(
   return Array.isArray(payload.tree) ? payload.tree : [];
 }
 
+async function readSectionIndexMarkdown(
+  repoPath: string,
+  options: {
+    localSyllabusPath?: string;
+    owner: string;
+    repo: string;
+    branch: string;
+  },
+): Promise<string | null> {
+  if (options.localSyllabusPath) {
+    try {
+      const fullPath = path.join(
+        options.localSyllabusPath,
+        ...repoPath.split("/"),
+      );
+      return await fs.readFile(fullPath, "utf8");
+    } catch {
+      return null;
+    }
+  }
+
+  const rawUrl = `https://raw.githubusercontent.com/${encodeURIComponent(options.owner)}/${encodeURIComponent(options.repo)}/${encodeURIComponent(options.branch)}/${encodeGithubPath(repoPath)}`;
+  const token = process.env.GITHUB_TOKEN || process.env.NEXT_PUBLIC_GITHUB_TOKEN;
+  const headers: Record<string, string> = {};
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  try {
+    const response = await axios.get<string>(rawUrl, {
+      headers,
+      responseType: "text",
+      timeout: 20000,
+    });
+    return typeof response.data === "string" ? response.data : null;
+  } catch {
+    return null;
+  }
+}
+
 async function generate() {
   const owner = process.env.NEXT_PUBLIC_GITHUB_OWNER;
   const repo = process.env.NEXT_PUBLIC_GITHUB_REPO;
   const branch = process.env.NEXT_PUBLIC_GITHUB_BRANCH || "master";
+  const localSyllabusPath = process.env.SYLLABUS_LOCAL_PATH?.trim();
 
   if (!owner || !repo) {
     throw new Error(
@@ -102,9 +192,16 @@ async function generate() {
   console.log("🚀 VICA Index Generator");
   console.log("========================================");
   console.log("");
-  console.log(`📦 Fetching repository tree for ${owner}/${repo}@${branch}...`);
 
-  const tree = await fetchRepoTree(owner, repo, branch);
+  const tree = localSyllabusPath
+    ? (console.log(`📂 Reading local syllabus tree from ${localSyllabusPath}...`),
+      await walkLocalTree(localSyllabusPath))
+    : (console.log(`📦 Fetching repository tree for ${owner}/${repo}@${branch}...`),
+      await fetchRepoTree(owner, repo, branch));
+
+  const blobPaths = new Set(
+    tree.filter((entry) => entry.type === "blob").map((entry) => entry.path),
+  );
 
   const programMap = new Map<string, RawProgramTree>();
   const moduleMap = new Map<string, RawModuleTree>();
@@ -143,7 +240,7 @@ async function generate() {
     moduleMap.set(entry.path, moduleTree);
   }
 
-  // Pass 3: lessons, assignments, and resources inside modules
+  // Pass 3: lessons, assignments, and non-placeholder resources inside modules
   for (const entry of tree) {
     const segments = entry.path.split("/");
     if (segments.length < 4) continue;
@@ -169,7 +266,11 @@ async function generate() {
         title: itemName,
         githubPath: entry.path,
       });
-    } else if (section === "resources" && entry.type === "blob") {
+    } else if (
+      section === "resources" &&
+      entry.type === "blob" &&
+      !isPlaceholderResourcePath(entry.path)
+    ) {
       moduleTree.resources.push({
         title: itemName,
         githubPath: entry.path,
@@ -178,14 +279,49 @@ async function generate() {
     }
   }
 
+  // Pass 4: sort lessons & assignments according to section README.md curriculum order
+  const allModules = [...moduleMap.values()];
+  await mapWithConcurrency(allModules, 8, async (moduleTree) => {
+    const lessonsReadmePath = `${moduleTree.githubPath}/lessons/README.md`;
+    if (moduleTree.lessons.length > 1 && blobPaths.has(lessonsReadmePath)) {
+      const md = await readSectionIndexMarkdown(lessonsReadmePath, {
+        localSyllabusPath,
+        owner,
+        repo,
+        branch,
+      });
+      const ordered = md ? parseOrderedChildNamesFromIndexMarkdown(md) : [];
+      moduleTree.lessons = sortChildrenByIndexOrder(moduleTree.lessons, ordered);
+    } else {
+      moduleTree.lessons.sort(compareByPath);
+    }
+
+    const assignmentsReadmePath = `${moduleTree.githubPath}/assignments/README.md`;
+    if (
+      moduleTree.assignments.length > 1 &&
+      blobPaths.has(assignmentsReadmePath)
+    ) {
+      const md = await readSectionIndexMarkdown(assignmentsReadmePath, {
+        localSyllabusPath,
+        owner,
+        repo,
+        branch,
+      });
+      const ordered = md ? parseOrderedChildNamesFromIndexMarkdown(md) : [];
+      moduleTree.assignments = sortChildrenByIndexOrder(
+        moduleTree.assignments,
+        ordered,
+      );
+    } else {
+      moduleTree.assignments.sort(compareByPath);
+    }
+
+    moduleTree.resources.sort(compareByPath);
+  });
+
   const programTrees = [...programMap.values()].sort(compareByPath);
   for (const programTree of programTrees) {
     programTree.modules.sort(compareByPath);
-    for (const moduleTree of programTree.modules) {
-      moduleTree.lessons.sort(compareByPath);
-      moduleTree.assignments.sort(compareByPath);
-      moduleTree.resources.sort(compareByPath);
-    }
   }
 
   if (programTrees.length === 0) {

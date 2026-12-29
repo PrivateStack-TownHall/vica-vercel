@@ -250,8 +250,8 @@ export function getOpenApiSpec(): OpenApiDocument {
             id: { type: "string", example: "resource-a9462e5eae33" },
             slug: { type: "string", example: "readme-md" },
             title: { type: "string", example: "README.md" },
-            type: { type: "string", example: "pdf" },
-            size: { type: "string", example: "0 KB" },
+            type: { type: "string", example: "md" },
+            size: { type: "string", example: "-" },
             programSlug: { type: "string", example: "javascript" },
             moduleSlug: { type: "string", example: "js-00-git-dan-github" },
             programTitle: { type: "string", example: "1 - JavaScript" },
@@ -684,7 +684,23 @@ export function getOpenApiSpec(): OpenApiDocument {
                 },
               },
             },
-            "500": {
+            "403": {
+              description: "URL tidak berasal dari repositori silabus yang diizinkan",
+              content: {
+                "application/json": {
+                  schema: { $ref: "#/components/schemas/ErrorResponse" },
+                },
+              },
+            },
+            "404": {
+              description: "File tidak ditemukan di upstream",
+              content: {
+                "application/json": {
+                  schema: { $ref: "#/components/schemas/ErrorResponse" },
+                },
+              },
+            },
+            "502": {
               description: "Gagal mengunduh file dari upstream",
               content: {
                 "application/json": {

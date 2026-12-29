@@ -163,7 +163,17 @@ describe("scoped entity lookup and route builders", () => {
       cheatsheetGuide.githubPath,
       "1 - JavaScript/JS-07 - Function/resources/cheatsheet/guide.pdf",
     );
+    assert.equal(slidesGuide.type, "pdf");
     assert.notEqual(slidesGuide.id, cheatsheetGuide.id);
+
+    const readme = findResource(
+      "javascript",
+      "js-07-function",
+      "readme-md",
+      fixture,
+    );
+    assert.ok(readme);
+    assert.equal(readme.type, "md");
   });
 
   it("builds canonical nested URLs", () => {

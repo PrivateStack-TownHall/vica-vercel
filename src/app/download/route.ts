@@ -1,5 +1,10 @@
 import { NextRequest } from "next/server";
 
+import {
+  sanitizeDownloadFilename,
+  validateDownloadUrl,
+} from "@/lib/download-security";
+
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;
 
@@ -16,7 +21,32 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  const response = await fetch(url);
+  const validatedUrl = validateDownloadUrl(url);
+
+  if (!validatedUrl) {
+    return Response.json(
+      {
+        message: "Download URL is not allowed",
+      },
+      {
+        status: 403,
+      },
+    );
+  }
+
+  let response: Response;
+  try {
+    response = await fetch(validatedUrl.toString());
+  } catch {
+    return Response.json(
+      {
+        message: "Failed to fetch file from upstream",
+      },
+      {
+        status: 502,
+      },
+    );
+  }
 
   if (!response.ok) {
     return Response.json(
@@ -24,21 +54,19 @@ export async function GET(request: NextRequest) {
         message: "Failed to download file",
       },
       {
-        status: 500,
+        status: response.status === 404 ? 404 : 502,
       },
     );
   }
 
-  const fileName = decodeURIComponent(url.split("/").pop() || "download");
+  const fileName = sanitizeDownloadFilename(validatedUrl);
 
-  const buffer = await response.arrayBuffer();
-
-  return new Response(buffer, {
+  return new Response(response.body, {
     headers: {
       "Content-Type":
         response.headers.get("content-type") || "application/octet-stream",
-
       "Content-Disposition": `attachment; filename="${fileName}"`,
+      "X-Content-Type-Options": "nosniff",
     },
   });
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { memo } from "react";
+import Link from "next/link";
 
 import { motion } from "framer-motion";
 
@@ -18,7 +19,7 @@ interface ResourceCardProps {
   module: string;
   downloadUrl?: string;
 
-  onClick?: () => void;
+  href: string;
 }
 
 function ResourceCard({
@@ -29,7 +30,7 @@ function ResourceCard({
   program,
   module,
   downloadUrl,
-  onClick,
+  href,
 }: ResourceCardProps) {
   const { Icon, color } = getResourceIcon(type);
 
@@ -41,9 +42,8 @@ function ResourceCard({
       whileTap={{
         scale: 0.98,
       }}
-      onClick={onClick}
       className="
-        cursor-pointer
+        relative
         rounded-2xl
         border
         border-[#D9E2F2]
@@ -78,21 +78,26 @@ function ResourceCard({
           text-[#0D1B2A]
         "
       >
-        {title}
+        <Link href={href} className="after:absolute after:inset-0">
+          {title}
+        </Link>
       </h3>
 
+      {description && (
+        <p
+          className="
+            mb-3
+            line-clamp-2
+            text-xs
+            text-slate-500
+          "
+        >
+          {description}
+        </p>
+      )}
       <p
         className="
-          mb-3
-          line-clamp-2
-          text-xs
-          text-slate-500
-        "
-      >
-        {description}
-      </p>
-      <p
-        className="
+          mb-2
           line-clamp-1
           text-xs
           text-slate-500
@@ -114,17 +119,19 @@ function ResourceCard({
             text-slate-400
           "
         >
-          {type.toUpperCase()} • {size}
+          {type.toUpperCase()}
+          {size && size !== "-" ? ` • ${size}` : ""}
         </p>
 
         {downloadUrl && (
           <a
             href={`/download?url=${encodeURIComponent(downloadUrl)}`}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             download
-            onClick={(e) => e.stopPropagation()}
             className="
+              relative
+              z-10
               flex
               items-center
               gap-1

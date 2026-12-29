@@ -1,5 +1,8 @@
 "use client";
 
+import { Fragment } from "react";
+import Link from "next/link";
+
 import { motion } from "framer-motion";
 
 import {
@@ -40,25 +43,25 @@ export default function PageHeader({
       transition={{
         duration: 0.4,
       }}
-      className="mb-8"
+      className="mb-4"
     >
       {/* Breadcrumb */}
       {breadcrumbs.length > 0 && (
-        <Breadcrumb className="mb-3">
-          <BreadcrumbList>
+        <Breadcrumb className="mb-1.5">
+          <BreadcrumbList className="text-xs">
             {breadcrumbs.map((item, index) => (
-              <div key={`${item.label}-${index}`} className="flex items-center">
+              <Fragment key={`${item.label}-${index}`}>
                 <BreadcrumbItem>
                   {item.href ? (
                     <BreadcrumbLink
-                      href={item.href}
+                      asChild
                       className="
                         text-slate-500
                         transition-colors
                         hover:text-[#5477A6]
                       "
                     >
-                      {item.label}
+                      <Link href={item.href}>{item.label}</Link>
                     </BreadcrumbLink>
                   ) : (
                     <BreadcrumbPage>{item.label}</BreadcrumbPage>
@@ -66,35 +69,38 @@ export default function PageHeader({
                 </BreadcrumbItem>
 
                 {index < breadcrumbs.length - 1 && <BreadcrumbSeparator />}
-              </div>
+              </Fragment>
             ))}
           </BreadcrumbList>
         </Breadcrumb>
       )}
 
       {/* Title */}
-      <motion.h1
-        initial={{
-          opacity: 0,
-          y: 10,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{
-          delay: 0.1,
-          duration: 0.4,
-        }}
-        className="
-          text-4xl
-          font-bold
-          tracking-tight
-          text-[#0D1B2A]
-        "
-      >
-        {title}
-      </motion.h1>
+      {title && (
+        <motion.h1
+          initial={{
+            opacity: 0,
+            y: 10,
+          }}
+          animate={{
+            opacity: 1,
+            y: 0,
+          }}
+          transition={{
+            delay: 0.1,
+            duration: 0.4,
+          }}
+          className="
+            text-2xl
+            font-bold
+            tracking-tight
+            text-[#0D1B2A]
+            md:text-3xl
+          "
+        >
+          {title}
+        </motion.h1>
+      )}
 
       {/* Description */}
       {description && (
@@ -112,10 +118,10 @@ export default function PageHeader({
             duration: 0.4,
           }}
           className="
-            mt-2
+            mt-1
             max-w-3xl
             text-sm
-            leading-6
+            leading-5
             text-slate-500
           "
         >

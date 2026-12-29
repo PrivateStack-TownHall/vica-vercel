@@ -41,6 +41,118 @@ function buildItemSlug(title: string, githubPath: string, prefix: string): strin
 }
 
 /**
+ * Returns true when a path inside `resources/` is the GitHub navigation stub
+ * `resources/README.md` rather than a real downloadable learning asset.
+ */
+export function isPlaceholderResourcePath(githubPath: string): boolean {
+  const normalized = githubPath.trim().replace(/\\/g, "/");
+  const segments = normalized.split("/").filter(Boolean);
+  // Pattern: {program}/{module}/resources/README.md
+  return (
+    segments.length === 4 &&
+    segments[2].toLowerCase() === "resources" &&
+    segments[3].toLowerCase() === "readme.md"
+  );
+}
+
+/**
+ * Parses ordered child folder names from a module section index `README.md`
+ * (e.g. `- [Assignment 1 - ...](./Inisialisasi%20Repository/README.md)`).
+ */
+export function parseOrderedChildNamesFromIndexMarkdown(
+  markdown: string,
+): string[] {
+  const ordered: string[] = [];
+  const seen = new Set<string>();
+  const linkRegex = /\[[^\]]*\]\(([^)]+)\)/g;
+
+  let match: RegExpExecArray | null;
+  while ((match = linkRegex.exec(markdown)) !== null) {
+    const rawHref = match[1].trim().split("#")[0].split("?")[0];
+    if (!rawHref || /^(?:[a-z][a-z0-9+.-]*:|\/\/|\/)/i.test(rawHref)) {
+      continue;
+    }
+
+    const cleaned = rawHref.replace(/^\.\//, "").replace(/\/+$/g, "");
+    const parts = cleaned.split("/").filter(Boolean);
+    if (parts.length === 0 || parts[0] === "." || parts[0] === "..") {
+      continue;
+    }
+
+    // Expect `{childFolder}` or `{childFolder}/README.md`
+    if (
+      parts.length > 2 ||
+      (parts.length === 2 && parts[1].toLowerCase() !== "readme.md")
+    ) {
+      continue;
+    }
+
+    let folderName = parts[0];
+    try {
+      folderName = decodeURIComponent(folderName);
+    } catch {
+      // Keep raw segment if percent-encoding is malformed
+    }
+
+    const trimmed = folderName.trim();
+    if (!trimmed || trimmed.toLowerCase() === "readme.md") {
+      continue;
+    }
+
+    const key = trimmed.toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      ordered.push(trimmed);
+    }
+  }
+
+  return ordered;
+}
+
+/**
+ * Sorts child items according to the curriculum order declared in the section's
+ * `README.md`, falling back to deterministic `githubPath` order for unlisted items.
+ */
+export function sortChildrenByIndexOrder<
+  T extends { title: string; githubPath: string },
+>(items: readonly T[], orderedNames: readonly string[]): T[] {
+  const exactOrder = new Map<string, number>();
+  const lowerOrder = new Map<string, number>();
+
+  orderedNames.forEach((name, idx) => {
+    if (!exactOrder.has(name)) {
+      exactOrder.set(name, idx);
+    }
+    const lower = name.toLowerCase();
+    if (!lowerOrder.has(lower)) {
+      lowerOrder.set(lower, idx);
+    }
+  });
+
+  const getRank = (title: string): number | undefined =>
+    exactOrder.get(title) ?? lowerOrder.get(title.toLowerCase());
+
+  return [...items].sort((a, b) => {
+    const rankA = getRank(a.title);
+    const rankB = getRank(b.title);
+
+    if (rankA !== undefined && rankB !== undefined && rankA !== rankB) {
+      return rankA - rankB;
+    }
+    if (rankA !== undefined && rankB === undefined) {
+      return -1;
+    }
+    if (rankA === undefined && rankB !== undefined) {
+      return 1;
+    }
+
+    if (a.githubPath < b.githubPath) return -1;
+    if (a.githubPath > b.githubPath) return 1;
+    return 0;
+  });
+}
+
+/**
  * Pure, deterministic builder that transforms a hierarchical syllabus tree
  * into a flat static IndexData with scoped slugs, collision resolution,
  * and githubPath-derived stable IDs.

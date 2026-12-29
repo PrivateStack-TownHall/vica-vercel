@@ -108,7 +108,7 @@ function ProgramTable({ programs }: ProgramTableProps) {
                     y: 0,
                   }}
                   transition={{
-                    delay: index * 0.04,
+                    delay: Math.min(index * 0.02, 0.25),
                     duration: 0.25,
                   }}
                   className="flex items-center gap-3"

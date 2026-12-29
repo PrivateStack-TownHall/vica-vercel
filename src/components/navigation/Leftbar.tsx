@@ -9,7 +9,7 @@ export default function Leftbar() {
   const pathname = usePathname();
 
   return (
-    <aside className="flex w-[15vw] flex-col border-r border-[#D9E2F2] bg-[#EDF2FF]">
+    <aside className="flex w-60 shrink-0 flex-col border-r border-[#D9E2F2] bg-[#EDF2FF]">
       {/* Menu */}
       <nav className="flex-1 p-4">
         <div className="space-y-2">

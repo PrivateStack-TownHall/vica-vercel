@@ -70,7 +70,7 @@ export default function AssignmentContent({
       />
 
       <div>
-        <MarkdownViewer content={markdown} />
+        <MarkdownViewer content={markdown} basePath={assignment.githubPath} />
       </div>
     </motion.div>
   );
