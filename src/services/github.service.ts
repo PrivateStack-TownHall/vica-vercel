@@ -18,6 +18,13 @@ function getGithubErrorMessage(error: unknown, fallback: string): string {
   return fallback;
 }
 
+function encodeGithubPath(filePath: string): string {
+  return filePath
+    .split("/")
+    .map((segment) => encodeURIComponent(segment))
+    .join("/");
+}
+
 class GithubService {
   private static request = cache(async (path = "") => {
     const url = `${BASE_URL}/${path}`;
@@ -41,10 +48,8 @@ class GithubService {
   });
 
   private static requestRaw = cache(async (path: string) => {
-    const url = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${encodeURI(
-      path,
-    )}`;
-    const token = getGithubToken();
+    const url = `https://raw.githubusercontent.com/${encodeURIComponent(GITHUB_OWNER)}/${encodeURIComponent(GITHUB_REPO)}/${encodeURIComponent(GITHUB_BRANCH)}/${encodeGithubPath(path)}`;
+    const token = typeof window === "undefined" ? getGithubToken() : undefined;
 
     try {
       const response = await axiosUnauthenticated.get(url, {
@@ -127,9 +132,7 @@ class GithubService {
   }
 
   static getRawUrl(path: string) {
-    return `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${encodeURI(
-      path,
-    )}`;
+    return `https://raw.githubusercontent.com/${encodeURIComponent(GITHUB_OWNER)}/${encodeURIComponent(GITHUB_REPO)}/${encodeURIComponent(GITHUB_BRANCH)}/${encodeGithubPath(path)}`;
   }
 }
 
