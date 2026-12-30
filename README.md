@@ -19,7 +19,7 @@ https://vica-navy.vercel.app/
 
 ### Programs & Modules
 
-Structured learning paths curated from the [`PrivateStack-TownHall/Syllabus`](https://github.com/PrivateStack-TownHall/Syllabus) repository (**7 Programs**, **71 Modules**, **68 Lessons**, **465 Assignments**, **69 Resources**):
+Structured learning paths curated from the [`PrivateStack-TownHall/Syllabus`](https://github.com/PrivateStack-TownHall/Syllabus) repository (**7 Programs**, **75 Modules**, **68 Lessons**, **465 Assignments**, **69 Resources**):
 
 * `0 - Roadmap` (rendered directly from each roadmap module's `README.md`)
 * `1 - JavaScript`

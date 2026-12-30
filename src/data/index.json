@@ -45,13 +45,6 @@
   ],
   "modules": [
     {
-      "id": "module-f2b6c17a0270",
-      "slug": "career-path",
-      "title": "Career Path",
-      "programSlug": "roadmap",
-      "githubPath": "0 - Roadmap/Career Path"
-    },
-    {
       "id": "module-5653c5ba706c",
       "slug": "installations",
       "title": "Installations",
@@ -59,11 +52,46 @@
       "githubPath": "0 - Roadmap/Installations"
     },
     {
+      "id": "module-b34845baf367",
+      "slug": "study-guide",
+      "title": "Study Guide",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Study Guide"
+    },
+    {
+      "id": "module-5b69364a49af",
+      "slug": "learning-path",
+      "title": "Learning Path",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Learning Path"
+    },
+    {
       "id": "module-d36f40b7e8a0",
       "slug": "technology-stack",
       "title": "Technology Stack",
       "programSlug": "roadmap",
       "githubPath": "0 - Roadmap/Technology Stack"
+    },
+    {
+      "id": "module-a628bc157202",
+      "slug": "glossary",
+      "title": "Glossary",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Glossary"
+    },
+    {
+      "id": "module-f2b6c17a0270",
+      "slug": "career-path",
+      "title": "Career Path",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Career Path"
+    },
+    {
+      "id": "module-2e94daf67cb6",
+      "slug": "portfolio-interview-guide",
+      "title": "Portfolio & Interview Guide",
+      "programSlug": "roadmap",
+      "githubPath": "0 - Roadmap/Portfolio & Interview Guide"
     },
     {
       "id": "module-cd3295b69b59",

@@ -320,9 +320,24 @@ async function generate() {
   });
 
   const programTrees = [...programMap.values()].sort(compareByPath);
-  for (const programTree of programTrees) {
-    programTree.modules.sort(compareByPath);
-  }
+  await mapWithConcurrency(programTrees, 4, async (programTree) => {
+    const programReadmePath = `${programTree.githubPath}/README.md`;
+    if (programTree.modules.length > 1 && blobPaths.has(programReadmePath)) {
+      const md = await readSectionIndexMarkdown(programReadmePath, {
+        localSyllabusPath,
+        owner,
+        repo,
+        branch,
+      });
+      const ordered = md ? parseOrderedChildNamesFromIndexMarkdown(md) : [];
+      programTree.modules = sortChildrenByIndexOrder(
+        programTree.modules,
+        ordered,
+      );
+    } else {
+      programTree.modules.sort(compareByPath);
+    }
+  });
 
   if (programTrees.length === 0) {
     throw new Error(
